@@ -598,7 +598,7 @@
   "story": "jessop",
   "part": "7",
   "time": "2026-12-15 17:30",
-  "done": false,
+  "done": true,
   "title": "ضابط حط طفل بحضنها وگلها: ديري بالج عليه 👶 | الجزء 7",
   "text": "قصة حقيقية: فيوليت جيسوب نجت من 3 سفن غرقت 🚢\nالقصة الكاملة بالقناة 👆\n#قصص_حقيقية #التايتانك #shorts",
   "tags": [
@@ -610,13 +610,15 @@
   "categoryId": 27,
   "publishAt": "2026-12-15T17:30:00+03:00",
   "video": "videos/shorts/jessop/jessop-part7.mp4",
-  "note": "vidiq (moved from metricool, draft there)"
+  "note": "vidiq (moved from metricool, draft there)",
+  "postId": "eeced63b-8649-41b9-b385-9c3bdf929e39",
+  "url": "https://www.youtube.com/watch?v=9PERoRK55qY"
  },
  {
   "story": "jessop",
   "part": "8",
   "time": "2026-12-15 21:30",
-  "done": false,
+  "done": true,
   "title": "وحدة أخذت الطفل وراحت… بدون ولا كلمة! 😶 | الجزء 8",
   "text": "قصة حقيقية: فيوليت جيسوب نجت من 3 سفن غرقت 🚢\nالقصة الكاملة بالقناة 👆\n#قصص_حقيقية #التايتانك #shorts",
   "tags": [
@@ -628,7 +630,9 @@
   "categoryId": 27,
   "publishAt": "2026-12-15T21:30:00+03:00",
   "video": "videos/shorts/jessop/jessop-part8.mp4",
-  "note": "vidiq (moved from metricool, draft there)"
+  "note": "vidiq (moved from metricool, draft there)",
+  "postId": "7ba07ddb-2cd3-4d7d-b7ec-89a09beff0a9",
+  "url": "https://www.youtube.com/watch?v=F36umnF3S28"
  },
  {
   "story": "jessop",
