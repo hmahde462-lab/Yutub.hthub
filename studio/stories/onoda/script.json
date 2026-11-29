@@ -1,0 +1,294 @@
+[
+ {
+  "vo": "تخيّل... جندي يعيش بالغابة، ويقاتل حرب... خلصت من ثلاثين سنة. وهو ما يدري.",
+  "img": "A lone thin soldier in a ragged old uniform hiding in thick tropical jungle, rifle in hand, watching carefully.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. A lone thin soldier in a ragged old uniform hiding in thick tropical jungle, rifle in hand, watching carefully. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "الناس صعدت للقمر، والتلفزيون صار ملوّن... وهو بعده يحرس الغابة.",
+  "img": "A small black and white television in a 1970s living room showing the Moon landing, warm lamp light.",
+  "part": 1,
+  "prompt": "A small black and white television in a 1970s living room showing the Moon landing, warm lamp light. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "هيرو أونودا... الجندي اللي ما استسلم.",
+  "img": "",
+  "part": 1,
+  "hud": "title",
+  "sfx": "boom"
+ },
+ {
+  "vo": "تسعة وعشرين سنة بالغابة... ليش؟ ومنو اللي طلّعه؟ هاي قصة حقيقية.",
+  "img": "Dense green jungle on a tropical island seen from a hill, mist between the trees, mysterious.",
+  "part": 1,
+  "prompt": "Dense green jungle on a tropical island seen from a hill, mist between the trees, mysterious. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "سنة ألف وتسعمية وأربعة وأربعين... الحرب العالمية الثانية بآخرها، واليابان دا تخسر.",
+  "img": "Japanese army training ground in 1944 with soldiers marching in rows, grey sky, flags.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Japanese army training ground in 1944 with soldiers marching in rows, grey sky, flags. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos.",
+  "hud": "day",
+  "day": "١٩٤٤م"
+ },
+ {
+  "vo": "وبمدرسة سرية للجيش، تدرب ضابط شاب اسمه هيرو أونودا... على حرب العصابات، والتخفي، والصبر.",
+  "img": "Young Lieutenant Hiroo Onoda in a secret training school classroom studying maps and guerrilla tactics.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Young Lieutenant Hiroo Onoda in a secret training school classroom studying maps and guerrilla tactics. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "ودزّوه لجزيرة صغيرة بالفلبين، اسمها لوبانغ.",
+  "img": "A small military boat approaching a green tropical island in the Philippines at dawn.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. A small military boat approaching a green tropical island in the Philippines at dawn. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وقائده گاله جملة غيّرت حياته: ممنوع تستسلم... وممنوع تموّت نفسك. ومهما صار، راح نرجعلك.",
+  "img": "A Japanese major giving firm orders to young Onoda who stands at attention and salutes.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. A Japanese major giving firm orders to young Onoda who stands at attention and salutes. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وبعد كم شهر، الأمريكان نزلوا على الجزيرة بقوة... وأغلب الجنود اليابانيين انقتلوا لو استسلموا.",
+  "img": "American soldiers landing on a tropical beach in 1945 with landing boats, smoke on the shore.",
+  "part": 3,
+  "prompt": "American soldiers landing on a tropical beach in 1945 with landing boats, smoke on the shore. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "بس أونودا وثلاث جنود هربوا للجبال... وصاروا يعيشون بالغابة.",
+  "img": "Onoda and three Japanese soldiers running uphill into the jungle, carrying rifles and packs.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda and three Japanese soldiers running uphill into the jungle, carrying rifles and packs. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "آب ألف وتسعمية وخمسة وأربعين... اليابان استسلمت، والحرب خلصت رسمياً.",
+  "img": "A crowd listening to a radio announcement in a 1945 Japanese street, people bowing their heads.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. A crowd listening to a radio announcement in a 1945 Japanese street, people bowing their heads. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "بس بالغابة... محد وصلهم الخبر.",
+  "img": "Four soldiers sitting quietly in a jungle camp at night around a tiny fire, unaware.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Four soldiers sitting quietly in a jungle camp at night around a tiny fire, unaware. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وبعد شهرين، لگوا أوراق مرميّة من الطيارات: الحرب خلصت، انزلوا من الجبال.",
+  "img": "Paper leaflets falling from the sky over the jungle canopy, one stuck on a branch.",
+  "part": 4,
+  "prompt": "Paper leaflets falling from the sky over the jungle canopy, one stuck on a branch. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "أونودا قرا الورقة، وضحك... وگال: هاي خدعة من العدو. قائدنا ما گال نستسلم.",
+  "img": "Onoda reading a leaflet with a suspicious smile while the other soldiers look at him.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda reading a leaflet with a suspicious smile while the other soldiers look at him. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وقرر يكمل المهمة: يتخفى، ويراقب، ويهاجم... ويستنى الجيش يرجع.",
+  "img": "Onoda crouching behind big jungle leaves observing a distant village through the trees.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda crouching behind big jungle leaves observing a distant village through the trees. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "فصاروا يعيشون على الموز وجوز الهند، ويسرقون الرز والبقر من الفلاحين... ويبدلون مكان نومهم كل كم يوم، حتى محد يلگاهم.",
+  "img": "Two soldiers secretly collecting bananas and coconuts in the jungle at sunrise.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Two soldiers secretly collecting bananas and coconuts in the jungle at sunrise. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "السنين تمشي... والمطر ما يوقف، والبعوض ياكل الجلد، والجوع ما يفارقهم. وكل ليلة يناموا والبندقية بحضنهم.",
+  "img": "Heavy tropical rain pouring on a tiny hidden jungle shelter made of leaves and sticks.",
+  "part": 5,
+  "prompt": "Heavy tropical rain pouring on a tiny hidden jungle shelter made of leaves and sticks. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "أونودا جان يصلّح سلاحه كل يوم، وينظف الطلقات... كأن الحرب بعدها حامية.",
+  "img": "Onoda carefully cleaning his old rifle and bullets on a cloth in a dim jungle hideout.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda carefully cleaning his old rifle and bullets on a cloth in a dim jungle hideout. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وبسنة ألف وتسعمية وتسعة وأربعين... واحد من الجنود تعب، وهرب، واستسلم.",
+  "img": "A tired soldier walking alone out of the jungle toward a village with his hands raised.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. A tired soldier walking alone out of the jungle toward a village with his hands raised. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "بس أونودا ما صدّق... گال: أكيد العدو أسره، ودا يجبره يحجي.",
+  "img": "Onoda and his two remaining comrades watching from the jungle, angry and distrustful.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda and his two remaining comrades watching from the jungle, angry and distrustful. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "والأهالي بالجزيرة صاروا يخافون من الأشباح اللي بالجبل... لأن المواجهات صارت تخلّف قتلى.",
+  "img": "Frightened Filipino villagers in a small farming village looking toward the dark jungle hills.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frightened Filipino villagers in a small farming village looking toward the dark jungle hills. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وبالخمسينات، عوايلهم باليابان دزّولهم رسايل وصور... ورموها من الطيارات.",
+  "img": "A propeller plane flying low over the jungle dropping bundles of letters and photographs.",
+  "part": 6,
+  "prompt": "A propeller plane flying low over the jungle dropping bundles of letters and photographs. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "أونودا شاف صور أهله، وقرا الرسايل... وگال: مزورة. هذا شغل مخابرات.",
+  "img": "Onoda holding a family photograph in the jungle, shaking his head in disbelief.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda holding a family photograph in the jungle, shaking his head in disbelief. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "حتى الجرايد اللي لگاها... جان يقراها ويگول: الأخبار مكذوبة، والحرب بعدها مستمرة.",
+  "img": "Onoda reading an old newspaper in the jungle hideout, frowning, a rifle beside him.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda reading an old newspaper in the jungle hideout, frowning, a rifle beside him. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وبسنة ألف وتسعمية وأربعة وخمسين، رفيقه الثاني انقتل بمواجهة مع الشرطة.",
+  "img": "A gunfight in the jungle at dusk, smoke and muzzle flashes between the trees.",
+  "part": 7,
+  "prompt": "A gunfight in the jungle at dusk, smoke and muzzle flashes between the trees. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "وباليابان... أعلنوا رسمياً إن أونودا ميت.",
+  "img": "An old Japanese family house with an incense stick burning beside a framed soldier photograph.",
+  "part": 7,
+  "prompt": "An old Japanese family house with an incense stick burning beside a framed soldier photograph. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "بس هو جان عايش... ويا رفيق واحد بس، اسمه كوزوكا.",
+  "img": "Onoda and his last comrade Kozuka walking together through the jungle, older and thinner.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda and his last comrade Kozuka walking together through the jungle, older and thinner. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "ثمنطعش سنة بعد... هم الثنين، ويا الغابة.",
+  "img": "Two silhouetted soldiers sitting on a jungle hilltop at sunset looking at the sea.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Two silhouetted soldiers sitting on a jungle hilltop at sunset looking at the sea. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وبسنة ألف وتسعمية واثنين وسبعين، كوزوكا انقتل هو هم... وأونودا بقى وحيد.",
+  "img": "Onoda alone in the jungle at night, sad face, holding his comrade's cap.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda alone in the jungle at night, sad face, holding his comrade's cap. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "عمره صار خمسين... وبعده يلبس نفس البدلة المرگعة، ويحمل نفس البندقية.",
+  "img": "Close-up of Onoda older with grey hair in a heavily patched uniform, holding his rifle.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Close-up of Onoda older with grey hair in a heavily patched uniform, holding his rifle. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "العالم برّه تغيّر كله... صارت طيارات نفاثة، وكومبيوترات، وأغاني جديدة. بس بالغابة، الوقت واگف من ثلاثين سنة.",
+  "img": "Split cinematic view of a modern 1970s city with cars and lights versus a dark silent jungle.",
+  "part": 8,
+  "prompt": "Split cinematic view of a modern 1970s city with cars and lights versus a dark silent jungle. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "ثلاثين سنة... ما شاف أمه، ولا بيته، ولا سمع واحد يحجي ياباني... غير نفسه.",
+  "img": "Onoda writing in a tiny worn notebook by candlelight inside a jungle hideout, lonely.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda writing in a tiny worn notebook by candlelight inside a jungle hideout, lonely. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وبسنة ألف وتسعمية وأربعة وسبعين... وصل للجزيرة شاب ياباني مغامر، اسمه سوزوكي.",
+  "img": "A young Japanese backpacker with long hair and a big backpack arriving on the island by boat.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. A young Japanese backpacker with long hair and a big backpack arriving on the island by boat. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "سوزوكي گال لأصدقائه: آني رايح أدوّر على ثلاث شغلات: باندا، ورجل الثلج، وأونودا!",
+  "img": "The young backpacker laughing with friends in a Japanese cafe, pointing at a map.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. The young backpacker laughing with friends in a Japanese cafe, pointing at a map. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "ونصب خيمته بنص الغابة... ويستنى.",
+  "img": "A small tent glowing at night in a jungle clearing with a tiny campfire.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. A small tent glowing at night in a jungle clearing with a tiny campfire. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وبليلة... طلع عليه أونودا، والبندقية بإيده.",
+  "img": "Onoda stepping out of the dark jungle pointing his rifle at the startled young backpacker by the fire.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda stepping out of the dark jungle pointing his rifle at the startled young backpacker by the fire. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "سوزوكي ما خاف... رفع إيده وگاله بالياباني: أونودا، الإمبراطور والشعب كلهم قلقانين عليك. والحرب خلصت من زمان.",
+  "img": "The young backpacker calmly talking to Onoda by the campfire, Onoda listening suspiciously.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. The young backpacker calmly talking to Onoda by the campfire, Onoda listening suspiciously. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وصاروا أصدقاء... بس أونودا گاله: ما أنزل... إلا إذا قائدي جه بنفسه وأمرني.",
+  "img": "Onoda and the backpacker sitting together by the fire, Onoda shaking his head firmly.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda and the backpacker sitting together by the fire, Onoda shaking his head firmly. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "فسوزوكي رجع لليابان... ودوّر على القائد القديم. لگاه... يبيع كتب.",
+  "img": "An old man in glasses in a small Japanese bookshop surrounded by books, surprised.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. An old man in glasses in a small Japanese bookshop surrounded by books, surprised. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "آذار، ألف وتسعمية وأربعة وسبعين... القائد طار للجزيرة، وصعد للجبل.",
+  "img": "The old former major walking into the jungle with a small group, wearing a hat.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. The old former major walking into the jungle with a small group, wearing a hat. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وقف گدام أونودا... وقرا عليه الأوامر: العمليات العسكرية انتهت.",
+  "img": "The old major reading a paper order aloud to Onoda who stands at attention in the jungle.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. The old major reading a paper order aloud to Onoda who stands at attention in the jungle. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "أونودا وگف ساكت... وبعدين فتح البندقية، وطلّع الطلقات.",
+  "img": "Close-up of Onoda's hands opening his rifle and removing the bullets slowly.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Close-up of Onoda's hands opening his rifle and removing the bullets slowly. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وگال بعدين: بهديك اللحظة... حسيت كل السنين اللي فاتت... راحت هوا.",
+  "img": "Onoda standing alone in the jungle with tears in his eyes, sunlight through the trees.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda standing alone in the jungle with tears in his eyes, sunlight through the trees. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وسلّم سيفه لرئيس الفلبين... والرئيس سامحه.",
+  "img": "Onoda in his old uniform handing his sword to an official at a formal ceremony with soldiers watching.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda in his old uniform handing his sword to an official at a formal ceremony with soldiers watching. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "رجع لليابان، والناس استقبلوه بالآلاف كأنه بطل... بس هو ما عرف بلده. ناطحات سحاب، وسيارات، وتلفزيونات بكل مكان، والشباب ما يعرفون شنو يعني حرب.",
+  "img": "Onoda in a crowded 1970s Tokyo street full of neon signs and cars, looking lost.",
+  "part": 12,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Japanese WWII soldiers in worn, patched khaki Imperial Japanese Army uniforms and field caps with old bolt-action rifles. Lieutenant Hiroo Onoda is thin, short black hair, a serious determined face. Onoda in a crowded 1970s Tokyo street full of neon signs and cars, looking lost. Historically accurate. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "فسافر للبرازيل، واشتغل بمزرعة... وبعدين فتح مدرسة يعلّم بيها الأطفال يعيشون بالطبيعة.",
+  "img": "Old Onoda teaching a group of kids outdoors at a nature camp, smiling, green hills behind.",
+  "part": 12,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Old Onoda teaching a group of kids outdoors at a nature camp, smiling, green hills behind. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "ومات سنة ألفين وأربعطعش... عمره واحد وتسعين سنة.",
+  "img": "A quiet Japanese garden at sunset with a stone lantern and falling leaves.",
+  "part": 12,
+  "prompt": "A quiet Japanese garden at sunset with a stone lantern and falling leaves. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "وانت؟ لو جنت مكانه... جان صدّقت الأوراق، لو كمّلت؟ اكتبها بالتعليقات.",
+  "img": "",
+  "part": 12,
+  "hud": "black",
+  "sfx": "boom"
+ }
+]

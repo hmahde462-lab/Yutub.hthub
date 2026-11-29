@@ -1,0 +1,294 @@
+[
+ {
+  "vo": "تخيّل... الساعة وحدة ونص بالليل، والمدينة كلها نايمة. وفجأة... انفجار يهز الأرض.",
+  "img": "A huge nuclear power plant at night with a sudden bright explosion lighting the sky.",
+  "part": 1,
+  "prompt": "A huge nuclear power plant at night with a sudden bright explosion lighting the sky. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "وبالسما ضو أزرق غريب، والناس واگفين بالبلكونات يباوعون... وما يدرون إن الموت بالهوا.",
+  "img": "People standing on apartment balconies at night watching a strange blue glow in the distance.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. People standing on apartment balconies at night watching a strange blue glow in the distance. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "تشيرنوبل... الليلة اللي احترگت بيها الدنيا.",
+  "img": "",
+  "part": 1,
+  "hud": "title",
+  "sfx": "boom"
+ },
+ {
+  "vo": "أخطر كارثة نووية بالتاريخ... شلون صارت؟ ومنو اللي أنقذ أوروبا؟ هاي قصة حقيقية.",
+  "img": "An abandoned Ferris wheel in a ghost town under a grey sky, silent.",
+  "part": 1,
+  "prompt": "An abandoned Ferris wheel in a ghost town under a grey sky, silent. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "ستة وعشرين نيسان، ألف وتسعمية وستة وثمانين... الاتحاد السوفيتي، بأوكرانيا.",
+  "img": "The Chernobyl nuclear power plant on a calm spring day in 1986, cooling towers and blocks.",
+  "part": 2,
+  "prompt": "The Chernobyl nuclear power plant on a calm spring day in 1986, cooling towers and blocks. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people.",
+  "hud": "day",
+  "day": "١٩٨٦م"
+ },
+ {
+  "vo": "محطة تشيرنوبل النووية... وقربها مدينة جديدة وحلوة اسمها بريبيات، بيها خمسين ألف إنسان.",
+  "img": "A modern Soviet city with apartment blocks, parks and families walking, 1986.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. A modern Soviet city with apartment blocks, parks and families walking, 1986. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "بهديك الليلة، المهندسين جانوا يسوّون تجربة على المفاعل الرابع... تجربة أمان.",
+  "img": "Engineers in white coats in the reactor control room preparing a test, focused.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Engineers in white coats in the reactor control room preparing a test, focused. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "بس التجربة تأخرت ساعات... والفريق الليلي ما جان مستعد إلها زين.",
+  "img": "A tired night-shift engineer rubbing his eyes in front of a control panel full of dials.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. A tired night-shift engineer rubbing his eyes in front of a control panel full of dials. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "خففوا طاقة المفاعل لدرجة خطرة... وطفّوا أنظمة الأمان حتى تكمل التجربة.",
+  "img": "Close-up of hands switching off safety switches on a 1980s control panel.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Close-up of hands switching off safety switches on a 1980s control panel. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "والمفاعل نفسه بيه عيب بالتصميم... محد گالهم عليه.",
+  "img": "A technical diagram of reactor control rods inside a dark reactor core, ominous glow.",
+  "part": 3,
+  "prompt": "A technical diagram of reactor control rods inside a dark reactor core, ominous glow. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "الساعة وحدة وثلث... الطاقة صعدت مرة وحدة، بسرعة جنونية.",
+  "img": "A control panel needle jumping into the red zone, warning lights flashing.",
+  "part": 3,
+  "prompt": "A control panel needle jumping into the red zone, warning lights flashing. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "واحد من المهندسين ضغط زر الطوارئ... بس فات الوقت.",
+  "img": "An engineer slamming a big red emergency button, alarm lights all around.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. An engineer slamming a big red emergency button, alarm lights all around. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "انفجاران... وغطا المفاعل، وزنه ألف طن، طار بالهوا مثل الورقة.",
+  "img": "The reactor building exploding, a massive concrete lid flying up in fire and smoke.",
+  "part": 4,
+  "prompt": "The reactor building exploding, a massive concrete lid flying up in fire and smoke. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "والنار طلعت، ودخان مشع صعد للسما... أكثر من أربعمية مرة من قنبلة هيروشيما.",
+  "img": "A column of glowing smoke rising from the destroyed reactor into the night sky.",
+  "part": 4,
+  "prompt": "A column of glowing smoke rising from the destroyed reactor into the night sky. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "وبغرفة التحكم... المسؤولين ما صدقوا. گالوا: المفاعل سليم، بس الخزان انفجر.",
+  "img": "Shocked officials in the control room arguing, one shaking his head in denial.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Shocked officials in the control room arguing, one shaking his head in denial. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وجهاز قياس الإشعاع وگف على أعلى رقم عنده... لأن الإشعاع جان أكبر من قدرته.",
+  "img": "Close-up of an old Soviet radiation meter with its needle stuck at maximum.",
+  "part": 4,
+  "prompt": "Close-up of an old Soviet radiation meter with its needle stuck at maximum. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "وصلوا رجال الإطفاء بدقايق... بدون أي حماية، بس بدلات القماش.",
+  "img": "Firefighters in canvas uniforms jumping out of red fire trucks near the burning reactor.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Firefighters in canvas uniforms jumping out of red fire trucks near the burning reactor. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "صعدوا فوق السطح يطفون النار... ومحد گالهم إنهم دا يمشون على قطع مشعة.",
+  "img": "Firefighters on the roof spraying water at fires among glowing debris at night.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Firefighters on the roof spraying water at fires among glowing debris at night. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "بعد ساعة، صاروا يتقيأون... ووجوههم احمرت، كأنها محروقة بالشمس.",
+  "img": "A firefighter kneeling on the ground, sick, while his comrade holds his shoulder.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. A firefighter kneeling on the ground, sick, while his comrade holds his shoulder. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وأغلبهم... ماتوا بالأسابيع اللي بعدها. بس النار انطفت.",
+  "img": "A row of firefighter helmets placed on a bench in a quiet hospital corridor.",
+  "part": 5,
+  "prompt": "A row of firefighter helmets placed on a bench in a quiet hospital corridor. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "وبالصبح... بريبيات صحت عادي. الأطفال بالمدارس، وأعراس، والناس يتمشون.",
+  "img": "Children walking to school in Pripyat on a sunny morning, unaware of danger.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Children walking to school in Pripyat on a sunny morning, unaware of danger. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "والحكومة ساكتة... ما گالت للناس أي شي. يوم كامل، والناس يتنفسون الإشعاع.",
+  "img": "Soviet officials in a closed meeting room smoking and talking quietly.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Soviet officials in a closed meeting room smoking and talking quietly. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وباليوم الثاني... جت مئات الباصات. گالولهم: خذوا أغراض لثلاث أيام بس.",
+  "img": "Hundreds of buses lined up on a city street with families carrying small bags.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Hundreds of buses lined up on a city street with families carrying small bags. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "طلعوا الناس... وما رجعوا أبد. خمسين ألف إنسان تركوا بيوتهم بساعات.",
+  "img": "A long line of buses leaving the city, a woman looking back through the window.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. A long line of buses leaving the city, a woman looking back through the window. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وبعد يومين، بالسويد... محطة نووية بعيدة ألف كيلومتر، صفّرت إنذاراتها.",
+  "img": "A Swedish nuclear plant worker setting off a radiation alarm at the entrance gate.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. A Swedish nuclear plant worker setting off a radiation alarm at the entrance gate. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "فحصوا... ولگوا الإشعاع جاي من الاتحاد السوفيتي. وهنا العالم كله عرف.",
+  "img": "Scientists in Sweden looking at a weather map showing wind coming from the east.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Scientists in Sweden looking at a weather map showing wind coming from the east. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "والسوفييت اضطروا يعترفون... بخبر قصير بالتلفزيون، عشرين ثانية بس.",
+  "img": "A 1980s Soviet TV news anchor reading a short announcement in a studio.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. A 1980s Soviet TV news anchor reading a short announcement in a studio. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "بس الكارثة الحقيقية... جانت بعدها جاية.",
+  "img": "Dark clouds over the damaged reactor, an ominous red glow inside.",
+  "part": 7,
+  "prompt": "Dark clouds over the damaged reactor, an ominous red glow inside. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "لگوا إن المفاعل بعده يحترگ... وتحته مسبح مي ضخم.",
+  "img": "Underground flooded basement corridors beneath the reactor, dark water reflecting light.",
+  "part": 8,
+  "prompt": "Underground flooded basement corridors beneath the reactor, dark water reflecting light. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "إذا الحمم النووية وصلت للمي... انفجار ثاني، أكبر بكثير، يمكن يخلي نص أوروبا ما ينسكن.",
+  "img": "A glowing lava-like nuclear mass slowly creeping down a concrete corridor.",
+  "part": 8,
+  "prompt": "A glowing lava-like nuclear mass slowly creeping down a concrete corridor. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "لازم أحد ينزل بالمي، بالظلام، ويفتح الصمامات حتى تفرغ... ومحد يدري إذا يرجع.",
+  "img": "Three men in rubber suits looking at a dark flooded tunnel entrance, flashlights in hand.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Three men in rubber suits looking at a dark flooded tunnel entrance, flashlights in hand. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وتطوعوا ثلاث رجال... مهندسين عاديين. نزلوا، ولگوا الصمامات، وفتحوها.",
+  "img": "Three men wading through dark waist-deep water in a tunnel, flashlights shining.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Three men wading through dark waist-deep water in a tunnel, flashlights shining. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "والكل يتوقع يموتون بأيام... بس اثنين منهم عاشوا لسنين طويلة بعدها.",
+  "img": "Three men in rubber suits walking out of a tunnel into daylight, exhausted but alive.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Three men in rubber suits walking out of a tunnel into daylight, exhausted but alive. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وبعدهم جوا مئات الآلاف... سمّوهم المصفّين.",
+  "img": "Thousands of workers in protective suits and masks gathering near the plant.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Thousands of workers in protective suits and masks gathering near the plant. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "عمال المناجم حفروا نفق تحت المفاعل... بالحر، وبدون ملابس، لأن الحر لا يُطاق.",
+  "img": "Coal miners digging a tunnel underground in extreme heat, sweaty, lit by headlamps.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Coal miners digging a tunnel underground in extreme heat, sweaty, lit by headlamps. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "والروبوتات خربت من الإشعاع على السطح... فدزّوا بشر. كل واحد عنده تسعين ثانية بس.",
+  "img": "Men in heavy lead aprons shoveling radioactive debris on a rooftop, racing against time.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. Men in heavy lead aprons shoveling radioactive debris on a rooftop, racing against time. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "تسعين ثانية... يرمي كم كرك من الركام، ويركض. وهاي كانت حصته من الإشعاع لكل حياته.",
+  "img": "A worker running back from the roof edge after throwing debris, a supervisor holding a stopwatch.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. A worker running back from the roof edge after throwing debris, a supervisor holding a stopwatch. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "وبنوا تابوت كونكريت ضخم فوق المفاعل... حتى يدفنون الوحش.",
+  "img": "A giant concrete sarcophagus being built over the destroyed reactor with cranes.",
+  "part": 10,
+  "prompt": "A giant concrete sarcophagus being built over the destroyed reactor with cranes. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "وسيّجوا منطقة ثلاثين كيلومتر حوالين المحطة... ممنوع أي إنسان يسكن بيها.",
+  "img": "A rusty fence with radiation warning signs at the edge of a forest exclusion zone.",
+  "part": 10,
+  "prompt": "A rusty fence with radiation warning signs at the edge of a forest exclusion zone. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "بريبيات صارت مدينة أشباح... الدمى بالصفوف، والصحون على الميز، والساعات واگفة.",
+  "img": "An abandoned classroom in Pripyat with dusty desks, an old doll and gas masks on the floor.",
+  "part": 10,
+  "prompt": "An abandoned classroom in Pripyat with dusty desks, an old doll and gas masks on the floor. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "رسمياً، ماتوا واحد وثلاثين إنسان بالأيام الأولى... بس آلاف غيرهم مرضوا بالسنين اللي بعدها.",
+  "img": "A quiet memorial with flowers and candles in front of a monument at dusk.",
+  "part": 11,
+  "prompt": "A quiet memorial with flowers and candles in front of a monument at dusk. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "والغريب... إن الطبيعة رجعت. ذياب، وخيول، وغزلان، تعيش هسه بالمدينة المهجورة.",
+  "img": "Wild horses and deer walking through overgrown empty streets of a ghost town.",
+  "part": 11,
+  "prompt": "Wild horses and deer walking through overgrown empty streets of a ghost town. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "وبسنة ألفين وستطعش، غطوا التابوت القديم بقبة حديد عملاقة... حتى تحمي العالم مية سنة لگدام.",
+  "img": "A gigantic steel arch structure sliding over the old reactor building, sunny day.",
+  "part": 11,
+  "prompt": "A gigantic steel arch structure sliding over the old reactor building, sunny day. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "وصارت تشيرنوبل درس للعالم كله: الكذب ممكن يكون أخطر من أي انفجار.",
+  "img": "A dramatic view of the plant behind the new giant arch at sunset, birds flying.",
+  "part": 11,
+  "prompt": "A dramatic view of the plant behind the new giant arch at sunset, birds flying. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "رجال الإطفاء، والغطاسين الثلاثة، وعمال المناجم... ناس عاديين، أنقذوا ملايين ما يعرفوهم.",
+  "img": "A group of tired workers and firefighters standing together, looking at the sunrise.",
+  "part": 12,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Soviet Union in 1986: nuclear plant workers in white coats and white caps, firefighters in heavy canvas uniforms and helmets, a 1980s Soviet control room with grey panels and many dials. A group of tired workers and firefighters standing together, looking at the sunrise. Historically accurate 1986. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "واليوم، أكو سياح يزورون المنطقة... يمشون بنفس الشوارع، وبإيدهم جهاز يقيس الإشعاع، ويطگطگ كل ما يقربون.",
+  "img": "Tourists with a guide holding a Geiger counter walking through an abandoned street of Pripyat.",
+  "part": 12,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Tourists with a guide holding a Geiger counter walking through an abandoned street of Pripyat. Cinematic lighting. Wide shot, 16:9, no readable text, no logos."
+ },
+ {
+  "vo": "بس بعض الأماكن هناك... راح تبقى خطرة عشرين ألف سنة. يعني أطول من كل تاريخ البشر المكتوب.",
+  "img": "Close-up of a rusty radiation warning sign on a dark misty forest path.",
+  "part": 12,
+  "prompt": "Close-up of a rusty radiation warning sign on a dark misty forest path. Cinematic, photorealistic, historically accurate, 16:9, no readable text, no logos, no people."
+ },
+ {
+  "vo": "وانت؟ لو گالولك: انزل للمي المشع حتى تنقذ الملايين... تنزل، لو ترفض؟ اكتبها بالتعليقات.",
+  "img": "",
+  "part": 12,
+  "hud": "black",
+  "sfx": "boom"
+ }
+]
