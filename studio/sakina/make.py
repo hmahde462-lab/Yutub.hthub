@@ -96,11 +96,11 @@ def main():
         off += cards[i - 1]['d']
         fil.append(f'[{last}][v{i}]xfade=transition=fade:duration={FD}:offset={off:.3f}[x{i}]')
         last = f'x{i}'
-    fil.append(f'[{last}]fade=t=in:d=0.4,fade=t=out:st={total - 0.4:.3f}:d=0.4[out]')
+    fil.append(f'[{last}]fade=t=in:d=0.4,fade=t=out:st={total - 0.4:.3f}:d=0.4,format=yuv420p[out]')
     outdir = os.path.join(ROOT, 'videos', 'sakina'); os.makedirs(outdir, exist_ok=True)
     out = os.path.join(outdir, f'{tag}.mp4')
     sh('ffmpeg', '-y', *inputs, '-i', os.path.join(work, 'audio.m4a'), '-filter_complex', ';'.join(fil),
-       '-map', '[out]', '-map', f'{len(cards)}:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20',
+       '-map', '[out]', '-map', f'{len(cards)}:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1',
        '-c:a', 'aac', '-b:a', '160k', '-t', f'{total:.3f}', '-movflags', '+faststart', out)
 
     rng = ar(a1) + (f'–{ar(a2)}' if a2 != a1 else '')
