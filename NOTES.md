@@ -141,3 +141,5 @@
 - Title scores: onoda 88, firnas 89, chernobyl 80→new title 87. Thumbs: onoda 62 (cluttered), firnas 77, chernobyl 94.
 - Fixed: tags Spartans, AsiaCup long (title typo), AsiaCup short title, GTA short tags.
 - Keyword: "قصص واقعية" 133K/mo comp 46 (better than "قصة حقيقية" comp 67).
+- Onoda thumb v3 (split 1945/1974 + "٢٩ سنة؟!") = 76 (old 62, v2 51). Now videos/long/onoda-thumb.jpg.
+- Titles: mutanabbi 85, hikma 84, hammurabi 85, gilgamesh 88, musashi 95. Credits left ~15.
