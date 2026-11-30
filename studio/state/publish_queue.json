@@ -698,7 +698,7 @@
   "story": "jessop",
   "part": "12",
   "time": "2026-12-17 21:30",
-  "done": false,
+  "done": true,
   "title": "«الآنسة التي لا تغرق»… انت تركب سفينة؟ 👇 | الجزء 12",
   "text": "قصة حقيقية: فيوليت جيسوب نجت من 3 سفن غرقت 🚢\nالقصة الكاملة بالقناة 👆\n#قصص_حقيقية #التايتانك #shorts",
   "tags": [
@@ -710,7 +710,9 @@
   "categoryId": 27,
   "publishAt": "2026-12-17T21:30:00+03:00",
   "video": "videos/shorts/jessop/jessop-part12.mp4",
-  "note": "vidiq (moved from metricool, draft there)"
+  "note": "vidiq (moved from metricool, draft there)",
+  "postId": "60953a19-b1d3-4fca-b633-7d6614c80458",
+  "url": "https://www.youtube.com/watch?v=Kn5VLwkZljs"
  },
  {
   "story": "shackleton",
@@ -725,7 +727,7 @@
   "story": "shackleton",
   "part": "1",
   "time": "2026-12-19 17:30",
-  "done": false,
+  "done": true,
   "title": "28 رجال عالقين بالجليد… ومحد يعرف وينهم 😨 | الجزء 1",
   "text": "قصة نجاة حقيقية: 28 رجال عالقين بالجليد 497 يوم ❄️\nالقصة الكاملة بالقناة 👆\n#قصة_نجاة_حقيقية #شاكلتون #shorts",
   "tags": [
@@ -737,13 +739,15 @@
   "categoryId": 27,
   "publishAt": "2026-12-19T17:30:00+03:00",
   "video": "videos/shorts/shackleton/shackleton-part1.mp4",
-  "note": "vidiq (moved from metricool, draft there)"
+  "note": "vidiq (moved from metricool, draft there)",
+  "postId": "fbb0b95f-d6fa-4c0f-b4fd-4322701a1931",
+  "url": "https://www.youtube.com/watch?v=ya_CYSOBG-0"
  },
  {
   "story": "shackleton",
   "part": "2",
   "time": "2026-12-19 21:30",
-  "done": false,
+  "done": true,
   "title": "رحلة محد سواها قبل… وسفينة اسمها «التحمّل» 🚢 | الجزء 2",
   "text": "قصة نجاة حقيقية: 28 رجال عالقين بالجليد 497 يوم ❄️\nالقصة الكاملة بالقناة 👆\n#قصة_نجاة_حقيقية #شاكلتون #shorts",
   "tags": [
@@ -755,7 +759,9 @@
   "categoryId": 27,
   "publishAt": "2026-12-19T21:30:00+03:00",
   "video": "videos/shorts/shackleton/shackleton-part2.mp4",
-  "note": "vidiq (moved from metricool, draft there)"
+  "note": "vidiq (moved from metricool, draft there)",
+  "postId": "26cc59a7-31bf-4f10-b7f3-bc29bd1d3830",
+  "url": "https://www.youtube.com/watch?v=y3M4ZHWwf3c"
  },
  {
   "story": "shackleton",
