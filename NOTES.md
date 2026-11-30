@@ -143,3 +143,4 @@
 - Keyword: "قصص واقعية" 133K/mo comp 46 (better than "قصة حقيقية" comp 67).
 - Onoda thumb v3 (split 1945/1974 + "٢٩ سنة؟!") = 76 (old 62, v2 51). Now videos/long/onoda-thumb.jpg.
 - Titles: mutanabbi 85, hikma 84, hammurabi 85, gilgamesh 88, musashi 95. Credits left ~15.
+- Spartans retention: no data yet (too new). Kahraba ep4 title = 89 (kept). Firnas split thumb = 45 → kept original (77). vidIQ credits ≈ 0 until 29/12.
