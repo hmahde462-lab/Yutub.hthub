@@ -34,6 +34,9 @@ body{width:${W}px;height:${H}px;overflow:hidden;direction:rtl;
 .rec{font-family:Amiri;font-size:${cfg.long ? 28 : 36}px;color:#cfc4a2;margin-top:2px}
 .sig{font-family:Ruqaa;font-size:${cfg.long ? 34 : 44}px;color:#f3ecd6;opacity:.9;margin-top:10px}
 .sig svg{display:block;margin:2px auto 0}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.42) 0%,rgba(0,0,0,.55) 60%,rgba(0,0,0,.75) 100%)}
+.ayah.onbg{text-shadow:0 2px 14px rgba(0,0,0,.85),0 0 3px rgba(0,0,0,.9)}
 `;
 
 (async () => {
@@ -43,9 +46,9 @@ body{width:${W}px;height:${H}px;overflow:hidden;direction:rtl;
     const c = cfg.cards[i];
     const html = path.join(cfg.out, 'card.html');
     fs.writeFileSync(html, `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>
-<div class="pat"></div><div class="frame"></div><div class="frame2"></div>
-<div class="head"><div class="sura">سورة ${cfg.sura}</div><div class="rng">${cfg.range}</div></div>
-<div class="box"><div class="ayah" id="t">${c.words.map((w, k) => `<span class="w" id="w${k}">${w}</span>`).join(' ')}${c.n ? ` <span class="num">﴿${c.n}﴾</span>` : ''}</div></div>
+${c.bg ? `<div class="bg" style="background-image:url('file://${c.bg}')"></div><div class="shade"></div>` : '<div class="pat"></div>'}<div class="frame"></div><div class="frame2"></div>
+<div class="head"><div class="sura">سورة ${c.sura || cfg.sura}</div><div class="rng">${c.range || cfg.range}</div></div>
+<div class="box"><div class="ayah${c.bg ? ' onbg' : ''}" id="t">${c.words.map((w, k) => `<span class="w" id="w${k}">${w}</span>`).join(' ')}${c.n ? ` <span class="num">﴿${c.n}﴾</span>` : ''}</div></div>
 <div class="foot"><div class="brand">سكينة</div><div class="rec">بصوت القارئ أحمد العجمي</div>
 <div class="sig">حميد مهدي<svg width="200" height="16" viewBox="0 0 300 22"><path d="M6 14 C80 2,150 22,220 10 S285 6,294 12" stroke="#e8c766" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div></div>
 </body></html>`);
