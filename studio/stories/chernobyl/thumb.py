@@ -5,7 +5,7 @@ F = 'NotoNaskhArabic-Bold.ttf'
 def font(sz): return ImageFont.truetype(F, sz, layout_engine=ImageFont.Layout.RAQM)
 def text(d, xy, t, sz, fill, stroke=10, anchor='ra'):
     d.text(xy, t, font=font(sz), fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0), direction='rtl', language='ar', anchor=anchor)
-bg = Image.open('img_jpg/1.jpg').convert('RGB').resize((W, H), Image.LANCZOS)
+bg = Image.open('img_jpg/12.jpg').convert('RGB').resize((W, H), Image.LANCZOS)
 bg = ImageEnhance.Contrast(ImageEnhance.Color(bg).enhance(1.25)).enhance(1.1)
 # dark gradient on the right for text
 ov = Image.new('L', (W, H), 0); g = ImageDraw.Draw(ov)
