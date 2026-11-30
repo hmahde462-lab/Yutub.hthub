@@ -134,3 +134,10 @@
 
 - **28/11**: كل الطوال انعادت بصوت خلفية واطي + مؤثرات Epidemic (studio/sfx/<slug>/map.json، الـmp3 ما ينرفع). الشورتات NOSFX. الإسبارطيين: المستخدم نشره بنفسه؛ النسخ القديمة (wTrjz-5J_2g، 3tDp3jFbh7o) خاص. نبوخذنصر الجديد يُنشر 29/11 (trig_011EAo89T2MnmbD8k2txVk6E) لموعد 30/11. أبولو 13 (6/12) وبرمودا (8/12) مسودات تُنشر 30/11 (trig_014kDEEt8t4QpR4n1ydaVhb4). الكهرباء ح3/ح4: المستخدم ينشرهن بنفسه بدون شورتات. فيغما الحالي: ملف nmNYTRHAhF6AHHGtcb3G10. محاذاة بدون Gemini: studio/stories/offalign.py ثم cut2.py.
 - **29/11**: vidIQ صار حساب ba770736… (storage 2955e90d). نُشرت عليه: الكهرباء ح3 (E8or7KCvXdM، اليوم 20:00)، أبولو 13 (-PdWwAhwe8w، 6/12)، برمودا (8/12). تذكير 30/11 للطوال انحذف. نبوخذنصر الجديد nzOO4_uLr3Q (30/11). الكهرباء ح4 على المستخدم.
+
+## 30/11 vidIQ audit (~100 credits)
+- Nov: shorts 29.9K views vs long 309. Traffic: Shorts feed 28.1K, search 1.3K. Iraq 59%, Syria/Egypt/Algeria next.
+- Top: Egypt stickman 3.9K, Kahraba teaser 3.4K, GTA6 Hamoudi 1.9K (112% retention).
+- Title scores: onoda 88, firnas 89, chernobyl 80→new title 87. Thumbs: onoda 62 (cluttered), firnas 77, chernobyl 94.
+- Fixed: tags Spartans, AsiaCup long (title typo), AsiaCup short title, GTA short tags.
+- Keyword: "قصص واقعية" 133K/mo comp 46 (better than "قصة حقيقية" comp 67).
