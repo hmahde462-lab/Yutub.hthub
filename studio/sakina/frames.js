@@ -25,6 +25,10 @@ body{width:${W}px;height:${H}px;overflow:hidden;direction:rtl;
  display:flex;align-items:center;justify-content:center}
 .ayah{font-family:Quran;text-align:center;line-height:1.9;color:#fbf6e6;text-shadow:0 2px 12px rgba(0,0,0,.45)}
 .num{font-family:Quran;color:#e8c766}
+.w{transition:none;color:#fbf6e6}
+.w.on{color:#f4cf5d;text-shadow:0 0 18px rgba(244,207,93,.75),0 0 4px rgba(244,207,93,.9),0 3px 0 #7a5a12}
+.w.past{color:#fbf6e6}
+.w.fut{color:rgba(251,246,230,.72)}
 .foot{position:absolute;bottom:${cfg.long ? 80 : 200}px;left:0;right:0;text-align:center}
 .brand{font-family:Ruqaa;font-size:${cfg.long ? 50 : 64}px;color:#e8c766}
 .rec{font-family:Amiri;font-size:${cfg.long ? 28 : 36}px;color:#cfc4a2;margin-top:2px}
@@ -41,7 +45,7 @@ body{width:${W}px;height:${H}px;overflow:hidden;direction:rtl;
     fs.writeFileSync(html, `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>
 <div class="pat"></div><div class="frame"></div><div class="frame2"></div>
 <div class="head"><div class="sura">سورة ${cfg.sura}</div><div class="rng">${cfg.range}</div></div>
-<div class="box"><div class="ayah" id="t">${c.text}${c.n ? ` <span class="num">﴿${c.n}﴾</span>` : ''}</div></div>
+<div class="box"><div class="ayah" id="t">${c.words.map((w, k) => `<span class="w" id="w${k}">${w}</span>`).join(' ')}${c.n ? ` <span class="num">﴿${c.n}﴾</span>` : ''}</div></div>
 <div class="foot"><div class="brand">سكينة</div><div class="rec">بصوت القارئ أحمد العجمي</div>
 <div class="sig">حميد مهدي<svg width="200" height="16" viewBox="0 0 300 22"><path d="M6 14 C80 2,150 22,220 10 S285 6,294 12" stroke="#e8c766" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div></div>
 </body></html>`);
@@ -55,7 +59,14 @@ body{width:${W}px;height:${H}px;overflow:hidden;direction:rtl;
         s -= 2; t.style.fontSize = s + 'px';
       }
     }, cfg.long);
-    await p.screenshot({ path: path.join(cfg.out, `c${String(i).padStart(3, '0')}.png`) });
+    for (let j = 0; j < c.states.length; j++) {
+      await p.evaluate((hl) => {
+        document.querySelectorAll('.w').forEach((e, k) => {
+          e.className = 'w ' + (k === hl ? 'on' : k < hl ? 'past' : 'fut');
+        });
+      }, c.states[j].hl);
+      await p.screenshot({ path: path.join(cfg.out, `c${String(i).padStart(3, '0')}_${String(j).padStart(3, '0')}.png`) });
+    }
   }
   await b.close();
 })();
