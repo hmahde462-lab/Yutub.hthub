@@ -638,7 +638,7 @@
   "story": "jessop",
   "part": "9",
   "time": "2026-12-16 17:30",
-  "done": false,
+  "done": true,
   "title": "رجعت للبحر… ممرضة على سفينة ثالثة 🏥 | الجزء 9",
   "text": "قصة حقيقية: فيوليت جيسوب نجت من 3 سفن غرقت 🚢\nالقصة الكاملة بالقناة 👆\n#قصص_حقيقية #التايتانك #shorts",
   "tags": [
@@ -650,13 +650,15 @@
   "categoryId": 27,
   "publishAt": "2026-12-16T17:30:00+03:00",
   "video": "videos/shorts/jessop/jessop-part9.mp4",
-  "note": "vidiq (moved from metricool, draft there)"
+  "note": "vidiq (moved from metricool, draft there)",
+  "postId": "53d532ea-6622-4dd0-81cb-63eb9421b009",
+  "url": "https://www.youtube.com/watch?v=I-NNk7lg3Ts"
  },
  {
   "story": "jessop",
   "part": "10",
   "time": "2026-12-16 21:30",
-  "done": false,
+  "done": true,
   "title": "انفجار! وهي ركضت تجيب فرشاة أسنانها 🪥 | الجزء 10",
   "text": "قصة حقيقية: فيوليت جيسوب نجت من 3 سفن غرقت 🚢\nالقصة الكاملة بالقناة 👆\n#قصص_حقيقية #التايتانك #shorts",
   "tags": [
@@ -668,13 +670,15 @@
   "categoryId": 27,
   "publishAt": "2026-12-16T21:30:00+03:00",
   "video": "videos/shorts/jessop/jessop-part10.mp4",
-  "note": "vidiq (moved from metricool, draft there)"
+  "note": "vidiq (moved from metricool, draft there)",
+  "postId": "4fc5eb7a-4285-4a5f-86cb-77c7cb644033",
+  "url": "https://www.youtube.com/watch?v=AlsxFSMnHuU"
  },
  {
   "story": "jessop",
   "part": "11",
   "time": "2026-12-17 17:30",
-  "done": false,
+  "done": true,
   "title": "القارب ينسحب للمراوح… فقفزت! 😱 | الجزء 11",
   "text": "قصة حقيقية: فيوليت جيسوب نجت من 3 سفن غرقت 🚢\nالقصة الكاملة بالقناة 👆\n#قصص_حقيقية #التايتانك #shorts",
   "tags": [
@@ -686,7 +690,9 @@
   "categoryId": 27,
   "publishAt": "2026-12-17T17:30:00+03:00",
   "video": "videos/shorts/jessop/jessop-part11.mp4",
-  "note": "vidiq (moved from metricool, draft there)"
+  "note": "vidiq (moved from metricool, draft there)",
+  "postId": "5848ab57-f778-439e-91ba-e4aa44f77f9f",
+  "url": "https://www.youtube.com/watch?v=6QI8CyCteLo"
  },
  {
   "story": "jessop",
