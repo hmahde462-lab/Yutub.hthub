@@ -24,8 +24,17 @@ cp -r studio/hamoudi-clash studio/hamoudi-<topic>   # keeps engine/, film.js, so
 - Camera: `cam(ctx, zoom, cx, cy, rot, dx, dy)`: POV, close-ups (s=2), punch-in + dutch angle on the joke word, low angle for Mama, shakes on hits, `whip()` streak transitions on cuts, flashes on big hits.
 - 6–7 shots in ~13s: hook in the first 2s (POV of the game screen).
 
+## Realistic heads on cartoon bodies (the "strong style", part 2+)
+Reference project: `studio/hamoudi-minecraft/` (`realHead()`, `hamBody()`, `mamaBody()`; heads in `assets/heads/`).
+- Generate ONE 2x2 expression sheet per character so the face stays the same: Canva `generate-image` (free) with a pure green (#00FF00) background prompt.
+- Canva only gives a 200px preview: wrap the image with `create-design` (references: [media_id], "full-bleed, nothing else"), `export-design` PNG → download from `export-download.canva.com` (allowed host) at 1080².
+- Key + crop with the Python snippet in NOTES.md (green dominance alpha, spill suppression, 8px seam trim). Reuse the existing `h_*` / `m_*` heads for new episodes: same faces = same characters.
+- Talking = the lower jaw stretches down below `mouthY` (no dark gap), plus head bob/tilt. Light the face with `tint` (monitor cyan, candle orange, moon blue) and `rim`.
+- Figma `generate_image` needs paid AI credits on this account; ElevenLabs images cost 150-800 credits (free plan: 10k/month).
+
 ## Real game art
-Fetch real card/chest art from `https://raw.githubusercontent.com/RoyaleAPI/cr-api-assets/master/` (`cards/<name>.png` 302×363, `chests/chest-<type>.png`). Other CDNs are blocked by the proxy. Upscale 2× with Lanczos + unsharp into `assets/`, load in `init()` via `Studio.loadImage`. Fan content under Supercell's Fan Content Policy: no logos as our branding, no claims of being official.
+Fetch real card/chest art from `https://raw.githubusercontent.com/RoyaleAPI/cr-api-assets/master/` (`cards/<name>.png` 302×363, `chests/chest-<type>.png`). Other CDNs are blocked by the proxy.
+Minecraft: `https://raw.githubusercontent.com/InventivetalentDev/minecraft-assets/1.20.4/assets/minecraft/textures/` (block/, item/, entity/creeper/creeper.png, gui/sprites/hud/, particle/explosion_N). Draw with `imageSmoothingEnabled = false`; grass_block_top and oak_leaves are grey (multiply green). Upscale 2× with Lanczos + unsharp into `assets/`, load in `init()` via `Studio.loadImage`. Fan content under Supercell's Fan Content Policy: no logos as our branding, no claims of being official.
 
 ## Voices (ElevenLabs via the MCP Flows tools, not the REST API: the API returns 402 for these voices on the free plan)
 - Hamoudi: `EHjxqqpt8CoDmTRHAP7P` (Osama, Iraqi). Mama: `AHbaqQt1RVWdzjGu18Q4` (Leen; there is no Iraqi female voice, so write her lines in Iraqi spelling).
