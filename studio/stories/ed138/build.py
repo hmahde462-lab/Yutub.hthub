@@ -92,14 +92,14 @@ def overlay(i, x):
         p = Image.new('RGBA', (W, H), (0, 0, 0, 0)); im = text_img('٣٠ يوم', 220, (255, 214, 90), 10)
         p.alpha_composite(im, ((W - im.width) // 2, 300)); p.save(f'ov/pop{i:02d}.png'); pop = f'ov/pop{i:02d}.png'
     if hud == 'title':
-        p = Image.new('RGBA', (W, H), (0, 0, 0, 170)); a = text_img('الجندي اللي ما استسلم', 110, (255, 255, 255), 8); b = text_img('هيرو أونودا', 140, (255, 214, 90), 9); c = text_img('قصة حقيقية', 80, (230, 230, 230), 6)
+        p = Image.new('RGBA', (W, H), (0, 0, 0, 170)); a = text_img('العالم الجديد ورا بلوتو', 110, (255, 255, 255), 8); b = text_img('2026 ED138', 140, (255, 214, 90), 9); c = text_img('قصة حقيقية', 80, (230, 230, 230), 6)
         p.alpha_composite(a, ((W - a.width) // 2, 230)); p.alpha_composite(b, ((W - b.width) // 2, 420)); p.alpha_composite(c, ((W - c.width) // 2, 700))
         p.save(f'ov/pop{i:02d}.png'); pop = f'ov/pop{i:02d}.png'
     if hud == 'day':
         p = Image.new('RGBA', (W, H), (0, 0, 0, 0)); im = text_img(ar(s[i].get('day', '')), 96, (255, 214, 90), 8)
         p.alpha_composite(im, ((W - im.width) // 2, 140)); p.save(f'ov/pop{i:02d}.png'); pop = f'ov/pop{i:02d}.png'
     if hud == 'black':
-        p = Image.new('RGBA', (W, H), (0, 0, 0, 0)); im = text_img('تصدّق لو تكمّل؟', 120, (255, 255, 255), 0)
+        p = Image.new('RGBA', (W, H), (0, 0, 0, 0)); im = text_img('تتوقع اكو كوكب تاسع؟', 120, (255, 255, 255), 0)
         p.alpha_composite(im, ((W - im.width) // 2, (H - im.height) // 2 - 40)); p.save(f'ov/pop{i:02d}.png'); pop = f'ov/pop{i:02d}.png'
     return pop
 
