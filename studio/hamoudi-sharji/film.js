@@ -561,7 +561,7 @@
     ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip();
     if (a < 0.55) {
       ctx.fillStyle = '#000'; ctx.fillRect(x, y, w, h);
-      const q = ease.outBack(clamp(a / 0.2), 2); ctx.save(); ctx.translate(540, 830); ctx.scale(q, q); rr(ctx, -70, -70, 140, 140, 18, '#F2C23B', 0); txt(ctx, 'R*', 0, 30, { size: 80, align: 'center', color: '#111' }); ctx.restore();
+      const q = 1 + 0.06 * Math.sin(a * 12) * Math.exp(-a * 5); ctx.save(); ctx.translate(540, 830); ctx.scale(q, q); rr(ctx, -70, -70, 140, 140, 18, '#F2C23B', 0); txt(ctx, 'R*', 0, 30, { size: 80, align: 'center', color: '#111' }); ctx.restore();
       txt(ctx, 'ROCKSTAAR GAMEZ', 540, 960, { size: 40, align: 'center', color: '#EEE' });
     } else {
       const fi = Math.floor((a - 0.55) * 7) % FAKE.length; // 7 FPS: it stutters
@@ -635,7 +635,7 @@
       else shotPunch(ctx, t);
       endCard(ctx, t);
       for (const at of [ev.mama, ev.smug, ev.cry, ev.punch]) whip(ctx, t, at);
-      const f1 = t >= ev.later ? clamp(1 - (t - ev.later) / 0.12) : 0, f2 = t >= ev.boot ? (t - ev.boot < 0.034 ? 1.2 : clamp(1 - (t - ev.boot) / 0.12) * 0.8) : 0, f3 = t >= ev.stamp ? clamp(1 - (t - ev.stamp) / 0.08) * 0.6 : 0;
+      const f1 = t >= ev.later ? clamp(1 - (t - ev.later) / 0.12) : 0, f2 = 0, f3 = t >= ev.stamp ? clamp(1 - (t - ev.stamp) / 0.08) * 0.6 : 0;
       if (f1 + f2 + f3 > 0) { ctx.fillStyle = `rgba(255,255,255,${Math.min(1, f1 + f2 + f3) * 0.92})`; ctx.fillRect(0, 0, W, H); }
       if (t < ev.end - 0.25) subtitles(ctx, t);
     },
