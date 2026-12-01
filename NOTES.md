@@ -152,3 +152,9 @@ Higgsfield credits = 0, so no AI image-to-3D. Options offered: buy credits / buy
 ## حمودي وماما الجزء 3: ببجي + قطع النت عالوزاري (01/12/2026)
 - `videos/hamoudi/hamoudi-pubg-part3.mp4` (15 ثانية)، والكود `studio/hamoudi-pubg/`. صور ببجي الرسمية من pubg/api-assets.
 - ElevenLabs باقي ~290 كريدت لحد التجديد الشهري (يكفي حلقة وحدة تقريباً).
+
+## حمودي وماما الجزء 4 (فيفا) و5 (GTA 6) (01/12/2026)
+- `videos/hamoudi/hamoudi-fifa-part4-2k.mp4` و`videos/hamoudi/hamoudi-gta6-part5-2k.mp4` (2K). الكود: `studio/hamoudi-fifa/` و`studio/hamoudi-gta6/`.
+- صور رسمية: FC 26 من drop-assets.ea.com، وGTA VI من www.rockstargames.com/VI (`/VI/_next/static/media/*.jpg` بدقة 4K). المضيفين مسموحين بالبيئة.
+- Kling: المفتاح محفوظ كـ Network secret (api-singapore.klingai.com) واشتغل، بس رصيد الـ API صفر ("Account balance not enough"). سكربت التوليد بـ scratchpad: OpenMontage KlingOfficialVideo، image_to_video kling-v3 pro، وصور البداية على خلفية خضرة بـ `studio/hamoudi-gta6/assets/start/`.
+- OpenMontage منزّل محلياً بـ `studio/openmontage/` (gitignored). مكتباته من cdn.jsdelivr.net محجوبة، فنزّلتها بـ npm pack.
