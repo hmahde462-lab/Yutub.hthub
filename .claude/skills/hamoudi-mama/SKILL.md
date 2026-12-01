@@ -54,3 +54,10 @@ If `verify` fails, move the event in `score.js` (both sides follow). Put hits on
 ## Rules
 - Never publish or schedule without the user's OK (see NOTES.md).
 - The user is Iraqi: replies in Iraqi dialect, short.
+
+## Cinematic level (part 4+): `studio/hamoudi-fifa/`
+- Cinematic 3D Hamoudi: Canva generate-image with `imageReferences` = his realistic sheet (media MAHcfjVOrc0) → waist-up 2x2 sheet with a controller (`assets/chars/h3_*.png`, keyed). Draw with `hamoudi3d()` (talk = breath/scale pulse, tint/rim/shade lighting).
+- Look kit: `flare()` (anamorphic streak + ghosts), `glint()`, `bokeh()`, `cine()` (teal/orange soft-light grade + vignette), drawn rooms blurred for depth of field (`roomBG`).
+- Real FIFA art: official FC 26 screenshots from `drop-assets.ea.com` (URLs found in the page source of www.ea.com/games/ea-sports-fc/fc-26; hosts allowed). Real flags: raw.githubusercontent.com/lipis/flag-icons (SVG loads in canvas).
+- Render 2K: `node engine/render.js video --res 1440 && node engine/render.js mux --res 1440 && node engine/render.js verify --res 1440` (~5 min, run in background) → `out/<name>-1440p.mp4`.
+- Canva free AI quota runs out after ~5 generations a day (generate-image and create-design both count): generate sheets first, export later.
