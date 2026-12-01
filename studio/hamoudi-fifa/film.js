@@ -492,7 +492,7 @@
   }
   function tvOff(ctx, t) {
     // CRT-style collapse right after the unplug, on top of the socket insert's last frames
-    const k = (t - ev.unplug) / 0.18; if (k < 0 || k > 1.6) return;
+    const k = (t - ev.unplug) / 0.07; if (k < 0 || k > 4.5) return;
     ctx.save(); ctx.fillStyle = `rgba(0,0,0,${Math.min(1, k)})`; ctx.fillRect(0, 0, W, H);
     if (k < 1) { const hh = lerp(80, 4, k), ww = lerp(W, 20, Math.max(0, k * 1.6 - 0.6)); ctx.fillStyle = '#EAF2FF'; ctx.fillRect(540 - ww / 2, 960 - hh / 2, ww, hh); }
     ctx.restore();
