@@ -138,6 +138,11 @@ for i, x in enumerate([] if os.environ.get('AUDIO_ONLY') else s):
         pdur = d - pin - 0.2 if x.get('hud') in ('title', 'black', '30', 'day') else min(2.6, d - pin - 0.2)
         chain += f";[2:v]format=rgba,fade=t=in:st=0:d=0.25:alpha=1,fade=t=out:st={max(0.3,pdur-0.3):.2f}:d=0.3:alpha=1,setpts=PTS+{pin}/TB[p];[a][p]overlay=0:0:eof_action=pass[b]"; last = 'b'
         inputs[-2:-2] = ['-loop', '1', '-t', f'{pdur:.2f}']
+    if x.get('fx'):
+        import sys; sys.path.insert(0, os.path.join(D, '..')); import fx as FX
+        fxo = FX.render(x['fx'], d, W, H, FPS, FONT, f'ov/fx{i:02d}.mov')
+        idx = inputs.count('-i'); inputs += ['-i', fxo]
+        chain += f";[{last}][{idx}:v]overlay=0:0:eof_action=pass[fx]"; last = 'fx'
     chain += f";[{last}]{fade}[v]"
     subprocess.run(['ffmpeg', '-v', 'error', '-y'] + inputs + ['-filter_complex', chain, '-map', '[v]', '-frames:v', str(n), '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', out], check=True)
     print('clip', i, round(d, 2))

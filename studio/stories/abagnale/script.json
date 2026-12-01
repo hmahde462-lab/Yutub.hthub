@@ -3,13 +3,30 @@
   "vo": "تخيّل... ولد عمره ستطعش سنة، يلبس بدلة طيار، ويصعد للطيارة... وهو ما يعرف يسوق حتى سيارة.",
   "img": "Frank as a teen wearing a crisp 1960s airline pilot uniform and cap, walking confidently through a busy airport terminal.",
   "part": 1,
-  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank as a teen wearing a crisp 1960s airline pilot uniform and cap, walking confidently through a busy airport terminal. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank as a teen wearing a crisp 1960s airline pilot uniform and cap, walking confidently through a busy airport terminal. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 16,
+    "suffix": " سنة",
+    "at": 0.4,
+    "dur": 1.5
+   }
+  ]
  },
  {
   "vo": "وبعدها صار دكتور بمستشفى... ومحامي... وكل الناس صدّقوه.",
   "img": "Frank wearing a white doctor coat with a stethoscope in a 1960s hospital corridor, nurses around him.",
   "part": 1,
-  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank wearing a white doctor coat with a stethoscope in a 1960s hospital corridor, nurses around him. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank wearing a white doctor coat with a stethoscope in a 1960s hospital corridor, nurses around him. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "دكتور… ومحامي!",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "فرانك أباگنيل... أشهر نصّاب بالتاريخ.",
@@ -42,7 +59,14 @@
   "vo": "بس فجأة... أهله تطلّگوا، والمحكمة گالتله: اختار... ويا أبوك لو ويا أمك؟",
   "img": "Frank sitting alone on a bench in a 1960s courthouse hallway, sad, parents arguing in the background.",
   "part": 2,
-  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank sitting alone on a bench in a 1960s courthouse hallway, sad, parents arguing in the background. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank sitting alone on a bench in a 1960s courthouse hallway, sad, parents arguing in the background. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "ويا أبوك… لو ويا أمك؟",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "فرانك ما گدر يختار... فشال جنطته، وطلع من البيت... وعمره ستطعش سنة.",
@@ -60,7 +84,14 @@
   "vo": "شاف طيارين ماشين بالشارع، والناس تبتسملهم وتفتحلهم الطريق... وگال: ليش لا؟",
   "img": "A group of 1960s airline pilots and stewardesses walking through a street, people admiring them, Frank watching from the side.",
   "part": 3,
-  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. A group of 1960s airline pilots and stewardesses walking through a street, people admiring them, Frank watching from the side. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. A group of 1960s airline pilots and stewardesses walking through a street, people admiring them, Frank watching from the side. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "الناس تصدّق الملابس!",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "فاتصل بشركة طيران، وگال: آني طيار، وبدلتي ضاعت بالغسالة. وين أگدر أشتري وحدة جديدة؟",
@@ -84,7 +115,17 @@
   "vo": "ففرانك صار يطير ببلاش... مية وخمسين رحلة، لعشرين دولة.",
   "img": "Frank in the cockpit jump seat behind two pilots, clouds visible through the windshield.",
   "part": 4,
-  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank in the cockpit jump seat behind two pilots, clouds visible through the windshield. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank in the cockpit jump seat behind two pilots, clouds visible through the windshield. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 150,
+    "suffix": " رحلة",
+    "at": 0.4,
+    "dur": 1.5
+   }
+  ]
  },
  {
   "vo": "وبيوم، الطيار گاله: تفضل، سوگ انت شوية... فرانك خاف، بس شغّل الطيار الآلي وگعد ساكت.",
@@ -97,13 +138,27 @@
   "vo": "وبكل مدينة يوصلها، يصرف شيكات مزورة... بالبنوك والفنادق.",
   "img": "Frank at a hotel front desk handing over a cheque to a smiling clerk, 1960s hotel lobby.",
   "part": 4,
-  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank at a hotel front desk handing over a cheque to a smiling clerk, 1960s hotel lobby. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank at a hotel front desk handing over a cheque to a smiling clerk, 1960s hotel lobby. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "شيكات مزوّرة",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "بس الشيكات تتكشف، فلازم يغيّر شخصيته كل شوية.",
   "img": "A wall covered with different fake ID cards and uniforms in a small motel room.",
   "part": 5,
-  "prompt": "A wall covered with different fake ID cards and uniforms in a small motel room. Cinematic, photorealistic, 1960s, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+  "prompt": "A wall covered with different fake ID cards and uniforms in a small motel room. Cinematic, photorealistic, 1960s, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "كل يوم شخصية جديدة",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "بولاية جورجيا، أجّر شقة، وگال للجيران: آني دكتور أطفال.",
@@ -115,7 +170,14 @@
   "vo": "وجاره جان دكتور حقيقي... وعزمه يشتغل ويّاه بالمستشفى بالليل.",
   "img": "Frank and a real doctor in white coats walking into a hospital at night.",
   "part": 5,
-  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank and a real doctor in white coats walking into a hospital at night. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank and a real doctor in white coats walking into a hospital at night. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "دكتور أطفال؟!",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "وفرانك ما يعرف شي بالطب... فكل ما تجي حالة، يگول للممرضة: انتي شنو رأيچ؟ وهي تسوّي الشغل.",
@@ -140,7 +202,14 @@
   "img": "A pile of cheques and cash flying in the air above a bank counter.",
   "part": 6,
   "prompt": "A pile of cheques and cash flying in the air above a bank counter. Cinematic, photorealistic, 1960s, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
-  "sfx": "cash"
+  "sfx": "cash",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "ملايين الدولارات!",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "بس منو دا يلاحگه؟",
@@ -152,7 +221,14 @@
   "vo": "شرطي بمكتب التحقيقات الفيدرالي، الـ FBI... صمّم يلزمه مهما صار.",
   "img": "An FBI agent in a 1960s office with case files, a map with pins and a photo board.",
   "part": 7,
-  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. An FBI agent in a 1960s office with case files, a map with pins and a photo board. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. An FBI agent in a 1960s office with case files, a map with pins and a photo board. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "FBI",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "بس كل مرة يوصل... يلگى فرانك طاير.",
@@ -164,7 +240,14 @@
   "vo": "وبمرة، الشرطي دخل لغرفة فرانك بالفندق... وفرانك گاله بكل برود: آني من الخدمة السرية، المجرم هرب من الشباك!",
   "img": "Frank in a suit flashing a fake badge at a surprised FBI agent in a hotel room doorway.",
   "part": 7,
-  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank in a suit flashing a fake badge at a surprised FBI agent in a hotel room doorway. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank in a suit flashing a fake badge at a surprised FBI agent in a hotel room doorway. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "آني من الخدمة السرية!",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "والشرطي صدّقه... وطلع يركض وراه.",
@@ -197,7 +280,17 @@
   "vo": "وبعدها انتقل للسويد... وبعدين لأمريكا، وانحكم اثنعش سنة.",
   "img": "Frank in a gray prison uniform behind bars, looking down, dim cell.",
   "part": 8,
-  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank in a gray prison uniform behind bars, looking down, dim cell. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Frank in a gray prison uniform behind bars, looking down, dim cell. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 12,
+    "suffix": " سنة سجن",
+    "at": 0.4,
+    "dur": 1.5
+   }
+  ]
  },
  {
   "vo": "وهنا... الحكومة سوّت شي غريب.",
@@ -209,7 +302,14 @@
   "vo": "بعد خمس سنين بالسجن، گالوله: انت تعرف كل حيل التزوير... تعال اشتغل ويّانه.",
   "img": "Two FBI agents offering Frank a deal at a table in a prison visiting room.",
   "part": 9,
-  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Two FBI agents offering Frank a deal at a table in a prison visiting room. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. Frank is a slim confident teenage boy with neat short black hair and a sly smile, 1960s style. Two FBI agents offering Frank a deal at a table in a prison visiting room. 1960s America, historically styled. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "تعال اشتغل ويّانه",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "وطلع من السجن... وصار يعلّم البنوك والشرطة شلون يكشفون المزوّرين.",
@@ -228,7 +328,14 @@
   "img": "A spotlight on an empty stage with a single chair, dramatic mood.",
   "part": 10,
   "prompt": "A spotlight on an empty stage with a single chair, dramatic mood. Cinematic, photorealistic, 1960s, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
-  "sfx": "boom"
+  "sfx": "boom",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "المفاجأة…",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "سنة ألفين وعشرين، باحث اسمه آلن لوگن قرر يتأكد من القصة... من الأوراق الحقيقية.",
@@ -246,13 +353,27 @@
   "vo": "بنفس الفترة اللي فرانك يگول بيها جان طيار ودكتور... جان بالسجن بأمريكا!",
   "img": "Split scene: left a pilot cap on a cockpit seat, right an empty 1960s prison cell with bars.",
   "part": 10,
-  "prompt": "Split scene: left a pilot cap on a cockpit seat, right an empty 1960s prison cell with bars. Cinematic, photorealistic, 1960s, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+  "prompt": "Split scene: left a pilot cap on a cockpit seat, right an empty 1960s prison cell with bars. Cinematic, photorealistic, 1960s, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "جان بالسجن!",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "والمستشفى؟ ماكو أي سجل إنه اشتغل بيه. والمحاماة؟ ماكو أي دليل.",
   "img": "An old hospital records room with filing cabinets, empty and dusty.",
   "part": 11,
-  "prompt": "An old hospital records room with filing cabinets, empty and dusty. Cinematic, photorealistic, 1960s, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+  "prompt": "An old hospital records room with filing cabinets, empty and dusty. Cinematic, photorealistic, 1960s, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "ماكو أي سجل",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "وطلع... أكبر كذبة سوّاها فرانك، مو على البنوك... على العالم كله.",
@@ -282,7 +403,14 @@
   "vo": "فمنو نصدّق؟ النصّاب... لو الأوراق؟",
   "img": "A courtroom gavel on a wooden desk next to old documents, soft light.",
   "part": 12,
-  "prompt": "A courtroom gavel on a wooden desk next to old documents, soft light. Cinematic, photorealistic, 1960s, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+  "prompt": "A courtroom gavel on a wooden desk next to old documents, soft light. Cinematic, photorealistic, 1960s, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "منو نصدّق؟",
+    "at": 0.35
+   }
+  ]
  },
  {
   "vo": "وانت؟ تصدّق قصة فرانك... لو تصدّق الأرشيف؟ اكتبها بالتعليقات.",
