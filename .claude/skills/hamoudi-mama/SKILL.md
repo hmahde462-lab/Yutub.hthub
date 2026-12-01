@@ -1,0 +1,46 @@
+---
+name: hamoudi-mama
+description: Make a new "حمودي وماما" (Hamoudi & Mama) episode — a short 9:16 Iraqi comedy cartoon about games (Clash Royale, Clash of Clans, PUBG, Free Fire, GTA…) in the original flat orange-room style, with lighting, camera work, real in-game art, Iraqi ElevenLabs voices and synced SFX. Use whenever the user asks for a Hamoudi/Mama episode, a sample, or another part of the series.
+---
+
+# حمودي وماما: episode pipeline
+
+The reference project is `studio/hamoudi-clash/` (Clash Royale chest, 13.6s). **Copy it to a new folder and replace the story; don't start from scratch.**
+
+```bash
+cp -r studio/hamoudi-clash studio/hamoudi-<topic>   # keeps engine/, film.js, song.js, score.js
+```
+
+## The look (keep it)
+- Flat colours, thick dark outline `#2B1A12`, orange living room (scanline wall, red sofa, TV cabinet, clock, AC "16°", window with curtains, red carpet with diamonds).
+- Hamoudi: spiky black hair, big eyes with highlights, beard (grows with `beard` 0..1), red tee, jeans, blue slippers. Moods: `normal | shock | sad | cry | tired | hit`.
+- Mama: black abaya + hijab, angry brows, blue slipper (النعال), can glow her eyes.
+- Subtitles: big white Naskh with a dark outline, keyword in yellow (`hi` in score.js), words light up as spoken, inside the safe area (baseline ≈ y 1385–1480).
+- "بعد X..." title card: navy box with a yellow border + the orange `x1000` fast-forward badge.
+
+## The professional layer (keep it)
+- `LIGHT = {dir, k, rim}` per shot → cel shading + rim light on every shape (`stroke()` helper).
+- `glow()` additive lights (TV purple, phone cyan, lamp warm), `softShadow()` under characters, `grade()` colour grading, `vignette()`, `motes()` dust in light beams, day/night in `room({day, lamp, hours})`.
+- Camera: `cam(ctx, zoom, cx, cy, rot, dx, dy)`: POV, close-ups (s=2), punch-in + dutch angle on the joke word, low angle for Mama, shakes on hits, `whip()` streak transitions on cuts, flashes on big hits.
+- 6–7 shots in ~13s: hook in the first 2s (POV of the game screen).
+
+## Real game art
+Fetch real card/chest art from `https://raw.githubusercontent.com/RoyaleAPI/cr-api-assets/master/` (`cards/<name>.png` 302×363, `chests/chest-<type>.png`). Other CDNs are blocked by the proxy. Upscale 2× with Lanczos + unsharp into `assets/`, load in `init()` via `Studio.loadImage`. Fan content under Supercell's Fan Content Policy: no logos as our branding, no claims of being official.
+
+## Voices (ElevenLabs via the MCP Flows tools, not the REST API: the API returns 402 for these voices on the free plan)
+- Hamoudi: `EHjxqqpt8CoDmTRHAP7P` (Osama, Iraqi). Mama: `AHbaqQt1RVWdzjGu18Q4` (Leen; there is no Iraqi female voice, so write her lines in Iraqi spelling).
+- `creative_generate_speech` with `eleven_v3`, `generations_count: 1`, audio tags like `[excited]`, `[shocked]`, `[angry]`. Download from `elevenlabsusercontent.com` (allowed host), trim silence with ffmpeg into `audio/lN.wav`, put the measured durations in `score.js` `vo`.
+
+## Build + verify
+```bash
+cd studio/hamoudi-<topic>
+node song.js && node engine/render.js stills 1 3 5 7 9 11 13     # review stills (read the PNGs)
+node engine/render.js video && node engine/render.js mux       # ~75s for 13s
+node engine/render.js verify                                   # every 'av' marker must be ✓
+cp out/hamoudi-<topic>.mp4 ../../videos/hamoudi/
+```
+If `verify` fails, move the event in `score.js` (both sides follow). Put hits on a voice syllable or away from it, never 0.1s apart; impact frames should be a decaying flash, not a 2-frame invert.
+
+## Rules
+- Never publish or schedule without the user's OK (see NOTES.md).
+- The user is Iraqi: replies in Iraqi dialect, short.

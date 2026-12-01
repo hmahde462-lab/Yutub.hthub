@@ -14,16 +14,22 @@
   const SAFE = U.safeArea(W, H);
   const clock = makeClock({ bpm: 120, offset: 0 });
   const { T, BEAT } = clock;
-  const DURATION = 13.3;
+  const DURATION = 13.6;
 
   const ev = {
-    wait: 4.0,      // "after 24 hours..." time-lapse card
+    face: 2.2,      // cut: phone close-up -> Hamoudi's face lit by the phone
+    punch: 2.85,    // "24 hours" lands: punch-in + dutch angle
+    wait: 4.0,      // "after 24 hours..." time-lapse (day/night, beard grows)
     open: 5.9,      // chest bursts open
-    reveal: 6.15,   // the card appears: a duplicate
-    mama: 9.9,      // mama walks in
+    reveal: 6.05,   // the card flies out (back face)
+    land: 6.6,      // card flips + lands: the real Knight
+    stamp: 7.0,     // "duplicate!" stamp slams
+    cry: 8.0,       // cut: Hamoudi cries in blue light
+    mama: 9.9,      // Mama in the doorway, backlit
+    walk: 11.0,     // two-shot, she walks in
     raise: 11.7,    // slipper goes up
-    whack: 12.35,   // slipper lands
-    end: 12.7,
+    whack: 12.56,   // slipper lands (on the stressed syllable of "النعال")
+    end: 12.95,
   };
   // the spoken lines (file, start, duration measured from the trimmed wavs), subtitles with the keyword to highlight
   const vo = [
@@ -33,6 +39,7 @@
   ];
   const markers = {
     open: { t: ev.open, sync: 'av' },   // the chest bursts: boom + flash
+    stamp: { t: ev.stamp, sync: 'av' }, // DUPLICATE stamp: slam + shake
     whack: { t: ev.whack, sync: 'av' }, // slipper hits: thwack + impact frame
     mama: ev.mama,
     end: ev.end,
