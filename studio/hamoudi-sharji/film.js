@@ -151,6 +151,7 @@
   function subtitles(ctx, t) {
     for (const l of vo) {
       if (t < l.at - 0.05 || t > l.at + l.dur + 0.3) continue;
+      if (vo.some((o) => o.at > l.at && t >= o.at - 0.05)) continue; // only the newest line on screen
       const words = l.text.split(' '), half = Math.ceil(words.length / 2);
       const rows = words.length > 4 ? [words.slice(0, half), words.slice(half)] : [words];
       const pop = ease.outBack(clamp((t - l.at) / 0.18), 2.4), size = 80, gap = 24;
