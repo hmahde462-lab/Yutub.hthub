@@ -218,14 +218,14 @@
   "prompt": "A shadowy figure in a trench coat and hat standing under a street lamp in the rain. Cinematic, photorealistic, 1960s, 16:9, no readable text, no logos, no people. One single scene, not a collage."
  },
  {
-  "vo": "شرطي بمكتب التحقيقات الفيدرالي، الـ FBI... صمّم يلزمه مهما صار.",
+  "vo": "شرطي بمكتب التحقيقات الفيدرالي، الـ إف بي آي... صمّم يلزمه مهما صار.",
   "img": "An FBI agent in a 1960s office with case files, a map with pins and a photo board.",
   "part": 7,
   "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon shoes, clean vector cel shading. All people in the image are drawn as these cartoon characters. An FBI agent in a 1960s office with case files, a map with pins and a photo board. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
   "fx": [
    {
     "t": "kw",
-    "text": "FBI",
+    "text": "الـ إف بي آي",
     "at": 0.35
    }
   ]
