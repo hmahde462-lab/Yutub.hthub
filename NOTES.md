@@ -148,3 +148,7 @@ Higgsfield credits = 0, so no AI image-to-3D. Options offered: buy credits / buy
 - الصوت: ElevenLabs (باقي ~300 كريدت لحد التجديد الشهري).
 - كروما كي: alpha = clip(1-((g-max(r,b))-18)/40)، والأخضر g=min(g,max(r,b)*1.02)، وقص 8px من فوق.
 - مسموح بالبيئة: media.canva.com و export-download.canva.com.
+
+## حمودي وماما الجزء 3: ببجي + قطع النت عالوزاري (01/12/2026)
+- `videos/hamoudi/hamoudi-pubg-part3.mp4` (15 ثانية)، والكود `studio/hamoudi-pubg/`. صور ببجي الرسمية من pubg/api-assets.
+- ElevenLabs باقي ~290 كريدت لحد التجديد الشهري (يكفي حلقة وحدة تقريباً).
