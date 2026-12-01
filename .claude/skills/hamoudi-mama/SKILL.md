@@ -33,8 +33,8 @@ Reference project: `studio/hamoudi-minecraft/` (`realHead()`, `hamBody()`, `mama
 - Figma `generate_image` needs paid AI credits on this account; ElevenLabs images cost 150-800 credits (free plan: 10k/month).
 
 ## Real game art
-Fetch real card/chest art from `https://raw.githubusercontent.com/RoyaleAPI/cr-api-assets/master/` (`cards/<name>.png` 302×363, `chests/chest-<type>.png`). Other CDNs are blocked by the proxy.
-Minecraft: `https://raw.githubusercontent.com/InventivetalentDev/minecraft-assets/1.20.4/assets/minecraft/textures/` (block/, item/, entity/creeper/creeper.png, gui/sprites/hud/, particle/explosion_N). Draw with `imageSmoothingEnabled = false`; grass_block_top and oak_leaves are grey (multiply green). Upscale 2× with Lanczos + unsharp into `assets/`, load in `init()` via `Studio.loadImage`. Fan content under Supercell's Fan Content Policy: no logos as our branding, no claims of being official.
+Fetch real card/chest art from `https://raw.githubusercontent.com/RoyaleAPI/cr-api-assets/master/` (`cards/<name>.png` 302×363, `chests/chest-<type>.png`). Other CDNs are blocked by the proxy. Upscale 2× with Lanczos + unsharp into `assets/`, load in `init()` via `Studio.loadImage`. Fan content under Supercell's Fan Content Policy: no logos as our branding, no claims of being official.
+Minecraft: `https://raw.githubusercontent.com/InventivetalentDev/minecraft-assets/1.20.4/assets/minecraft/textures/` (block/, item/, entity/creeper/creeper.png, gui/sprites/hud/, particle/explosion_N). Draw with `imageSmoothingEnabled = false` (no upscaling); grass_block_top and oak_leaves are grey (multiply green). Mojang's usage guidelines allow fan videos; don't present it as official.
 
 ## Voices (ElevenLabs via the MCP Flows tools, not the REST API: the API returns 402 for these voices on the free plan)
 - Hamoudi: `EHjxqqpt8CoDmTRHAP7P` (Osama, Iraqi). Mama: `AHbaqQt1RVWdzjGu18Q4` (Leen; there is no Iraqi female voice, so write her lines in Iraqi spelling).
