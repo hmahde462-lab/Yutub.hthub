@@ -158,3 +158,8 @@ Higgsfield credits = 0, so no AI image-to-3D. Options offered: buy credits / buy
 - صور رسمية: FC 26 من drop-assets.ea.com، وGTA VI من www.rockstargames.com/VI (`/VI/_next/static/media/*.jpg` بدقة 4K). المضيفين مسموحين بالبيئة.
 - Kling: المفتاح محفوظ كـ Network secret (api-singapore.klingai.com) واشتغل، بس رصيد الـ API صفر ("Account balance not enough"). سكربت التوليد بـ scratchpad: OpenMontage KlingOfficialVideo، image_to_video kling-v3 pro، وصور البداية على خلفية خضرة بـ `studio/hamoudi-gta6/assets/start/`.
 - OpenMontage منزّل محلياً بـ `studio/openmontage/` (gitignored). مكتباته من cdn.jsdelivr.net محجوبة، فنزّلتها بـ npm pack.
+
+## Prompt pack (Dec 2026)
+- 10 YouTube growth prompts from the user's screenshots saved in `docs/youtube-growth-prompts.md` (niche score, brand
+  brief, channel DNA, keywords, 30-day calendar, CTR titles, thumbnail brief, 60 s hook, full script, growth roadmap).
+- Applied to حمودي وماما as the "Packaging + retention" section in `.claude/skills/hamoudi-mama/SKILL.md`.

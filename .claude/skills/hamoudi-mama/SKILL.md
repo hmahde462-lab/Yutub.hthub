@@ -61,3 +61,17 @@ If `verify` fails, move the event in `score.js` (both sides follow). Put hits on
 - Real FIFA art: official FC 26 screenshots from `drop-assets.ea.com` (URLs found in the page source of www.ea.com/games/ea-sports-fc/fc-26; hosts allowed). Real flags: raw.githubusercontent.com/lipis/flag-icons (SVG loads in canvas).
 - Render 2K: `node engine/render.js video --res 1440 && node engine/render.js mux --res 1440 && node engine/render.js verify --res 1440` (~5 min, run in background) → `out/<name>-1440p.mp4`.
 - Canva free AI quota runs out after ~5 generations a day (generate-image and create-design both count): generate sheets first, export later.
+
+## Packaging + retention (from the user's prompt pack: `docs/youtube-growth-prompts.md`)
+- **Hook 0–1.5 s = the thumbnail.** The first frame is the in-video thumbnail; the first line must say exactly what it
+  promises (no greeting, no intro, no music-only opening). Open on the most extreme beat (the price, the scream, the slipper).
+- **Escalate with a specific number/detail** in the next beat (110,000 IQD, 2,000 dinar, 5 stars), so leaving feels like a loss.
+- **One twist at the midpoint** that reframes everything (the bootleg disc boots; the "news" is Hamoudi), then the payoff
+  line. End on the unexpected punch, never a summary or a "subscribe" card dressed as the ending.
+- **Thumbnail frame brief:** one dominant emotion (shock / disbelief / curiosity), max 4 words of overlay, 2–3 colours
+  with strong contrast (e.g. orange room + yellow text + red accent), the face big and off-centre against the game art.
+- **Titles:** write ~10 with the mix (curiosity gap, number, high stakes, story, contrast), keep the Iraqi words people
+  search (قراند / ببجي / كلاش + العراق / باب الشرجي…), score the best 3–4 with vidIQ `score_title`, ship the top one.
+- **Series planning:** before a new arc, run prompt 3 (channel DNA of the top Iraqi gaming-comedy channel) and prompt 4
+  (keywords) with vidIQ data; alternate search-anchored episodes (a game name people search every month) with
+  entertainment swings (trend topics like GTA 6).
