@@ -4,7 +4,8 @@ import json, os, sys
 H = os.path.dirname(os.path.abspath(__file__))
 p = json.load(open(os.path.join(H, 'plan.json')))
 up = json.load(open(os.path.join(H, 'uploaded.json')))
-jobs = sorted(p['shorts'] + p['long'], key=lambda j: j['publishAt'])
+# المستخدم طلب: بس الفيديوهات الطويلة، ولا شورت أبداً
+jobs = sorted(p['long'], key=lambda j: j['publishAt'])
 todo = [j for j in jobs if j['tag'] not in up]
 print(f'{len(up)} uploaded, {len(todo)} left')
 for j in todo[:int(sys.argv[1]) if len(sys.argv) > 1 else 3]:
