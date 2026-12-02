@@ -38,6 +38,7 @@
     const a = clamp(1 - (t - cfg.hookOut) / 0.25); if (a <= 0) return;
     ctx.save(); ctx.globalAlpha = a; ctx.translate(540, 330); ctx.rotate(-0.03); ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 24;
     const w = G.measure(ctx, cfg.hook, 88, 'Caveat', 700, 'ar') + 100;
+    const fit = Math.min(1, 1000 / w); ctx.scale(fit, fit);
     ctx.fillStyle = cfg.hookCol || '#FFD23A'; ctx.beginPath(); ctx.roundRect(-w / 2, -84, w, 158, 28); ctx.fill(); ctx.lineWidth = 9; ctx.strokeStyle = INK; ctx.stroke(); ctx.shadowColor = 'transparent';
     ar(ctx, cfg.hook, 0, 26, { size: 88, align: 'center', color: '#1A1A1A' }); ctx.restore();
   }

@@ -53,7 +53,7 @@ for (let i = 0; i < 4; i++) part(0.6, 0.8, 0.3, ['#F2C23B', '#E53935', '#1E88E5'
 function sign(text, sub, w, h, x, y, z, ry = 0, bg = '#F2E6C9') {
   const c = document.createElement('canvas'); c.width = 1024; c.height = Math.round(1024 * h / w); const g = c.getContext('2d');
   g.fillStyle = bg; g.fillRect(0, 0, c.width, c.height); g.strokeStyle = '#C62828'; g.lineWidth = 30; g.strokeRect(15, 15, c.width - 30, c.height - 30);
-  g.fillStyle = '#C62828'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl'; g.font = '900 150px "Noto Naskh Arabic", "Noto Sans Arabic", sans-serif'; g.fillText(text, c.width / 2, c.height * 0.4);
+  g.fillStyle = '#C62828'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl'; g.font = '900 112px "Noto Naskh Arabic", "Noto Sans Arabic", sans-serif'; g.fillText(text, c.width / 2, c.height * 0.4);
   g.fillStyle = '#222'; g.font = '700 90px "Noto Naskh Arabic", "Noto Sans Arabic", sans-serif'; g.fillText(sub, c.width / 2, c.height * 0.75);
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
   const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.12), [...Array(4).fill(new THREE.MeshStandardMaterial({ color: 0x5A3A22 })), new THREE.MeshStandardMaterial({ map: t, roughness: 0.8 }), new THREE.MeshStandardMaterial({ color: 0x5A3A22 })]);
