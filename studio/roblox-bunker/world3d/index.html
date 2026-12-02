@@ -1,0 +1,145 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<script type="module">
+// "I dug a secret bunker so Mama can't find me" — one continuous 3D story, renderAt(t) for t in [0, 10.8].
+import { THREE, scene, camera, composer, renderer, part, noiseTex, avatar, pose, place, lookCam, clamp, ease, hsh, cubeBurst, GOLD } from './rbx.js';
+
+renderer.toneMappingExposure = 1.1;
+scene.background = new THREE.Color(0x7FC0FF);
+scene.fog = new THREE.Fog(0x2A1A10, 25, 70);
+const hemi = new THREE.HemisphereLight(0xFFD9A8, 0x3A2412, 0.75); scene.add(hemi);
+
+// ---------- underground room ----------
+const dirt = noiseTex('#6B4A2E', ['#5A3D24', '#7A5638', '#4E3520', '#8A6444'], 700, 2);
+const dirtT = (rx, ry) => { const t = dirt.clone(); t.needsUpdate = true; t.repeat.set(rx, ry); return t; };
+const stone = noiseTex('#77777C', ['#6A6A70', '#86868C', '#5E5E64'], 500, 4); stone.repeat.set(5, 4);
+part(18, 0.5, 14, '#777', { y: -0.25, z: -1, map: stone, r: 0 });
+part(0.8, 10, 14, '#6B4A2E', { x: -9, y: 5, z: -1, map: dirtT(3, 2), r: 0 });
+part(0.8, 10, 14, '#6B4A2E', { x: 9, y: 5, z: -1, map: dirtT(3, 2), r: 0 });
+part(18, 10, 0.8, '#6B4A2E', { y: 5, z: -8, map: dirtT(3, 2), r: 0 });
+// ceiling = ground: dirt slab + grass on top, built as tiles so the hole above Mama's landing spot can burst open
+const TILE = 2, HOLE = [];
+for (let ix = -4; ix < 5; ix++) for (let iz = -4; iz < 3; iz++) {
+  const x = ix * TILE, z = iz * TILE - 1;
+  const d = part(TILE, 1.2, TILE, '#6B4A2E', { x, y: 10.1, z, map: dirtT(0.5, 0.3), r: 0 });
+  const g = part(TILE, 0.5, TILE, '#4CAF50', { x, y: 10.95, z, r: 0 });
+  if (Math.abs(x - -2) <= 2 && Math.abs(z - -3) <= 2) HOLE.push({ d, g, x, z, k: HOLE.length });
+}
+// wooden support beams
+for (const x of [-6, 6]) { part(0.7, 9.5, 0.7, '#8A5A34', { x, y: 4.75, z: -7.2, studs: false }); }
+part(13, 0.7, 0.7, '#8A5A34', { y: 9.2, z: -7.2, studs: false });
+// torches (flame cube + flickering light)
+const TORCH = [];
+for (const [x, z] of [[-8.4, -4], [-8.4, 2], [8.4, 2]]) { part(0.25, 1.2, 0.25, '#5A3A22', { x, y: 5, z, studs: false, parent: scene }); const f = part(0.4, 0.5, 0.4, '#FF9A2E', { x, y: 5.85, z, studs: false, emissive: 3 }); const l = new THREE.PointLight(0xFF9A3C, 14, 14, 1.6); l.position.set(x + Math.sign(-x) * 0.8, 6, z); scene.add(l); TORCH.push({ f, l }); }
+// RGB LED strip along the back wall
+const LEDS = []; for (let i = 0; i < 24; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.18, 0.1), new THREE.MeshBasicMaterial({ color: 0xff00ff })); m.position.set(-7.2 + i * 0.63, 8.4, -7.55); scene.add(m); LEDS.push(m); }
+// gaming setup on the right: desk, monitor showing a game, PC tower with RGB, beanbag, snacks, mini fridge
+part(5, 0.35, 2.4, '#2B2B33', { x: 7.2, y: 2.6, z: -1, studs: false }); for (const z of [-2, 0]) part(0.3, 2.6, 0.3, '#1E1E24', { x: 6, y: 1.3, z, studs: false });
+const screenC = document.createElement('canvas'); screenC.width = 512; screenC.height = 288; const sg = screenC.getContext('2d');
+const screenT = new THREE.CanvasTexture(screenC); screenT.colorSpace = THREE.SRGBColorSpace;
+const monitor = new THREE.Mesh(new THREE.BoxGeometry(0.2, 2.3, 4), [new THREE.MeshStandardMaterial({ color: 0x111 }), new THREE.MeshBasicMaterial({ map: screenT }), ...Array(4).fill(new THREE.MeshStandardMaterial({ color: 0x111 }))]); monitor.position.set(8.1, 4.4, -1); monitor.castShadow = true; scene.add(monitor);
+const monLight = new THREE.PointLight(0x6FA8FF, 18, 12, 1.4); monLight.position.set(6.5, 4.4, -1); scene.add(monLight);
+part(1.2, 2.6, 2.2, '#16161C', { x: 8.1, y: 1.3, z: 2.4, studs: false }); const rgb = part(0.1, 2.0, 0.1, '#FF00FF', { x: 7.45, y: 1.4, z: 2.4, studs: false, emissive: 2 });
+const bean = new THREE.Mesh(new THREE.SphereGeometry(1.9, 24, 16), new THREE.MeshStandardMaterial({ color: 0x8E24AA, roughness: 0.8 })); bean.scale.set(1, 0.55, 1); bean.position.set(1.5, 0.9, -1); bean.castShadow = bean.receiveShadow = true; scene.add(bean);
+part(1.6, 2.4, 1.4, '#DCE3EA', { x: -7.6, y: 1.2, z: -6, studs: false, rough: 0.3 });
+for (let i = 0; i < 4; i++) part(0.6, 0.8, 0.3, ['#F2C23B', '#E53935', '#1E88E5', '#43A047'][i], { x: 5.5 + i * 0.7, y: 3.2, z: 0.2, studs: false });
+// signs on the back wall: "no mamas allowed" + a poster
+function sign(text, sub, w, h, x, y, z, ry = 0, bg = '#F2E6C9') {
+  const c = document.createElement('canvas'); c.width = 1024; c.height = Math.round(1024 * h / w); const g = c.getContext('2d');
+  g.fillStyle = bg; g.fillRect(0, 0, c.width, c.height); g.strokeStyle = '#C62828'; g.lineWidth = 30; g.strokeRect(15, 15, c.width - 30, c.height - 30);
+  g.fillStyle = '#C62828'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl'; g.font = '900 150px "Noto Naskh Arabic", "Noto Sans Arabic", sans-serif'; g.fillText(text, c.width / 2, c.height * 0.4);
+  g.fillStyle = '#222'; g.font = '700 90px "Noto Naskh Arabic", "Noto Sans Arabic", sans-serif'; g.fillText(sub, c.width / 2, c.height * 0.75);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.12), [...Array(4).fill(new THREE.MeshStandardMaterial({ color: 0x5A3A22 })), new THREE.MeshStandardMaterial({ map: t, roughness: 0.8 }), new THREE.MeshStandardMaterial({ color: 0x5A3A22 })]);
+  m.position.set(x, y, z); m.rotation.y = ry; m.castShadow = true; scene.add(m); return m;
+}
+sign('ممنوع دخول الماما', '🚫 منطقة سرية', 5.2, 2.6, -1.5, 6.2, -7.5);
+// a sunbeam once the ceiling breaks + the sky/grass outside
+const sun = new THREE.SpotLight(0xFFF1C8, 0, 40, 0.5, 0.5, 1); sun.position.set(-2, 22, -3); sun.target.position.set(-2, 0, -3); sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); scene.add(sun, sun.target);
+const shaft = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 3.4, 11, 24, 1, true), new THREE.MeshBasicMaterial({ color: 0xFFF3C4, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide })); shaft.position.set(-2, 5, -3); scene.add(shaft);
+const amb = new THREE.PointLight(0xFFD7A0, 10, 26, 1.2); amb.position.set(0, 7, 1); scene.add(amb);
+
+// ---------- cast ----------
+const HAM = avatar({ kind: 'ham', shirt: '#D62828', pants: '#2F5DA8', tag: 'حمودي 🤫', tagCol: '#FFFFFF' });
+const MAMA = avatar({ kind: 'mama', shirt: '#1B1A22', pants: '#1B1A22', tag: 'ماما 🩴', tagCol: '#FFD23A' });
+const pad = part(1.2, 0.3, 0.6, '#15151A', { studs: false, parent: HAM.body }); pad.position.set(0, 2.35, 1.4);
+// the plate of lunch (rice + a drumstick) in Mama's left hand
+const plate = new THREE.Group();
+{ const p = new THREE.Mesh(new THREE.CylinderGeometry(1.0, 0.8, 0.15, 32), new THREE.MeshStandardMaterial({ color: 0xA8A8A0, roughness: 0.9, envMapIntensity: 0.1 })); plate.add(p);
+  const r = new THREE.Mesh(new THREE.SphereGeometry(0.75, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), new THREE.MeshStandardMaterial({ color: 0xE2C98A, roughness: 0.95 })); r.position.y = 0.05; r.scale.y = 0.6; plate.add(r);
+  const ch = new THREE.Mesh(new THREE.CapsuleGeometry(0.22, 0.5, 6, 12), new THREE.MeshStandardMaterial({ color: 0xB5651D, roughness: 0.6 })); ch.position.set(0.25, 0.45, 0); ch.rotation.z = 1.1; plate.add(ch);
+  plate.traverse((m) => { m.castShadow = true; }); }
+MAMA.aL.add(plate); plate.position.set(0, -2.2, 0.6); plate.rotation.x = Math.PI / 2;
+const STEAM = []; for (let i = 0; i < 6; i++) { const s = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 6), new THREE.MeshBasicMaterial({ color: 0xFFFFFF, transparent: true, opacity: 0.35, depthWrite: false })); scene.add(s); STEAM.push(s); }
+// debris + dust
+const DEBRIS = cubeBurst(46, ['#6B4A2E', '#4CAF50', '#5A3D24', '#7A5638'], 0.55);
+const DUST = cubeBurst(30, ['#C8B49A', '#D9C9B0'], 0.25);
+const RING = cubeBurst(18, ['#E6DCC8'], 0.5);
+
+// ---------- timeline ----------
+const T = { rumble: 4.1, brk: 4.9, land: 5.25, shock: 6.85, smug: 9.5, end: 10.8 };
+const MAMA_SPOT = [-2, 0, -3];
+function drawScreen(t) {
+  const g = sg; const k = t * 60;
+  const gr = g.createLinearGradient(0, 0, 0, 288); gr.addColorStop(0, '#2E7BEA'); gr.addColorStop(1, '#A8DBFF'); g.fillStyle = gr; g.fillRect(0, 0, 512, 288);
+  for (let i = 0; i < 8; i++) { g.fillStyle = ['#E53935', '#1E88E5', '#43A047', '#FDD835'][i % 4]; const x = ((i * 90 - k) % 600 + 600) % 600 - 60; g.fillRect(x, 200 - (i % 3) * 30, 60, 18); }
+  g.fillStyle = '#D62828'; g.fillRect(240, 150 - Math.abs(Math.sin(t * 6)) * 40, 24, 30); g.fillStyle = '#C98E5A'; g.fillRect(242, 132 - Math.abs(Math.sin(t * 6)) * 40, 20, 18);
+  g.fillStyle = '#fff'; g.font = '700 26px sans-serif'; g.fillText('WIN STREAK: 99 🔥', 16, 34); screenT.needsUpdate = true;
+}
+window.renderAt = (t) => {
+  const cut = t < T.brk ? 1 : t < T.shock ? 2 : t < T.smug ? 3 : 4;
+  drawScreen(t);
+  LEDS.forEach((m, i) => m.material.color.setHSL(((i / 24) + t * 0.4) % 1, 1, 0.55));
+  rgb.material.emissive.setHSL((t * 0.5) % 1, 1, 0.5);
+  TORCH.forEach((o, i) => { const f = 0.85 + 0.15 * Math.sin(t * 17 + i * 3) * Math.sin(t * 7.3 + i); o.l.intensity = 14 * f; o.f.scale.y = 0.9 + 0.2 * f; });
+  const rum = clamp((t - T.rumble) / (T.brk - T.rumble)); const rumbling = t >= T.rumble && t < T.brk;
+  // ---- Hamoudi ----
+  place(HAM, 1.5, 0.9, -1, Math.PI / 2);
+  pose(HAM, { sit: 1 }); HAM.aL.rotation.x = -1.15; HAM.aR.rotation.x = -1.15; HAM.aL.rotation.z = 0.25; HAM.aR.rotation.z = -0.25;
+  HAM.ex.glasses.visible = t < 6.95;
+  HAM.face(t < T.rumble ? 'hamCool' : t < T.shock ? 'hamScared' : 'hamShock');
+  if (t < T.rumble) HAM.face('hamCool');
+  HAM.headG.rotation.set(rumbling ? -0.45 * rum : t >= T.brk && t < T.shock ? -0.2 : 0, t >= T.brk ? -0.9 : 0, 0);
+  if (t >= T.shock) { HAM.headG.rotation.set(0, -0.6, 0.05 * Math.sin(t * 30)); }
+  HAM.body.position.x = t < T.rumble ? Math.sin(t * 4) * 0.05 : 0;
+  pad.visible = t < T.shock;
+  // glasses fall off on the shock
+  if (t >= 6.95) { HAM.ex.glasses.visible = true; const d = t - 6.95; HAM.ex.glasses.position.set(0, -d * 6 + 0, d * 2); HAM.ex.glasses.rotation.z = d * 6; if (d > 0.5) HAM.ex.glasses.visible = false; } else { HAM.ex.glasses.position.set(0, 0, 0); HAM.ex.glasses.rotation.z = 0; }
+  HAM.tag.visible = cut === 1;
+  // ---- the ceiling bursts ----
+  const bd = t - T.brk;
+  HOLE.forEach((h) => { const v = bd < 0; h.d.visible = v; h.g.visible = v; if (v) { const j = rumbling ? 0.06 * rum : 0; h.d.position.y = 10.1 + Math.sin(t * 70 + h.k) * j; } });
+  DEBRIS.forEach((c, i) => { if (bd < 0 || bd > 1.4) { c.visible = false; return; } c.visible = true; const a = hsh(i) * Math.PI * 2, r = 0.5 + 3.5 * hsh(i + 1), vy = 2 + 4 * hsh(i + 2); const y = 10 + vy * bd - 14 * bd * bd; c.position.set(-2 + Math.cos(a) * r * (0.4 + bd), Math.max(0.3, y), -3 + Math.sin(a) * r * (0.4 + bd)); c.rotation.set(bd * 8 * hsh(i), bd * 6, 0); });
+  DUST.forEach((c, i) => { if (!rumbling) { c.visible = false; return; } c.visible = true; const ph = ((t - T.rumble) * 1.6 + hsh(i)) % 1; c.position.set(-6 + hsh(i + 9) * 12, 9.4 - ph * 9, -6 + hsh(i + 4) * 8); c.material.opacity = 0.8 * (1 - ph); });
+  sun.intensity = bd >= 0 ? 55 : 0; shaft.material.opacity = bd >= 0 ? 0.045 * Math.min(1, bd / 0.2) : 0;
+  // ---- Mama falls in and lands ----
+  const fallU = clamp((t - T.brk) / (T.land - T.brk));
+  MAMA.root.visible = t >= T.brk;
+  const my = t < T.land ? 13 * (1 - fallU * fallU) : 0;
+  const ld = t - T.land, bounce = ld >= 0 && ld < 0.25 ? -0.5 * Math.sin(ld / 0.25 * Math.PI) : 0;
+  place(MAMA, MAMA_SPOT[0], my, MAMA_SPOT[2], cut === 4 ? 0.62 : 1.1);
+  MAMA.body.scale.set(1 - bounce * 0.3, 1 + bounce, 1 - bounce * 0.3);
+  pose(MAMA, t < T.land ? { armsUp: 0.8 } : { akimbo: 0 });
+  MAMA.aL.rotation.x = -0.75; MAMA.aR.rotation.x = cut === 4 ? -0.3 : -2.2 + Math.sin(t * 10) * 0.3; // left hand holds the plate out, right waves the slipper
+  MAMA.face(cut === 4 ? 'mamaSmug' : 'mama');
+  MAMA.tag.visible = cut === 2 && t > T.land;
+  RING.forEach((c, i) => { if (ld < 0 || ld > 0.7) { c.visible = false; return; } c.visible = true; const a = i / RING.length * Math.PI * 2; c.position.set(MAMA_SPOT[0] + Math.cos(a) * (1 + ld * 7), 0.3 + ld * 0.6, MAMA_SPOT[2] + Math.sin(a) * (1 + ld * 7)); c.material.opacity = 1 - ld / 0.7; });
+  STEAM.forEach((s, i) => { s.visible = t >= T.land; const ph = (t * 0.8 + i / 6) % 1; const pp = new THREE.Vector3(); plate.getWorldPosition(pp); s.position.set(pp.x + Math.sin(i * 2 + t * 2) * 0.3, pp.y + 0.4 + ph * 2, pp.z); s.material.opacity = 0.35 * (1 - ph); s.scale.setScalar(0.6 + ph); });
+  // ---- cameras ----
+  const shk = (amp) => [Math.sin(t * 61) * amp, Math.cos(t * 47) * amp];
+  if (cut === 1) { const k = ease(clamp(t / 4.1)); const [a, b] = shk(rumbling ? 0.12 * rum : 0); lookCam(6.4 - 0.8 * k + a, 5.4 - 0.5 * k + b, 7.2 - 1.6 * k, -0.5, 3.6, -2.8, 0.02, 56); }
+  else if (cut === 2) { const [a, b] = shk(ld >= 0 && ld < 0.35 ? 0.35 * (1 - ld / 0.35) : bd < 0.2 ? 0.25 : 0); lookCam(3.6 + a, 3.0 + b, 7.0, -1.8, 4.7, -3.2, 0.03, 60); }
+  else if (cut === 3) { const k = ease(clamp((t - T.shock) / 2.6)); lookCam(5.6 - 1.2 * k, 3.6, 0.3, 1.2, 3.4, -1.15, 0, 40 - 6 * k); }
+  else { const k = ease(clamp((t - T.smug) / 1.3)); lookCam(1.8 - 0.6 * k, 3.6, 2.2 - 0.8 * k, -2, 4.4, -3, -0.03, 46); }
+  composer.render(); return true;
+};
+window.READY = true;
+</script>
+</body>
+</html>
