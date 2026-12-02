@@ -79,3 +79,12 @@ If `verify` fails, move the event in `score.js` (both sides follow). Put hits on
   ps5 54k, روبلوكس 37k, ببجي 30k, ماين كرافت 26k. Competitor "سوالف طافية" (Iraqi cartoon shorts): best hits 8–17 s,
   title = character name + strong verb + ".." + hidden shock, hashtags #كوميديا_عراقية #اكسبلور #تحشيش_عراقي,
   posts 6:30 pm / 10 pm Baghdad. Follow the 30-day calendar there for the next episodes.
+
+## Real-time 3D game world (part 7: `studio/hamoudi-roblox/`)
+- For a game with no free official art (Roblox), build the world in three.js: `world3d/index.html` (vendored three r181 +
+  RoundedBox, bloom, RoomEnvironment) exposes `window.renderAt(shot, t)`; `node world3d/capture.js <shot> <from> <to> 30 assets/game/<shot>`
+  renders deterministic 1080x1920 JPG frames with headless Chromium (SwiftShader, ~1 s/frame). film.js plays them with `seq()`
+  and draws the 2D game UI on top (chat box, leaderboard, stage pops).
+- Blocky R6 avatars: Hamoudi (red tee, jeans, spiky hair), Mama (black abaya skirt, hijab box framing the face, gold trim,
+  blue slipper in hand; sunglasses + crown for "pro" mode), canvas-texture faces, Arabic sprite nametags.
+- Keep clouds well below the course (they bloom white when the camera passes near), bloom threshold ~0.97.
