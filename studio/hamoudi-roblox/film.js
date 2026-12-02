@@ -554,12 +554,12 @@
     const pz = ct > 0 && ct < 0.4 ? 0.05 * Math.sin(ct / 0.4 * Math.PI) : 0;
     frame(ctx, seq(RUN, a), 1.0 + pz, 540, 800);
     topBar(ctx);
-    const stage = Math.min(8, Math.max(0, Math.floor((a - 0.15) / 0.27)));
+    const stage = Math.min(8, Math.max(0, Math.floor((a - 0.15) / 0.245)));
     board(ctx, [{ name: 'ماما 👑', v: ct > 0 ? 'WIN' : stage, col: '#FFD23A', hi: true }, { name: 'xX_Killer_Xx', v: 3 }, { name: 'حمودي_برو', v: 7 }].sort((p, q) => (q.hi && stage > 7) || ct > 0 ? 1 : 0), { y: 160 });
     // "an hour later" card
     if (a < 0.7) { const p = ease.outBack(clamp(a / 0.18), 2.2), out = clamp((a - 0.5) / 0.2); ctx.save(); ctx.globalAlpha = 1 - out; ctx.translate(540, 700); ctx.scale(p, p); rr(ctx, -300, -80, 600, 150, 20, '#1E2A55', 9); ctx.lineWidth = 8; ctx.strokeStyle = '#FFD23A'; ctx.stroke(); ar(ctx, 'بعد ساعة...', 0, 24, { size: 80, align: 'center', color: '#FFFFFF' }); rr(ctx, 200, -110, 150, 66, 16, '#FF8A1E', 6); txt(ctx, 'x1000', 275, -64, { size: 34, align: 'center', color: '#FFFFFF' }); ctx.restore(); }
     // stage pops
-    if (a > 0.6 && ct < 0) { const s = stage, ph = ((a - 0.15) / 0.27) % 1; ctx.save(); ctx.globalAlpha = 1 - ph; ar(ctx, `+${s} 🔥`, 540, 1180 - ph * 80, { size: 70, align: 'center', color: '#7CFF7C', stroke: INK, strokeW: 10 }); ctx.restore(); }
+    if (a > 0.6 && ct < 0) { const s = stage, ph = ((a - 0.15) / 0.245) % 1; ctx.save(); ctx.globalAlpha = 1 - ph; ar(ctx, `+${s} 🔥`, 540, 1180 - ph * 80, { size: 70, align: 'center', color: '#7CFF7C', stroke: INK, strokeW: 10 }); ctx.restore(); }
     if (ct > 0) { const p = ease.outBack(clamp(ct / 0.25), 2.4); ctx.save(); ctx.translate(540, 1180); ctx.scale(p, p); ctx.shadowColor = 'rgba(255,200,40,0.9)'; ctx.shadowBlur = 40; ar(ctx, 'ماما 👑 المركز الأول!', 0, 0, { size: 86, align: 'center', color: '#FFD23A', stroke: INK, strokeW: 14 }); ctx.restore();
       const q = ease.outBack(clamp((ct - 0.2) / 0.25), 2.4); if (q > 0) { ctx.save(); ctx.translate(540, 1290); ctx.scale(q, q); ar(ctx, '+1000 روبوكس 💰', 0, 0, { size: 60, align: 'center', color: '#FFFFFF', stroke: INK, strokeW: 10 }); ctx.restore(); } }
     vignette(ctx, 0.3);
@@ -639,7 +639,7 @@
       else shotShut(ctx, t);
       endCard(ctx, t);
       for (const at of [ev.run, ev.cry, ev.night, ev.shut - 0.1]) whip(ctx, t, at);
-      const f1 = t >= ev.crown ? clamp(1 - (t - ev.crown) / 0.14) * 0.9 : 0, f2 = t >= ev.ping ? clamp(1 - (t - ev.ping) / 0.1) * 0.35 : 0;
+      const f1 = t >= ev.crown ? clamp(1 - (t - ev.crown) / 0.14) * 0.9 : 0, f2 = 0;
       if (f1 + f2 > 0) { ctx.fillStyle = `rgba(255,255,255,${Math.min(1, f1 + f2)})`; ctx.fillRect(0, 0, W, H); }
       if (t < ev.end) subtitles(ctx, t);
     },

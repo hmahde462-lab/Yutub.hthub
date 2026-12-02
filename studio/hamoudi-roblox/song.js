@@ -32,7 +32,7 @@ for (let i = 0; i < 6; i++) addAny(keys, I.pizz(m(['A4', 'C5', 'E5', 'D#5', 'D5'
 addAny(fx, I.pop(2600), 4.75, 0.25); // her reply pops into the chat
 // speedrun: whoosh in, a hop per platform
 addAny(fx, I.noiseSweep(0.3, 600, 6000, { q: 1.2, pink: true, shape: (x) => x }), ev.run - 0.2, 0.3);
-for (let k = 0; k < 9; k++) addAny(fx, I.pulse(m('C5') + k, 0.12, { duty: 0.25, decay: 18, slide: 12 }), ev.run + 0.15 + k * 0.27, 0.16);
+for (let k = 0; k < 9; k++) addAny(fx, I.pulse(m('C5') + k, 0.12, { duty: 0.25, decay: 18, slide: 12 }), ev.run + 0.15 + k * 0.245, 0.16);
 // the crown: hit + fanfare + fireworks
 addAny(fx, I.thwack(), ev.crown, 0.8); addAny(fx, I.subBoom(0.9, 90, 38), ev.crown, 0.6);
 for (const n of ['C4', 'E4', 'G4', 'C5']) addAny(keys, I.brassNote(m(n), 0.7, { stab: false, bright: 1.1, seed: m(n) }), ev.crown + 0.02, 0.12);
