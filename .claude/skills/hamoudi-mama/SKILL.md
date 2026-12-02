@@ -75,3 +75,7 @@ If `verify` fails, move the event in `score.js` (both sides follow). Put hits on
 - **Series planning:** before a new arc, run prompt 3 (channel DNA of the top Iraqi gaming-comedy channel) and prompt 4
   (keywords) with vidIQ data; alternate search-anchored episodes (a game name people search every month) with
   entertainment swings (trend topics like GTA 6).
+- **Data-backed plan:** `docs/strategy/hamoudi-growth-plan.md` (Dec 2026 vidIQ data): Iraq searches gta 6 271k,
+  ps5 54k, روبلوكس 37k, ببجي 30k, ماين كرافت 26k. Competitor "سوالف طافية" (Iraqi cartoon shorts): best hits 8–17 s,
+  title = character name + strong verb + ".." + hidden shock, hashtags #كوميديا_عراقية #اكسبلور #تحشيش_عراقي,
+  posts 6:30 pm / 10 pm Baghdad. Follow the 30-day calendar there for the next episodes.
