@@ -1,0 +1,674 @@
+[
+ {
+  "vo": "تخيّل... تگعد الصبح، وتطلع من باب البيت... وتلگى الشارع صار نهر.",
+  "img": "The hero opening his front door in the morning, shocked, the alley outside completely flooded with brown water up to the steps.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The hero opening his front door in the morning, shocked, the alley outside completely flooded with brown water up to the steps. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "الشارع صار نهر!",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "الماي واصل للركبة، والسيارات طايفة، وأبو علي واگف على سطح بيته يصيح.",
+  "img": "A flooded Baghdad alley with cars half underwater, Abu Ali standing on his flat rooftop shouting and waving.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. A flooded Baghdad alley with cars half underwater, Abu Ali standing on his flat rooftop shouting and waving. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "دجلة... فاض.",
+  "img": "",
+  "part": 1,
+  "hud": "title",
+  "sfx": "boom"
+ },
+ {
+  "vo": "وهاي مو خيال بس... بغداد عاشتها قبل. خلي نشوف شنو يصير، يوم بيوم.",
+  "img": "An aerial view of the Tigris river curving through Baghdad under heavy grey storm clouds, water very high near the banks.",
+  "part": 1,
+  "prompt": "An aerial view of the Tigris river curving through Baghdad under heavy grey storm clouds, water very high near the banks. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "سنة ألف وتسعمية وأربعة وخمسين... دجلة ارتفع لدرجة إن بغداد كلها صارت جزيرة.",
+  "img": "An old 1950s style photograph look of Baghdad surrounded by flood water, old buildings, sepia tones.",
+  "part": 2,
+  "prompt": "An old 1950s style photograph look of Baghdad surrounded by flood water, old buildings, sepia tones. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "hud": "day",
+  "day": "١٩٥٤م"
+ },
+ {
+  "vo": "الناس طلعت بالليل، تشيل تراب وأكياس، تبني سدود بإيديها حتى تحمي المدينة.",
+  "img": "Crowds of 1950s Iraqi men carrying sandbags and shovels at night along a river embankment, lanterns.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Crowds of 1950s Iraqi men carrying sandbags and shovels at night along a river embankment, lanterns. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "ومن بعدها، العراق بنى سدود وبحيرات حتى يلزم الماي... ومن يومها بغداد ما غرگت مثلها.",
+  "img": "A huge modern dam on a river in Iraq with water flowing through gates, wide landscape.",
+  "part": 2,
+  "prompt": "A huge modern dam on a river in Iraq with water flowing through gates, wide landscape. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "سدود وبحيرات",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "بس شنو لو... سنة ممطرة كلش، والثلج ذاب بسرعة بجبال تركيا، والسدود تروس؟",
+  "img": "Snowy mountains melting under warm rain, rushing streams pouring down into a river valley.",
+  "part": 2,
+  "prompt": "Snowy mountains melting under warm rain, rushing streams pouring down into a river valley. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "شنو لو…؟",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "اليوم الأول. المطر صار له ثلث أيام ما وگف.",
+  "img": "Heavy rain falling on a Baghdad street at dusk, puddles everywhere, people with umbrellas.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Heavy rain falling on a Baghdad street at dusk, puddles everywhere, people with umbrellas. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ١"
+ },
+ {
+  "vo": "وبالتلفزيون، المذيع يگول: منسوب دجلة ارتفع مترين بيوم واحد.",
+  "img": "The family sitting in the living room watching a TV news broadcast showing a swollen river, worried faces.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The family sitting in the living room watching a TV news broadcast showing a swollen river, worried faces. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 2,
+    "suffix": " متر",
+    "at": 0.4,
+    "dur": 1.5
+   }
+  ]
+ },
+ {
+  "vo": "جدك يضحك ويگول: هاي ولا شي... آني شفت فيضان الأربعة وخمسين بعيني.",
+  "img": "The grandfather laughing and waving his hand dismissively on the sofa, the hero listening.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The grandfather laughing and waving his hand dismissively on the sofa, the hero listening. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بس أمك ما مرتاحة... تشيل الصور القديمة والأوراق من الرفوف التحتانية.",
+  "img": "The mother taking old photo albums and documents off low shelves and putting them in a bag, anxious.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The mother taking old photo albums and documents off low shelves and putting them in a bag, anxious. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وبالليل، تسمع صوت غريب... مثل هدير بعيد.",
+  "img": "The hero lying awake in bed at night listening, rain on the window, dark room.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The hero lying awake in bed at night listening, rain on the window, dark room. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "sfx": "heart"
+ },
+ {
+  "vo": "تطلع للسطح... وتشوف دجلة من بعيد، أعلى من كل مرة شفته.",
+  "img": "The hero on the rooftop at night looking at the distant river glowing under city lights, very high and wide.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The hero on the rooftop at night looking at the distant river glowing under city lights, very high and wide. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "اليوم الثاني. الحكومة تعلن: حالة طوارئ.",
+  "img": "A government official at a press podium with microphones, serious, flash cameras.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A government official at a press podium with microphones, serious, flash cameras. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٢",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "حالة طوارئ!",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "الدوام عطلة، والمدارس عطلة... والشباب فرحانين، ما يدرون شنو جاي.",
+  "img": "Kids cheering in the rain in an alley, splashing in puddles, carefree.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Kids cheering in the rain in an alley, splashing in puddles, carefree. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بالشوارع، الناس تشتري كلشي: خبز، ماي، شموع، بطاريات.",
+  "img": "A crowded small grocery shop in Baghdad with people grabbing bread, water bottles and candles, chaotic.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A crowded small grocery shop in Baghdad with people grabbing bread, water bottles and candles, chaotic. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وانت تروح ويا أبو علي للسدّة اللي يم النهر... وتشوف شي يخوّف.",
+  "img": "The hero and Abu Ali walking on a dirt embankment next to a swollen fast brown river.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The hero and Abu Ali walking on a dirt embankment next to a swollen fast brown river. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "الماي واصل لحافة السدّة... وبعد شبر واحد، يعبر.",
+  "img": "Close-up of brown river water reaching the very top edge of a dirt embankment, small trickles spilling over.",
+  "part": 4,
+  "prompt": "Close-up of brown river water reaching the very top edge of a dirt embankment, small trickles spilling over. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "باقي شبر!",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وتحس الأرض تحت رجلك رطبة... كأن الماي دا يتسرب من تحت التراب.",
+  "img": "",
+  "part": 4,
+  "reuse": true
+ },
+ {
+  "vo": "وأبو علي يگول بصوت واطي: إذا انكسرت هاي... المحلة كلها تروح.",
+  "img": "Abu Ali whispering to the hero with a worried face on the embankment, river behind.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. Abu Ali whispering to the hero with a worried face on the embankment, river behind. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "فبالليل، كل المحلة طلعت.",
+  "img": "Many neighbors coming out of their houses at night in the rain with shovels and empty sacks, determined.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Many neighbors coming out of their houses at night in the rain with shovels and empty sacks, determined. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "شباب وشيّاب، كل واحد بيده كيس يعبيه تراب.",
+  "img": "Men filling sandbags with dirt at night under a street lamp, teamwork, rain.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Men filling sandbags with dirt at night under a street lamp, teamwork, rain. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وحتى جدك... رغم عمره، گام يشيل وياكم.",
+  "img": "The grandfather carrying a small sandbag with effort, the hero helping him, rain at night.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The grandfather carrying a small sandbag with effort, the hero helping him, rain at night. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وعلي ابن الجيران، يركض بين البيوت يجيب أكياس الطحين الفارغة.",
+  "img": "Ali the skinny teenage neighbor running in the rain carrying a stack of empty flour sacks.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. Ali the skinny teenage neighbor running in the rain carrying a stack of empty flour sacks. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بنيتوا جدار من الأكياس، طوله مية متر... وايديكم تنزف من البرد.",
+  "img": "A long wall of sandbags along the river bank at night, tired men leaning on shovels.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A long wall of sandbags along the river bank at night, tired men leaning on shovels. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 100,
+    "suffix": " متر",
+    "at": 0.4,
+    "dur": 1.5
+   }
+  ]
+ },
+ {
+  "vo": "وكل ما تخلص كيس، تسمع النهر يهدر وراك... كأنه يضحك عليكم.",
+  "img": "",
+  "part": 5,
+  "reuse": true
+ },
+ {
+  "vo": "وگبل الفجر بشوية... گعدتوا على الأكياس، تراقبون الماي.",
+  "img": "Exhausted men sitting on sandbags at dawn, watching the high river, misty blue light.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Exhausted men sitting on sandbags at dawn, watching the high river, misty blue light. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "اليوم الثالث. الساعة أربعة الفجر.",
+  "img": "A dark alarm clock showing early morning in a dark bedroom, rain outside.",
+  "part": 6,
+  "prompt": "A dark alarm clock showing early morning in a dark bedroom, rain outside. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٣"
+ },
+ {
+  "vo": "صوت يصيح بالمحلة: انكسرت! انكسرت السدّة!",
+  "img": "A man running through a dark alley shouting with his hands around his mouth, people opening windows.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A man running through a dark alley shouting with his hands around his mouth, people opening windows. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "انكسرت السدّة!",
+    "at": 0.35
+   }
+  ],
+  "sfx": "boom"
+ },
+ {
+  "vo": "تطلع تركض... وتشوف الماي جاي من آخر الشارع، مثل موجة.",
+  "img": "A wave of brown flood water rushing down a Baghdad street at dawn toward the camera.",
+  "part": 6,
+  "prompt": "A wave of brown flood water rushing down a Baghdad street at dawn toward the camera. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "بدقايق، الماي صار للركبة... وبعدها للخصر.",
+  "img": "The hero standing in waist-deep brown water in the alley, shocked, holding the door frame.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The hero standing in waist-deep brown water in the alley, shocked, holding the door frame. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 80,
+    "suffix": " سم",
+    "at": 0.4,
+    "dur": 1.5
+   }
+  ]
+ },
+ {
+  "vo": "أمك تصيح: الجدّ! وين الجدّ؟",
+  "img": "The mother shouting inside the flooded ground floor of the house, water rising.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The mother shouting inside the flooded ground floor of the house, water rising. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "تلگاه بغرفته، گاعد على السرير، والماي يدخل من تحت الباب.",
+  "img": "The grandfather sitting on his bed as water flows under the door into his room.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The grandfather sitting on his bed as water flows under the door into his room. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "تشيله على ظهرك، وتصعد الدرج... وكل خطوة أثگل من اللي گبلها.",
+  "img": "The hero carrying the grandfather on his back up an indoor staircase, water below.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The hero carrying the grandfather on his back up an indoor staircase, water below. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وصلتوا للسطح. أمك، وجدك، وانت... وتلفون بنص شحن.",
+  "img": "The family huddled on the flat rooftop under grey sky, the mother holding a phone, flooded alley below.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The family huddled on the flat rooftop under grey sky, the mother holding a phone, flooded alley below. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 100,
+    "to": 50,
+    "suffix": "% شحن",
+    "at": 0.4,
+    "dur": 1.2
+   }
+  ]
+ },
+ {
+  "vo": "ومن فوگ، تشوف المحلة كلها... بيوت طالعة من الماي مثل جزر.",
+  "img": "Aerial view of a flooded Baghdad neighborhood, houses sticking out of brown water like islands.",
+  "part": 7,
+  "prompt": "Aerial view of a flooded Baghdad neighborhood, houses sticking out of brown water like islands. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "صوت الماي، وصوت الريح، وصوت مولدة بعيدة تطفي... وبعدها سكوت.",
+  "img": "",
+  "part": 7,
+  "reuse": true
+ },
+ {
+  "vo": "والجيران كلهم على السطوح، يأشرون لبعض، يتأكدون الكل بخير.",
+  "img": "Neighbors on different rooftops waving to each other across the flooded alley.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Neighbors on different rooftops waving to each other across the flooded alley. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "أبو علي يصيح من سطحه: علي وياكم؟ علي ما رجع للبيت!",
+  "img": "Abu Ali on his rooftop shouting desperately with his hands on his head.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. Abu Ali on his rooftop shouting desperately with his hands on his head. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "وين علي؟!",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "تتذكر... علي جان آخر واحد بالسدّة.",
+  "img": "Flashback mood: Ali standing alone at the broken embankment in the dark rain.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. Flashback mood: Ali standing alone at the broken embankment in the dark rain. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "sfx": "heart"
+ },
+ {
+  "vo": "بدون ما تفكر، تنزل للماي.",
+  "img": "The hero climbing down from the roof into chest-deep brown flood water, determined.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The hero climbing down from the roof into chest-deep brown flood water, determined. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "الماي بارد، وجاري بقوة، ويسحب وياه كلشي: كراسي، وبراميل، وحتى سيارة.",
+  "img": "Floating debris in the flooded street: plastic chairs, barrels, a car drifting, strong current.",
+  "part": 8,
+  "prompt": "Floating debris in the flooded street: plastic chairs, barrels, a car drifting, strong current. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "تمسك بالشبابيك، وبأعمدة الكهرباء، وتمشي شوية شوية.",
+  "img": "The hero holding onto an electric pole in the strong current, struggling forward.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The hero holding onto an electric pole in the strong current, struggling forward. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "مرة رجلك زلقت، والماي سحبك مترين... بس لزمت حديد شباك، وطلّعت راسك وتنفست.",
+  "img": "",
+  "part": 8,
+  "reuse": true
+ },
+ {
+  "vo": "وبعدين تسمع صوت ضعيف: ساعدوني...",
+  "img": "A faint figure clinging to a tree in the flooded street far away, misty.",
+  "part": 8,
+  "prompt": "A faint figure clinging to a tree in the flooded street far away, misty. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "علي... متعلق بشجرة النخل، ومتجمد من البرد.",
+  "img": "Ali clinging to a palm tree trunk above the water, shivering, scared.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. Ali clinging to a palm tree trunk above the water, shivering, scared. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "تمد إيدك... وتسحبه. وترجعون سوا للسطح، والمحلة كلها تصفق.",
+  "img": "The hero pulling Ali through the water to the house while neighbors on rooftops cheer.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The hero pulling Ali through the water to the house while neighbors on rooftops cheer. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "رجع علي!",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "اليوم الرابع. الماي ما نزل... بالعكس، زاد.",
+  "img": "The flooded neighborhood under a grey sky, water higher, first floor windows submerged.",
+  "part": 9,
+  "prompt": "The flooded neighborhood under a grey sky, water higher, first floor windows submerged. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٤"
+ },
+ {
+  "vo": "الأكل خلص، والماي اللي حواليكم... ما تگدر تشربه.",
+  "img": "The mother showing an empty pot and an empty water bottle on the rooftop, worried.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The mother showing an empty pot and an empty water bottle on the rooftop, worried. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "ماي بكل مكان… ولا قطرة للشرب",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وفجأة، تسمع صوت محرك... زورق الدفاع المدني.",
+  "img": "A civil defense rescue boat with orange-vested crew moving through a flooded Baghdad street.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A civil defense rescue boat with orange-vested crew moving through a flooded Baghdad street. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "sfx": "whoosh"
+ },
+ {
+  "vo": "يوزعون ماي وخبز، ويگولون: اللي عنده مريض أو شايب، ننقله هسه.",
+  "img": "Rescue crew handing water bottles and bread up to people on a rooftop from a boat.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Rescue crew handing water bottles and bread up to people on a rooftop from a boat. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "جدك يرفض: آني ما أطلع من بيتي! هذا بيت أبويه!",
+  "img": "The grandfather crossing his arms stubbornly on the rooftop, refusing, the hero pleading.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The grandfather crossing his arms stubbornly on the rooftop, refusing, the hero pleading. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بس أمك تبچي، وتگله: يابه، البيت يرجع... انت ما ترجع.",
+  "img": "The mother crying and holding the grandfather's hand on the rooftop.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The mother crying and holding the grandfather's hand on the rooftop. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وأخيراً... يوافق، وينزل ويّاكم للزورق.",
+  "img": "The family climbing down into the rescue boat, the grandfather helped carefully.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The family climbing down into the rescue boat, the grandfather helped carefully. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "والزورق يمشي بشوارع بغداد... شوارع جنت تمشيها كل يوم.",
+  "img": "A rescue boat moving down a flooded main street of Baghdad, shop signs half underwater.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. A rescue boat moving down a flooded main street of Baghdad, shop signs half underwater. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "المطعم اللي تاكل بيه... غرقان. المدرسة اللي درست بيها... الماي لنص الصف.",
+  "img": "A flooded school classroom with desks floating, chalkboard half underwater.",
+  "part": 10,
+  "prompt": "A flooded school classroom with desks floating, chalkboard half underwater. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "وجامع المحلة... الناس فاتحين أبوابه، وصاير ملجأ.",
+  "img": "A mosque courtyard on higher ground full of families with blankets and bags, sheltering.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A mosque courtyard on higher ground full of families with blankets and bags, sheltering. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وصلتوا لمدرسة على منطقة عالية... صارت مخيم.",
+  "img": "A school building on higher ground turned into a shelter, tents in the yard, families arriving.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A school building on higher ground turned into a shelter, tents in the yard, families arriving. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "مية عائلة بمدرسة وحدة. كل صف بيه خمس عوايل.",
+  "img": "A classroom crowded with several families sitting on mattresses and blankets.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A classroom crowded with several families sitting on mattresses and blankets. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 100,
+    "suffix": " عائلة",
+    "at": 0.4,
+    "dur": 1.5
+   }
+  ]
+ },
+ {
+  "vo": "ناس ما تعرفهم، بس صاروا أهلك: واحد يعطيك بطانية، وواحدة تعطيك استكان چاي حار.",
+  "img": "",
+  "part": 10,
+  "reuse": true
+ },
+ {
+  "vo": "بس الغريب؟ الكل يبتسم... لأن الكل عايش.",
+  "img": "Families in the shelter sharing tea and bread, smiling despite everything.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Families in the shelter sharing tea and bread, smiling despite everything. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "اليوم الخامس. الحياة بالمخيم صارت لها روتين.",
+  "img": "Morning in the shelter school yard, people hanging wet clothes, kids playing.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Morning in the shelter school yard, people hanging wet clothes, kids playing. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٥"
+ },
+ {
+  "vo": "النسوان يطبخون سوا بقدور كبيرة، والريحة تملي المدرسة.",
+  "img": "Women cooking together in huge pots over gas burners in the school yard, steam rising.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Women cooking together in huge pots over gas burners in the school yard, steam rising. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "والشباب ينظمون الماي والدوا، وكل واحد عنده شغلة.",
+  "img": "Young men organizing boxes of water and medicine in a school hallway, a list on the wall.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Young men organizing boxes of water and medicine in a school hallway, a list on the wall. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وعلي؟ صار ظلّك... ما يفارقك، ويگول للكل: هذا اللي طلّعني من الماي.",
+  "img": "Ali proudly pointing at the hero while telling other kids the story, the hero embarrassed.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. Ali proudly pointing at the hero while telling other kids the story, the hero embarrassed. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وبالليل، جدك يگعد ويحچي للأطفال عن فيضان الأربعة وخمسين.",
+  "img": "The grandfather sitting on a mattress telling a story to a circle of children at night, lantern light.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The grandfather sitting on a mattress telling a story to a circle of children at night, lantern light. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "ويگول: وگتها گالوا بغداد انتهت... بس بغداد ما تنتهي.",
+  "img": "Close-up of the grandfather smiling wisely, children listening in the dim light.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. Close-up of the grandfather smiling wisely, children listening in the dim light. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "بغداد ما تنتهي",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "اليوم السادس. بس الخطر ما خلص.",
+  "img": "A flooded street under a pale sun, still water with floating garbage.",
+  "part": 12,
+  "prompt": "A flooded street under a pale sun, still water with floating garbage. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٦"
+ },
+ {
+  "vo": "الماي الواگف صار وسخ، والبعوض بكل مكان، وأطفال بدوا يمرضون.",
+  "img": "A doctor in a makeshift clinic in a classroom checking a sick child, mosquito net.",
+  "part": 12,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A doctor in a makeshift clinic in a classroom checking a sick child, mosquito net. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وانت وعلي تطوعتوا... تمشون بين الصفوف، توزعون الحبوب، وتشرحون للناس شلون يغلون الماي.",
+  "img": "",
+  "part": 12,
+  "reuse": true
+ },
+ {
+  "vo": "ووصلت فرق طبية، ولقاحات، وحبوب تعقيم للماي.",
+  "img": "Medical team unloading boxes of medicine from a truck at the shelter.",
+  "part": 12,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Medical team unloading boxes of medicine from a truck at the shelter. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وبنفس اليوم... خبر حلو: السدود فتحت الماي على البحيرات، ومنسوب دجلة بدأ ينزل.",
+  "img": "The family gathered around a small radio in the shelter, hopeful faces.",
+  "part": 12,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The family gathered around a small radio in the shelter, hopeful faces. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "دجلة بدأ ينزل!",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "والكل صفّق، وحتى جدك... دمعت عينه.",
+  "img": "People in the shelter clapping and hugging, the grandfather wiping a tear.",
+  "part": 12,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. People in the shelter clapping and hugging, the grandfather wiping a tear. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "اليوم السابع. رجعتوا للمحلة.",
+  "img": "The family walking back through a muddy alley as the water recedes, sunlight breaking through clouds.",
+  "part": 13,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The family walking back through a muddy alley as the water recedes, sunlight breaking through clouds. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٧"
+ },
+ {
+  "vo": "الماي نزل... بس خلّى وراه طين، لنص الحايط.",
+  "img": "The inside of the family house covered in thick mud halfway up the walls, ruined furniture.",
+  "part": 13,
+  "prompt": "The inside of the family house covered in thick mud halfway up the walls, ruined furniture. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "الأثاث خربان، والسجاد غرقان، والصور... اللي ما شالتها أمك، راحت.",
+  "img": "The mother picking up a ruined wet photo from the mud, sad.",
+  "part": 13,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The mother picking up a ruined wet photo from the mud, sad. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بس جدك يدخل، ويحط إيده على الحايط، ويگول: البيت واگف. والباقي يتصلح.",
+  "img": "The grandfather placing his hand on the muddy wall of the house, calm and proud.",
+  "part": 13,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The grandfather placing his hand on the muddy wall of the house, calm and proud. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "البيت واگف",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وطلعت المحلة كلها... تنظف بيت بيت، سوا.",
+  "img": "Neighbors together shoveling mud out of houses into the alley, teamwork, sunny.",
+  "part": 13,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Neighbors together shoveling mud out of houses into the alley, teamwork, sunny. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وشباب ما تعرفهم إجوا من مناطق ثانية، بالمكانس والمجارف، يساعدون... بدون ما أحد يطلب منهم.",
+  "img": "",
+  "part": 13,
+  "reuse": true
+ },
+ {
+  "vo": "وأبو علي يجيب قدر دولمة كبير، ويگول: أول أكلة بعد الفيضان... على حسابي!",
+  "img": "Abu Ali proudly carrying a huge pot of dolma into the alley, neighbors cheering.",
+  "part": 13,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. Abu Ali proudly carrying a huge pot of dolma into the alley, neighbors cheering. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بالليل، گعدت على السطح... وشفت دجلة من بعيد، راجع هادي.",
+  "img": "The hero on the rooftop at night looking at the calm Tigris river reflecting city lights.",
+  "part": 14,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali the neighbor: skinny teenage boy, short black hair, white shirt. Abu Ali: chubby middle-aged man with black mustache, brown dishdasha. The hero on the rooftop at night looking at the calm Tigris river reflecting city lights. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "نفس النهر اللي يعطينا الحياة من آلاف السنين... ونفس النهر اللي يگدر ياخذها.",
+  "img": "A beautiful wide shot of the Tigris at sunset with palm trees along the bank.",
+  "part": 14,
+  "prompt": "A beautiful wide shot of the Tigris at sunset with palm trees along the bank. Photorealistic Baghdad, Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "وجدك يگلك: النهر مو عدو يا ابني... بس لازم نحترمه، ونبني صح، وما نسد مجاريه.",
+  "img": "",
+  "part": 14,
+  "reuse": true
+ },
+ {
+  "vo": "وفهمت شي واحد: البيوت تغرگ، والأثاث يخرب... بس الناس اللي توگف ويه بعض، ما تغرگ.",
+  "img": "The whole neighborhood gathered on rooftops and in the alley at sunset, together.",
+  "part": 14,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The whole neighborhood gathered on rooftops and in the alley at sunset, together. Background: photorealistic Baghdad, Iraq, winter-spring rainy season. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وانت؟ لو صار فيضان بمنطقتك... أول شي تشيله وياك شنو؟ اكتبها بالتعليقات.",
+  "img": "",
+  "part": 14,
+  "hud": "black",
+  "sfx": "boom"
+ }
+]

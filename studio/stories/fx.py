@@ -17,6 +17,7 @@ def font(path, sz):
     if k not in _fc: _fc[k] = ImageFont.truetype(path, sz, layout_engine=ImageFont.Layout.RAQM)
     return _fc[k]
 def text_img(fp, txt, sz, color=(255, 255, 255), stroke=7, sc=(0, 0, 0)):
+    txt = txt.replace('…', '...').replace('–', '-')
     f = font(fp, sz); tmp = ImageDraw.Draw(Image.new('RGBA', (10, 10)))
     bb = tmp.textbbox((0, 0), txt, font=f, stroke_width=stroke, direction='rtl', language='ar')
     im = Image.new('RGBA', (bb[2] - bb[0] + 24, bb[3] - bb[1] + 24), (0, 0, 0, 0))
