@@ -67,7 +67,7 @@ def frame(fxs, t, d, W, H, fp, cache):
             r2 = 8 * s; dr.ellipse([cx - r2, cy - r2, cx + r2, cy + r2], fill=(200, 20, 20, int(255 * out_a)))
             if e.get('label'):
                 im = cache.setdefault(('tag', k), tag_img(fp, e['label']))
-                paste_scaled(base, im, cx, cy + 58, ease_back((lt - 0.2) / 0.3), out_a)
+                paste_scaled(base, im, cx, cy + e.get('ldy', 58), ease_back((lt - 0.2) / 0.3), out_a)
         elif typ == 'arrow':
             x1, y1, x2, y2 = e['x1'] * W, e['y1'] * H, e['x2'] * W, e['y2'] * H
             p = ease_out(lt / e.get('dur', 1.0)); xe, ye = x1 + (x2 - x1) * p, y1 + (y2 - y1) * p

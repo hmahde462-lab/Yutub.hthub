@@ -22,3 +22,5 @@ studio/kahraba30/*/sov/
 studio/kahraba30/*/audio.wav
 studio/kahraba30/*/*.mp4
 __pycache__/
+studio/stories/*/narr/vo.wav
+studio/stories/*/ct.wav

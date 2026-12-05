@@ -1,0 +1,882 @@
+[
+ {
+  "vo": "دير بالك! قناص بالشباك!",
+  "img": "A very narrow alley in the old city of Mosul full of smoke, the hero crouching behind a broken stone wall pointing up at a window, two teammates behind him.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. A very narrow alley in the old city of Mosul full of smoke, the hero crouching behind a broken stone wall pointing up at a window, two teammates behind him. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Shout urgently and loudly, like a soldier in the middle of a battle, in Iraqi Arabic dialect",
+  "shake": 1.0
+ },
+ {
+  "vo": "الموصل... المدينة القديمة. حزيران، ألفين وسبعطعش.",
+  "img": "Aerial view of the destroyed old city of Mosul with columns of smoke rising at sunset.",
+  "part": 1,
+  "prompt": "Aerial view of the destroyed old city of Mosul with columns of smoke rising at sunset. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage.",
+  "hud": "day",
+  "day": "حزيران ٢٠١٧"
+ },
+ {
+  "vo": "أزقة ضيقة، ما تدخلها سيارة... وبكل شباك ممكن يكون اكو خطر.",
+  "img": "An extremely narrow old stone alley in Mosul with arched doorways and dark windows, dust and rubble, eerie light.",
+  "part": 1,
+  "prompt": "An extremely narrow old stone alley in Mosul with arched doorways and dark windows, dust and rubble, eerie light. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage."
+ },
+ {
+  "vo": "تقدموا! تقدموا وخلّوا راسكم واطي!",
+  "img": "Soldiers in black running in single file through a narrow smoky alley, the hero in front waving them forward.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Soldiers in black running in single file through a narrow smoky alley, the hero in front waving them forward. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Shout urgently and loudly, like a soldier in the middle of a battle, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "وهذا حمودي... جندي بجهاز مكافحة الإرهاب، اللي العراقيين يسمّوه: الفرقة الذهبية.",
+  "img": "Close-up portrait of the hero in his black helmet, dust on his face, determined eyes, smoke behind.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Close-up portrait of the hero in his black helmet, dust on his face, determined eyes, smoke behind. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "الفرقة الذهبية",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "بس شلون وصلنا لهنا؟ شلون مدينة بيها ملايين الناس... صارت ساحة حرب؟",
+  "img": "The skyline of Mosul with the Tigris river and smoke rising in the distance at dusk.",
+  "part": 1,
+  "prompt": "The skyline of Mosul with the Tigris river and smoke rising in the distance at dusk. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage."
+ },
+ {
+  "vo": "تحرير الموصل... مئتين وستة وستين يوم، غيّرت تاريخ العراق.",
+  "img": "",
+  "part": 1,
+  "hud": "title",
+  "sfx": "boom"
+ },
+ {
+  "vo": "خلّي نرجع ثلاث سنين لورا... الموصل، ألفين وأربعطعش.",
+  "img": "Peaceful sunny Mosul before the war, the Tigris river, old houses and the famous leaning al-Hadba minaret in the distance.",
+  "part": 2,
+  "prompt": "Peaceful sunny Mosul before the war, the Tigris river, old houses and the famous leaning al-Hadba minaret in the distance. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage.",
+  "hud": "day",
+  "day": "٢٠١٤"
+ },
+ {
+  "vo": "ثاني أكبر مدينة بالعراق... يسمّوها أم الربيعين، لأن ربيعها وخريفها حلوين.",
+  "img": "A busy traditional market in Mosul with shoppers, spices, fabrics and sweets, warm daylight.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A busy traditional market in Mosul with shoppers, spices, fabrics and sweets, warm daylight. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "أم الربيعين",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وبقلبها منارة الحدباء... مايلة من مئات السنين، ورمز يعرفه كل العراق.",
+  "img": "Close view of the leaning brick al-Hadba minaret of the al-Nuri mosque in Mosul at golden hour, pigeons flying.",
+  "part": 2,
+  "prompt": "Close view of the leaning brick al-Hadba minaret of the al-Nuri mosque in Mosul at golden hour, pigeons flying. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "منارة الحدباء",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وبالمدينة القديمة، بيت أبو يونس... بيت عتيق من الحجر، بيه حوش وشجرة نارنج.",
+  "img": "The courtyard of an old Mosul stone house with an orange tree, the family sitting together happily drinking tea.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The courtyard of an old Mosul stone house with an orange tree, the family sitting together happily drinking tea. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "ورهف، بنته الزغيرة، تلعب بالحوش... وأبوها عنده محل قماش بالسوق.",
+  "img": "The little girl playing with a ball in the courtyard while her father watches smiling.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The little girl playing with a ball in the courtyard while her father watches smiling. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "بس بعشرة حزيران، ألفين وأربعطعش... كلشي تغيّر.",
+  "img": "Dark storm clouds gathering over the city of Mosul, black smoke on the horizon, ominous atmosphere.",
+  "part": 2,
+  "prompt": "Dark storm clouds gathering over the city of Mosul, black smoke on the horizon, ominous atmosphere. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage.",
+  "hud": "day",
+  "day": "١٠ حزيران ٢٠١٤",
+  "sfx": "boom",
+  "shake": 0.3
+ },
+ {
+  "vo": "مسلحين داعش دخلوا المدينة... وخلال أيام صارت الموصل كلها تحت سيطرتهم.",
+  "img": "A dusty empty street of Mosul at dusk with pickup trucks far away.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The militants appear only as small faceless pitch-black shadow silhouettes far away, no flags, no symbols, no text. A dusty empty street of Mosul at dusk with pickup trucks far away. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "وآلاف العوايل طلعت تركض... بالسيارات وعلى رجليها، بس حتى تنجى.",
+  "img": "Many families fleeing on a highway with bags and children, long queue of cars, dust.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Many families fleeing on a highway with bags and children, long queue of cars, dust. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "وبأسابيع... صار تنظيم داعش مسيطر تقريباً على ثلث العراق.",
+  "img": "",
+  "part": 2,
+  "map": "isis",
+  "fx": [
+   {
+    "t": "marker",
+    "x": 0.4695,
+    "y": 0.1769,
+    "at": 0.4,
+    "ldy": 58,
+    "label": "الموصل"
+   },
+   {
+    "t": "kw",
+    "text": "ثلث العراق",
+    "at": 1.2
+   }
+  ],
+  "sfx": "whoosh"
+ },
+ {
+  "vo": "وبيت أبو يونس... صار يعيش بالخوف.",
+  "img": "Inside the dim old house, the family sitting close together, windows shut with curtains, scared faces.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. Inside the dim old house, the family sitting close together, windows shut with curtains, scared faces. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "sfx": "heart"
+ },
+ {
+  "vo": "منعوا الستلايت والموبايلات، وغيّروا مناهج المدارس... وأبو يونس سدّ محله.",
+  "img": "Rooftops of Mosul with satellite dishes thrown down and broken, grey sky.",
+  "part": 2,
+  "prompt": "Rooftops of Mosul with satellite dishes thrown down and broken, grey sky. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage."
+ },
+ {
+  "vo": "ما راح أبعث رهف للمدرسة... تبقى بالبيت أحسن.",
+  "img": "The father kneeling and hugging his little daughter at the door of their house, sad and protective.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The father kneeling and hugging his little daughter at the door of their house, sad and protective. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "abuyounis",
+  "say": "Say it quietly and sadly, like a worried father, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "ومرّت سنتين... سنتين والموصل محبوسة بالخوف.",
+  "img": "An empty grey street in old Mosul, closed shops, a lonely cat, gloomy light.",
+  "part": 2,
+  "prompt": "An empty grey street in old Mosul, closed shops, a lonely cat, gloomy light. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage."
+ },
+ {
+  "vo": "وببغداد... حمودي جان يتابع الأخبار كل ليلة.",
+  "img": "The hero at home in Baghdad at night watching the news on TV with his mother and grandfather, worried faces lit by the screen.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (civilian, in 2014): messy curly dark-brown hair on the white round head, thin mustache, small chin beard, grey t-shirt, dark blue jeans. His mother: black abaya and black headscarf. His grandfather: short white beard, white dishdasha, grey jacket, white skullcap. The hero at home in Baghdad at night watching the news on TV with his mother and grandfather, worried faces lit by the screen. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "آلاف الشباب تطوعوا، والجيش رجع يرتّب صفوفه.",
+  "img": "A long line of young Iraqi volunteers at a recruitment center, determined.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A long line of young Iraqi volunteers at a recruitment center, determined. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "يمّه... آني لازم أروح. الموصل مو بس إلهم... الموصل إلنا كلنا.",
+  "img": "The hero holding his crying mother's hands at the door of their Baghdad house, a backpack on his shoulder, his grandfather behind.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (civilian, in 2014): messy curly dark-brown hair on the white round head, thin mustache, small chin beard, grey t-shirt, dark blue jeans. His mother: black abaya and black headscarf. His grandfather: short white beard, white dishdasha, grey jacket, white skullcap. The hero holding his crying mother's hands at the door of their Baghdad house, a backpack on his shoulder, his grandfather behind. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it with emotion and determination, softly to his mother, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "روح يا ابني... الله وياك، وارجعلنا سالم.",
+  "img": "",
+  "part": 3,
+  "reuse": true,
+  "v": "C",
+  "who": "grandpa",
+  "say": "Say it slowly and warmly, like a proud old grandfather holding back tears, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "ودخل حمودي جهاز مكافحة الإرهاب... تدريب قاسي، ليل ونهار.",
+  "img": "Special forces training camp in the desert, the hero and other soldiers in black crawling under wire and running an obstacle course.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Special forces training camp in the desert, the hero and other soldiers in black crawling under wire and running an obstacle course. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "بدلات سودة... وهمرات سودة... ومن هنا إجى اسم الفرقة الذهبية.",
+  "img": "A row of black armored Humvees with soldiers in black uniforms standing proudly in front at sunrise.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. A row of black armored Humvees with soldiers in black uniforms standing proudly in front at sunrise. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "الفرقة الذهبية",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وبدت المدن تتحرر وحدة ورا الثانية: تكريت، والرمادي، والفلوجة.",
+  "img": "",
+  "part": 3,
+  "map": "isis",
+  "fx": [
+   {
+    "t": "marker",
+    "x": 0.4966,
+    "y": 0.3588,
+    "at": 0.4,
+    "ldy": 58,
+    "label": "تكريت ٢٠١٥"
+   },
+   {
+    "t": "marker",
+    "x": 0.4779,
+    "y": 0.4822,
+    "at": 1.6,
+    "ldy": -58,
+    "label": "الرمادي ٢٠١٥"
+   },
+   {
+    "t": "marker",
+    "x": 0.5015,
+    "y": 0.4895,
+    "at": 2.8,
+    "ldy": 58,
+    "label": "الفلوجة ٢٠١٦"
+   }
+  ]
+ },
+ {
+  "vo": "وبقت المعركة الأكبر... الموصل.",
+  "img": "",
+  "part": 3,
+  "map": "isis",
+  "fx": [
+   {
+    "t": "circle",
+    "x": 0.4695,
+    "y": 0.1769,
+    "r": 0.07,
+    "at": 0.4
+   },
+   {
+    "t": "kw",
+    "text": "الموصل",
+    "at": 0.6
+   }
+  ],
+  "sfx": "boom"
+ },
+ {
+  "vo": "سبعطعش تشرين الأول، ألفين وستطعش... الساعة وحدة بالليل.",
+  "img": "A long military convoy with headlights moving through the desert at night under the stars.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A long military convoy with headlights moving through the desert at night under the stars. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "hud": "day",
+  "day": "١٧ تشرين الأول ٢٠١٦"
+ },
+ {
+  "vo": "رئيس الوزراء حيدر العبادي يعلن بداية عمليات تحرير نينوى... باسم: قادمون يا نينوى.",
+  "img": "A massive column of military vehicles at dawn advancing toward a distant city, dust clouds.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A massive column of military vehicles at dawn advancing toward a distant city, dust clouds. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "قادمون يا نينوى",
+    "at": 0.35
+   }
+  ],
+  "sfx": "whoosh"
+ },
+ {
+  "vo": "الجيش، والشرطة الاتحادية، وجهاز مكافحة الإرهاب، وقوات من كل العراق... وطيران التحالف بالسما.",
+  "img": "Military helicopters flying low over a desert road with an army convoy at sunrise.",
+  "part": 4,
+  "prompt": "Military helicopters flying low over a desert road with an army convoy at sunrise. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage."
+ },
+ {
+  "vo": "والخطة: يدخلون من الشرق والجنوب... للساحل الأيسر من دجلة.",
+  "img": "",
+  "part": 4,
+  "map": "mosul",
+  "fx": [
+   {
+    "t": "arrow",
+    "x1": 0.97,
+    "y1": 0.46,
+    "x2": 0.74,
+    "y2": 0.46,
+    "label": "الفرقة الذهبية",
+    "at": 0.4,
+    "dur": 1.2
+   },
+   {
+    "t": "arrow",
+    "x1": 0.72,
+    "y1": 0.99,
+    "x2": 0.64,
+    "y2": 0.74,
+    "label": "الجيش",
+    "at": 1.6,
+    "dur": 1.2
+   }
+  ]
+ },
+ {
+  "vo": "وحمودي گاعد بالهمر، يشد خوذته... وقلبه يدگ.",
+  "img": "Inside a military Humvee, the hero tightening the strap of his helmet, teammates sitting quietly, dim light.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Inside a military Humvee, the hero tightening the strap of his helmet, teammates sitting quietly, dim light. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "sfx": "heart"
+ },
+ {
+  "vo": "يا شباب! ديروا بالكم على المدنيين... هذولة أهلنا!",
+  "img": "The commander addressing a group of soldiers in black next to black Humvees at dawn, the hero listening.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. The commander: an older cartoon officer with a grey mustache, black uniform and black beret. The commander addressing a group of soldiers in black next to black Humvees at dawn, the hero listening. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "commander",
+  "say": "Say it firmly and loudly, like a military commander giving orders before battle, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "وبأول تشرين الثاني... دخلت الفرقة الذهبية أول أحياء الموصل، من جهة گوگجلي.",
+  "img": "Black armored Humvees entering the outskirts of a city with smoke rising, soldiers walking beside them.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Black armored Humvees entering the outskirts of a city with smoke rising, soldiers walking beside them. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "hud": "day",
+  "day": "١ تشرين الثاني ٢٠١٦"
+ },
+ {
+  "vo": "بس داعش ما جانوا ينتظرون بالشوارع... جانوا يهاجمون بسيارات مفخخة.",
+  "img": "A dark armored car speeding down a dusty street toward the camera, smoke and debris around it.",
+  "part": 4,
+  "prompt": "A dark armored car speeding down a dusty street toward the camera, smoke and debris around it. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage."
+ },
+ {
+  "vo": "مفخخة! مفخخة! اضربوها!",
+  "img": "The hero shouting and pointing down the street, teammates aiming from behind a wall.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. The hero shouting and pointing down the street, teammates aiming from behind a wall. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Shout urgently and loudly, like a soldier in the middle of a battle, in Iraqi Arabic dialect",
+  "shake": 1.9
+ },
+ {
+  "vo": "وطيارات صغيرة، درونات، يرمون منها قنابل... وأنفاق تحت البيوت.",
+  "img": "A small drone in the hazy sky above the rooftops of Mosul, smoke rising.",
+  "part": 4,
+  "prompt": "A small drone in the hazy sky above the rooftops of Mosul, smoke rising. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage."
+ },
+ {
+  "vo": "والقتال صار... بيت ببيت، وشارع بشارع.",
+  "img": "Soldiers in black moving carefully along a street from cover to cover between damaged houses.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Soldiers in black moving carefully along a street from cover to cover between damaged houses. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "والأصعب... إن المدنيين بعدهم بالبيوت. والحكومة طلبت منهم يبقون، حتى ما يصيرون وسط النار.",
+  "img": "Civilians peeking out from behind curtains of windows in a damaged street, a white cloth hanging from a window.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Civilians peeking out from behind curtains of windows in a damaged street, a white cloth hanging from a window. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "وحمودي شاف شايب ما يگدر يمشي...",
+  "img": "The hero carrying a frail old man on his back through a smoky street, a teammate covering them.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. The hero carrying a frail old man on his back through a smoky street, a teammate covering them. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "لا تخاف حجي... تمسّك بيّه، إحنا ولدك!",
+  "img": "",
+  "part": 4,
+  "reuse": true,
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it warmly and reassuringly while out of breath, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "شهر... وشهرين... والتقدم بطيء، بس ثابت.",
+  "img": "Soldiers in black resting at night around a small fire inside a ruined house, exhausted.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Soldiers in black resting at night around a small fire inside a ruined house, exhausted. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 1,
+    "to": 99,
+    "suffix": " يوم",
+    "at": 0.3,
+    "dur": 2.2
+   }
+  ]
+ },
+ {
+  "vo": "وبأربعة وعشرين كانون الثاني، ألفين وسبعطعش... أعلنوا تحرير الساحل الأيسر بالكامل!",
+  "img": "Soldiers in black raising an Iraqi flag on top of a building, cheering civilians below.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Soldiers in black raising an Iraqi flag on top of a building, cheering civilians below. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "hud": "day",
+  "day": "٢٤ كانون الثاني ٢٠١٧",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "تحرر الساحل الأيسر!",
+    "at": 1.6
+   }
+  ]
+ },
+ {
+  "vo": "والناس طلعت للشوارع... رجال يحلگون لحاهم، وأطفال يركضون ورا الهمرات.",
+  "img": "Happy civilians celebrating in a street around black Humvees, children running and waving, a man getting a shave at a street barber.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Happy civilians celebrating in a street around black Humvees, children running and waving, a man getting a shave at a street barber. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "بس الحرب ما خلصت... نص المدينة بعده بالضفة الثانية من دجلة.",
+  "img": "",
+  "part": 4,
+  "map": "mosul",
+  "fx": [
+   {
+    "t": "marker",
+    "x": 0.25,
+    "y": 0.5,
+    "label": "بعده تحت سيطرتهم",
+    "at": 0.5
+   },
+   {
+    "t": "kw",
+    "text": "الساحل الأيمن",
+    "at": 1.2
+   }
+  ]
+ },
+ {
+  "vo": "وبالساحل الأيمن... بيت أبو يونس، بالمدينة القديمة.",
+  "img": "The family hiding in a dark basement lit by one candle, blankets, a few water jugs.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The family hiding in a dark basement lit by one candle, blankets, a few water jugs. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "الأكل صار قليل... وكيلو الطحين صار يتباع بأسعار خيالية.",
+  "img": "A nearly empty kitchen with a small bag of flour and an empty pot on an old stove, dim light.",
+  "part": 5,
+  "prompt": "A nearly empty kitchen with a small bag of flour and an empty pot on an old stove, dim light. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "الطحين... بأسعار خيالية",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "والماي... من بير عتيق بالحوش.",
+  "img": "The father pulling a bucket of water from an old stone well in the courtyard at dawn, smoke in the sky.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The father pulling a bucket of water from an old stone well in the courtyard at dawn, smoke in the sky. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "يا رب... بس خلّي ولادنا سالمين. ما نريد شي ثاني.",
+  "img": "The mother praying with raised hands in the dark basement, the girl sleeping on her lap.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The mother praying with raised hands in the dark basement, the girl sleeping on her lap. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "umyounis",
+  "say": "Say it softly, praying with a trembling voice, like a scared mother, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "ماما... هاي الأصوات شنو؟ راح يجون لعدنا؟",
+  "img": "The little girl hugging her mother tightly, looking up at the ceiling with fear as dust falls.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The little girl hugging her mother tightly, looking up at the ceiling with fear as dust falls. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "rahaf",
+  "say": "Say it in a small scared whisper, like a frightened little girl, in Iraqi Arabic dialect",
+  "shake": 1.3
+ },
+ {
+  "vo": "وبتسعطعش شباط، ألفين وسبعطعش... بدت معركة الساحل الأيمن.",
+  "img": "A military advance at dawn across open ground toward the western side of a city, helicopters above, dust.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A military advance at dawn across open ground toward the western side of a city, helicopters above, dust. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "hud": "day",
+  "day": "١٩ شباط ٢٠١٧",
+  "sfx": "boom"
+ },
+ {
+  "vo": "تحرّر المطار... بس الجسور كلها مدمّرة، فالجيش نصب جسور عائمة على دجلة.",
+  "img": "A military pontoon bridge across the Tigris river with army vehicles crossing, destroyed concrete bridge in the background.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A military pontoon bridge across the Tigris river with army vehicles crossing, destroyed concrete bridge in the background. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "ويوم ورا يوم، الطوق يضيق... لحد ما بقت المدينة القديمة.",
+  "img": "",
+  "part": 5,
+  "map": "mosul",
+  "fx": [
+   {
+    "t": "arrow",
+    "x1": 0.34,
+    "y1": 0.97,
+    "x2": 0.4,
+    "y2": 0.64,
+    "at": 0.3,
+    "dur": 1.0
+   },
+   {
+    "t": "arrow",
+    "x1": 0.03,
+    "y1": 0.52,
+    "x2": 0.33,
+    "y2": 0.52,
+    "at": 0.9,
+    "dur": 1.0
+   },
+   {
+    "t": "arrow",
+    "x1": 0.28,
+    "y1": 0.03,
+    "x2": 0.39,
+    "y2": 0.4,
+    "at": 1.5,
+    "dur": 1.0
+   },
+   {
+    "t": "marker",
+    "x": 0.43,
+    "y": 0.52,
+    "label": "المدينة القديمة",
+    "at": 2.4
+   }
+  ]
+ },
+ {
+  "vo": "وهنا بدت معركة... وصفها خبراء عسكريين بأنها من أصعب معارك المدن من بعد الحرب العالمية الثانية.",
+  "img": "Aerial view of a dense old city with many columns of smoke rising, a river beside it, dramatic.",
+  "part": 5,
+  "prompt": "Aerial view of a dense old city with many columns of smoke rising, a river beside it, dramatic. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "من أصعب معارك المدن",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "الأزقة ضيقة لدرجة إن اثنين بالكاد يمشون جنب بعض... والهمرات ما تدخل.",
+  "img": "Soldiers in black walking in single file in an extremely narrow stone alley, a Humvee stopped at the entrance behind them.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Soldiers in black walking in single file in an extremely narrow stone alley, a Humvee stopped at the entrance behind them. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "فالجنود صاروا يفتحون فتحات بحيطان البيوت... ويعبرون من بيت لبيت.",
+  "img": "Soldiers in black climbing through a hole broken in a thick stone wall between two old houses, dust in the air.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Soldiers in black climbing through a hole broken in a thick stone wall between two old houses, dust in the air. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "انبطحوا! قناص فوگ السطح!",
+  "img": "The hero and his teammates ducking down behind rubble, the hero shouting with his hand raised.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. The hero and his teammates ducking down behind rubble, the hero shouting with his hand raised. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Shout urgently and loudly, like a soldier in the middle of a battle, in Iraqi Arabic dialect",
+  "shake": 0.3
+ },
+ {
+  "vo": "والغبار، والدخان، وصوت الرصاص... ما يوگف لا ليل ولا نهار.",
+  "img": "A smoke-filled alley at night lit by orange fire glow and flashes in the distance.",
+  "part": 6,
+  "prompt": "A smoke-filled alley at night lit by orange fire glow and flashes in the distance. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage."
+ },
+ {
+  "vo": "وبالفريق ويا حمودي، صديقه مصطفى... من البصرة، ودايماً يضحّك الكل.",
+  "img": "The hero and Mustafa sitting against a wall during a pause, Mustafa telling a joke and the hero laughing.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Mustafa: a cheerful cartoon soldier with a thick black mustache and a big smile, same all-black uniform and helmet. The hero and Mustafa sitting against a wall during a pause, Mustafa telling a joke and the hero laughing. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "حمودي! من نخلص... أعزمك على سمچ مسگوف بالبصرة!",
+  "img": "",
+  "part": 6,
+  "reuse": true,
+  "v": "C",
+  "who": "mustafa",
+  "say": "Say it cheerfully and jokingly, like a funny friend, in Iraqi southern Arabic dialect"
+ },
+ {
+  "vo": "وبنفس الليلة... انفجار قريب.",
+  "img": "A bright explosion flash lighting up a dark alley at night, dust and debris flying, no people.",
+  "part": 6,
+  "prompt": "A bright explosion flash lighting up a dark alley at night, dust and debris flying, no people. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage.",
+  "shake": 0.2
+ },
+ {
+  "vo": "مصطفى! مصطفى انصاب! إسعاف! إسعاف!",
+  "img": "The hero dragging Mustafa by his vest behind a wall in a dusty alley at night, Mustafa holding his leg, no blood.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Mustafa: a cheerful cartoon soldier with a thick black mustache and a big smile, same all-black uniform and helmet. The hero dragging Mustafa by his vest behind a wall in a dusty alley at night, Mustafa holding his leg, no blood. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Scream desperately and loudly, calling for a medic in the middle of a battle, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "مصطفى انصاب برجله... وطلعوه للخطوط الخلفية. وحمودي رجع يكمل.",
+  "img": "Two medics carrying a soldier on a stretcher through a narrow alley at night, the hero watching them go.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Two medics carrying a soldier on a stretcher through a narrow alley at night, the hero watching them go. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "وبواحد وعشرين حزيران... صوت انفجار هزّ المدينة كلها.",
+  "img": "A huge cloud of dust rising over the old city skyline at night, lit by fires.",
+  "part": 6,
+  "prompt": "A huge cloud of dust rising over the old city skyline at night, lit by fires. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage.",
+  "hud": "day",
+  "day": "٢١ حزيران ٢٠١٧",
+  "shake": 0.5
+ },
+ {
+  "vo": "داعش فجّروا جامع النوري... ومنارة الحدباء.",
+  "img": "The ruins of the famous leaning minaret in Mosul, only a broken brick stump left, dust settling, sad dawn light.",
+  "part": 6,
+  "prompt": "The ruins of the famous leaning minaret in Mosul, only a broken brick stump left, dust settling, sad dawn light. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "جامع النوري... والحدباء",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "منارة صمدت ثمنمية وخمسة وأربعين سنة... وگعت بلحظة.",
+  "img": "",
+  "part": 6,
+  "reuse": true,
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 845,
+    "suffix": " سنة",
+    "at": 0.3,
+    "dur": 2.0
+   }
+  ]
+ },
+ {
+  "vo": "الحدباء... راحت الحدباء.",
+  "img": "The father looking out through a cracked window toward a dust cloud, tears in his eyes, the girl beside him.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The father looking out through a cracked window toward a dust cloud, tears in his eyes, the girl beside him. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "abuyounis",
+  "say": "Say it in a broken heartbroken voice, almost crying, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "وبعد أيام... وصل فريق حمودي لزقاق بيت أبو يونس.",
+  "img": "Soldiers in black carefully entering the damaged courtyard of an old stone house with an orange tree.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Soldiers in black carefully entering the damaged courtyard of an old stone house with an orange tree. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "اكو أحد هنا؟ إحنا الجيش العراقي! لا تخافون!",
+  "img": "The hero standing at the top of dark basement stairs calling down, holding a flashlight.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. The hero standing at the top of dark basement stairs calling down, holding a flashlight. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Call out loudly but kindly into a dark basement, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "سكوت... وبعدين صوت طفلة تبچي من السرداب.",
+  "img": "Dark basement stairs with the faint glow of a candle at the bottom, dust floating in the flashlight beam.",
+  "part": 7,
+  "prompt": "Dark basement stairs with the faint glow of a candle at the bottom, dust floating in the flashlight beam. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage.",
+  "sfx": "heart"
+ },
+ {
+  "vo": "نزل حمودي... ولگى أبو يونس وأم يونس ورهف، ووجوههم صفرة من الجوع والخوف.",
+  "img": "The family huddled together in a dark basement, the hero at the bottom of the stairs with a flashlight, surprised and gentle.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The family huddled together in a dark basement, the hero at the bottom of the stairs with a flashlight, surprised and gentle. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "عمو... إنتو منو؟",
+  "img": "",
+  "part": 7,
+  "reuse": true,
+  "v": "C",
+  "who": "rahaf",
+  "say": "Say it in a tiny shy scared voice, like a little girl, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "آني حمودي، من بغداد... جيت أطلعكم. خلاص... انتهى الخوف.",
+  "img": "The hero kneeling down and smiling at the little girl, handing her a bottle of water in the basement.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The hero kneeling down and smiling at the little girl, handing her a bottle of water in the basement. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it gently and kindly, with a warm smile in the voice, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "طلّع من جنطته قطعة شوكولاتة... ورهف ابتسمت، لأول مرة من شهور.",
+  "img": "",
+  "part": 7,
+  "reuse": true
+ },
+ {
+  "vo": "وطلعوا بين الأنقاض... وحمودي شايل رهف على كتفه.",
+  "img": "The hero carrying the little girl on his shoulders walking through the rubble of the old city, her parents and soldiers behind.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The hero carrying the little girl on his shoulders walking through the rubble of the old city, her parents and soldiers behind. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "وآلاف المدنيين طلعوا من نفس الطريق... والجنود يشيلون الكبار والأطفال.",
+  "img": "A long column of civilians walking out of the ruined old city, soldiers in black helping old people and carrying children.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A long column of civilians walking out of the ruined old city, soldiers in black helping old people and carrying children. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "الله يحفظكم... الله يحفظكم يا ابني. إنتو رجّعتولنا الحياة.",
+  "img": "The mother thanking the hero with tears of joy, holding her hands up, the father shaking his hand.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. A Mosul family: the father Abu Younis, middle-aged, short black beard, grey dishdasha; the mother, black abaya and black headscarf; their daughter Rahaf, an 8-year-old girl with two black pigtails and a faded pink dress. The mother thanking the hero with tears of joy, holding her hands up, the father shaking his hand. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "umyounis",
+  "say": "Say it with tears of gratitude and relief, emotional, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "وبتسعة وعشرين حزيران... وصلت القوات لموقع جامع النوري.",
+  "img": "Soldiers in black standing at the ruins of the al-Nuri mosque at sunset, dust in the air.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Soldiers in black standing at the ruins of the al-Nuri mosque at sunset, dust in the air. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "hud": "day",
+  "day": "٢٩ حزيران ٢٠١٧"
+ },
+ {
+  "vo": "وبعشرة تموز، ألفين وسبعطعش... إعلان تحرير الموصل.",
+  "img": "Soldiers in black celebrating in the ruins of the old city, waving Iraqi flags high, golden light.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Soldiers in black celebrating in the ruins of the old city, waving Iraqi flags high, golden light. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "hud": "day",
+  "day": "١٠ تموز ٢٠١٧",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "تحررت الموصل!",
+    "at": 1.8
+   }
+  ],
+  "sfx": "boom"
+ },
+ {
+  "vo": "الموصل رجعت! الموصل رجعت لأهلها!",
+  "img": "The hero shouting with joy, raising an Iraqi flag high on a rooftop over the old city, teammates cheering.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. The hero shouting with joy, raising an Iraqi flag high on a rooftop over the old city, teammates cheering. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Shout with overwhelming joy and victory, in Iraqi Arabic dialect"
+ },
+ {
+  "vo": "وبكل العراق، الناس طلعت للشوارع... هلاهل وأعلام، من البصرة لدهوك.",
+  "img": "A huge celebration in Tahrir Square in Baghdad at night, crowds waving many Iraqi flags, fireworks.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A huge celebration in Tahrir Square in Baghdad at night, crowds waving many Iraqi flags, fireworks. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وببغداد... أم حمودي سمعت صوته بالتلفون، وبچت من الفرحة.",
+  "img": "The hero's mother on the phone crying with joy at home, the grandfather smiling beside her.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (civilian, in 2014): messy curly dark-brown hair on the white round head, thin mustache, small chin beard, grey t-shirt, dark blue jeans. His mother: black abaya and black headscarf. His grandfather: short white beard, white dishdasha, grey jacket, white skullcap. The hero's mother on the phone crying with joy at home, the grandfather smiling beside her. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وبعد خمس شهور، بتسعة كانون الأول، أعلن العراق النصر على داعش... وصار عشرة كانون الأول: يوم النصر.",
+  "img": "",
+  "part": 8,
+  "map": "iraq",
+  "fx": [
+   {
+    "t": "marker",
+    "x": 0.53,
+    "y": 0.4937,
+    "at": 0.3,
+    "ldy": 58
+   },
+   {
+    "t": "kw",
+    "text": "١٠ كانون الأول... يوم النصر",
+    "at": 1.4
+   }
+  ],
+  "sfx": "boom"
+ },
+ {
+  "vo": "بس النصر جان بثمن غالي... آلاف الشهداء من الأبطال والمدنيين، ومدينة قديمة أغلبها تهدّم.",
+  "img": "A memorial with rows of candles and Iraqi flags at night, framed photos as silhouettes, quiet and respectful.",
+  "part": 8,
+  "prompt": "A memorial with rows of candles and Iraqi flags at night, framed photos as silhouettes, quiet and respectful. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage."
+ },
+ {
+  "vo": "ومصطفى؟ رجع يمشي... بعكاز. ويضحك ويگول: بعدني أعزمك على المسگوف!",
+  "img": "The hero (now in civilian clothes) and Mustafa (with a crutch, civilian clothes) laughing at a riverside restaurant in Basra with grilled masgouf fish on the table.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero (a young Iraqi special forces soldier): messy curly dark-brown hair showing under a black combat helmet, thin mustache and small chin beard, all-black Iraqi special forces uniform with a black tactical vest, black gloves and boots. His teammates wear the same all-black uniforms and black helmets. Mustafa: a cheerful cartoon soldier with a thick black mustache and a big smile, same all-black uniform and helmet. The hero (now in civilian clothes) and Mustafa (with a crutch, civilian clothes) laughing at a riverside restaurant in Basra with grilled masgouf fish on the table. Background: photorealistic Basra, by the Shatt al-Arab river, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "واليوم... الموصل رجعت تعيش. الأسواق فتحت، والجامعة رجعت، ومنارة الحدباء رجعت تنبني من جديد.",
+  "img": "Rebuilt old city of Mosul on a sunny day with people walking, shops open, and the rebuilt leaning al-Hadba minaret in the background.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Rebuilt old city of Mosul on a sunny day with people walking, shops open, and the rebuilt leaning al-Hadba minaret in the background. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "ورهف... صارت بالسادس الإعدادي، وتحلم تصير طبيبة.",
+  "img": "Rahaf grown up as a 17-year-old student with a pink headscarf, holding books in front of a school in Mosul, smiling.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Rahaf grown up as a 17-year-old student with a pink headscarf, holding books in front of a school in Mosul, smiling. Background: photorealistic Mosul, Iraq, old stone houses with arches. Cinematic dramatic lighting, dust in the air. Wide shot, 16:9, no readable text, no logos, no flags with writing, no blood, no gore. One single scene, not a collage."
+ },
+ {
+  "vo": "وكل سنة، بعشرة كانون الأول... ترسل لحمودي رسالة وحدة: شكراً.",
+  "img": "Close-up of a phone screen in a hand showing a message bubble with a heart, warm light, no readable text.",
+  "part": 8,
+  "prompt": "Close-up of a phone screen in a hand showing a message bubble with a heart, warm light, no readable text. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "شكراً",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "هاي القصة شخصياتها خيالية... بس الأحداث والتواريخ حقيقية. وورا كل بطل بيها... آلاف الأبطال الحقيقيين.",
+  "img": "Silhouettes of soldiers standing on a hill at sunset looking at the city of Mosul, an Iraqi flag waving.",
+  "part": 8,
+  "prompt": "Silhouettes of soldiers standing on a hill at sunset looking at the city of Mosul, an Iraqi flag waving. Photorealistic Mosul, Iraq. Cinematic dramatic lighting, 16:9, no readable text, no logos, no people, no blood. One single scene, not a collage."
+ },
+ {
+  "vo": "إذا أحد بعيلتكم شارك بتحرير الموصل... اكتبوا اسمه بالتعليقات، حتى نشكره... أو نترحّم عليه.",
+  "img": "",
+  "part": 8,
+  "hud": "black",
+  "sfx": "boom"
+ }
+]
