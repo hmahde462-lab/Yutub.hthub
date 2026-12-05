@@ -347,3 +347,63 @@ add(fx, I.whistle(1.1), ev.rocket2 + 0.05, 0.3);
 add(fx, I.thwack(), ev.crash, 0.9); add(fx, I.subBoom(0.8, 55, 25), ev.crash, 0.7); add(fx, I.bwomp(), ev.crash + 0.35, 0.35);
 add(fx, I.thud(80, 0.12, 3), ev.mama + 0.3, 0.4);
 """)
+
+SPECS['suhoor'] = dict(
+    title='السحور', ev={'wake': 0.2, 'sleep': 1.8, 'lapse': 2.4, 'up': 5.6, 'answer': 8.4, 'end': 9.6},
+    vo=[(0.3, 1.23, 'mama', 'l1', 'گوم للسحور!', ['للسحور!']),
+        (5.8, 2.51, 'hamoudi', 'l2', 'ماما... وصل السحور؟', ['السحور؟']),
+        (8.45, 0.87, 'mama', 'l3', 'هسه المغرب!', ['المغرب!'])],
+    hook='ماما گعدتني للسحور 🌙', hookOut=1.6,
+    pops=[{'at': 2.45, 'dur': 1.2, 'text': '5 دقايق بس 😴', 'y': 520, 'col': '#FFFFFF', 'size': 100},
+          {'at': 8.5, 'dur': 1.0, 'text': 'نام يوم كامل 💀', 'y': 520, 'col': '#FFD23A', 'size': 100}],
+    flashes=[{'at': 5.6, 'dur': 0.12, 'a': 0.3, 'col': '255,200,140'}],
+    endq=['منو ينام على السحور؟', 'اعترف 👇'], markers=['lapse', 'up'], genre='lofi', chords='major',
+    sound='a soft Ramadan lofi; snores; a ticking clock that speeds up through the day; an alarm jolt when he sits up; a cannon boom for maghrib.',
+    bed=[[0, 2.3], [2.5, 5.5]], bedGain=0.36,
+    sfx="""
+for (let i = 0; i < 3; i++) add(fx, I.noiseSweep(0.6, 200, 500, { q: 1, pink: true, shape: (x) => Math.sin(Math.PI * x) }), ev.sleep + i * 0.9, 0.12);
+add(fx, I.thwack(), ev.lapse, 0.5); add(fx, I.subBoom(0.4, 85, 30), ev.lapse, 0.4);
+for (let tt = ev.lapse + 0.15, g = 0.3; tt < ev.up - 0.1; tt += g, g = Math.max(0.07, g * 0.9)) add(fx, I.woodTick(1.3), tt, 0.2);
+add(fx, I.thwack(), ev.up, 0.7); add(fx, I.subBoom(0.5, 75, 28), ev.up, 0.5);
+for (let i = 0; i < 4; i++) add(fx, I.ting(m('A6'), { gap: 0.02 }), ev.up + 0.05 + i * 0.1, 0.12);
+add(fx, I.subBoom(0.9, 45, 25), ev.answer + 0.95, 0.5);
+""")
+
+SPECS['hide'] = dict(
+    title='المخبأ', ev={'climb': 0.2, 'hide': 1.8, 'mama': 3.2, 'on': 4.0, 'fly': 5.0, 'land': 6.0, 'end': 9.0},
+    vo=[(0.3, 1.80, 'hamoudi', 'l1', 'هنا محد يلگاها.', ['محد']),
+        (6.3, 2.48, 'mama', 'l2', 'حمودي... ليش الشهادة بالمروحة؟', ['بالمروحة؟'])],
+    hook='خبيت الشهادة بمكان محد يلگاه 🤫', hookOut=1.9,
+    pops=[{'at': 4.05, 'dur': 0.9, 'text': 'شغلت المروحة 😨', 'y': 520, 'col': '#FFFFFF', 'size': 100},
+          {'at': 6.05, 'dur': 0.8, 'text': '3/10 ❌', 'y': 520, 'col': '#FF4A4A', 'size': 120}],
+    flashes=[{'at': 6.0, 'dur': 0.12, 'a': 0.35, 'col': '255,255,255'}],
+    endq=['وين تخبي الشهادة؟', 'اكتب مخبأك 👇'], markers=['on', 'land'], genre='chiptune',
+    sound='a sneaky chiptune; a chair creak; the fan clicks on and whirs up; the paper flutters around; a slap of paper in Mama\'s hand.',
+    bed=[[0, 3.9], [4.1, 5.9]], bedGain=0.38,
+    sfx="""
+add(fx, I.woodTick(0.8), ev.climb, 0.3); add(fx, I.paperFwip(1, 1), ev.hide - 0.4, 0.35);
+add(fx, I.thwack(), ev.on, 0.6); add(fx, I.subBoom(0.4, 85, 30), ev.on, 0.5);
+for (let i = 0; i < 14; i++) add(fx, I.noiseSweep(0.12, 300 + i * 40, 900 + i * 90, { q: 1, pink: true, shape: (x) => Math.sin(Math.PI * x) }), ev.on + 0.2 + i * 0.13, 0.12);
+for (let i = 0; i < 5; i++) add(fx, I.paperFwip(1.3, i), ev.fly + i * 0.18, 0.25);
+add(fx, I.thwack(), ev.land, 0.7); add(fx, I.subBoom(0.5, 75, 28), ev.land, 0.5);
+""")
+
+SPECS['valentine'] = dict(
+    title='عيد الحب', ev={'enter': 0.2, 'give': 2.0, 'sus': 2.6, 'look': 4.0, 'reveal': 5.6, 'rage': 6.8, 'end': 8.4},
+    vo=[(0.1, 1.63, 'hamoudi', 'l1', 'ماما، هذا الورد إلج!', ['الورد']),
+        (2.65, 0.75, 'mama', 'l2', 'شمكسر؟!', ['شمكسر؟!'])],
+    hook='جبت ورد لماما بعيد الحب 🌹', hookOut=1.8,
+    pops=[{'at': 3.45, 'dur': 0.9, 'text': '🤨', 'y': 520, 'col': '#FFFFFF', 'size': 150},
+          {'at': 5.65, 'dur': 1.0, 'text': 'التلفزيون 💀', 'y': 520, 'col': '#FF4A4A', 'size': 110}],
+    flashes=[{'at': 5.6, 'dur': 0.12, 'a': 0.35, 'col': '255,255,255'}],
+    endq=['أمك تعرف من تجيبلها هدية؟', 'اكتب شنو كسرت 👇'], markers=['give', 'reveal'], genre='desi', chords='major',
+    sound='a sweet romantic tune; a sparkle when he presents the roses; a record-scratch silence; a glass crack sting on the TV reveal.',
+    bed=[[0, 1.95], [2.15, 2.55]],
+    sfx="""
+add(fx, I.thwack(), ev.give, 0.45); add(fx, I.subBoom(0.3, 90, 30), ev.give, 0.35);
+for (let i = 0; i < 5; i++) add(fx, I.ting(m('E6') + i * 3, { gap: 0.03 }), ev.give + 0.08 + i * 0.08, 0.15);
+for (let i = 0; i < 6; i++) add(fx, I.heartbeat(), ev.look + i * 0.26, 0.25 + i * 0.04);
+add(fx, I.thwack(), ev.reveal, 0.8); add(fx, I.subBoom(0.6, 70, 28), ev.reveal, 0.6);
+for (let i = 0; i < 6; i++) add(fx, I.ting(m('C7') + (i % 3) * 5, { gap: 0.02 }), ev.reveal + 0.05 + i * 0.05, 0.12);
+add(fx, I.thud(70, 0.15, 4), ev.rage, 0.5); add(fx, I.bwomp(), ev.rage + 0.3, 0.35);
+""")

@@ -63,13 +63,15 @@
     draw(ctx, t) {
       const frozen = t >= S.ev.end, st = storyT(frozen ? S.ev.end : t);
       const img = FR[Math.max(0, Math.min(FR.length - 1, Math.round(st * 30)))];
-      if (img) ctx.drawImage(img, 0, 0, W, H);
+      // grade: gentle contrast + saturation, teal shadows / warm highlights (soft-light), soft vignette
+      if (img) { ctx.save(); ctx.filter = 'contrast(1.07) saturate(1.14) brightness(1.02)'; ctx.drawImage(img, 0, 0, W, H); ctx.restore(); }
+      { ctx.save(); ctx.globalCompositeOperation = 'soft-light'; ctx.globalAlpha = 0.22; const tg = ctx.createLinearGradient(0, H, W, 0); tg.addColorStop(0, '#0E6E7A'); tg.addColorStop(0.55, '#808080'); tg.addColorStop(1, '#FF9A4A'); ctx.fillStyle = tg; ctx.fillRect(0, 0, W, H); ctx.restore(); }
       if (frozen) { ctx.save(); ctx.globalCompositeOperation = 'saturation'; ctx.fillStyle = '#808080'; ctx.globalAlpha = 0.75; ctx.fillRect(0, 0, W, H); ctx.restore(); }
       // vignette
-      const g = ctx.createRadialGradient(W / 2, H * 0.45, H * 0.3, W / 2, H * 0.45, H * 0.8); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(5,2,10,0.45)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      const g = ctx.createRadialGradient(W / 2, H * 0.45, H * 0.3, W / 2, H * 0.45, H * 0.8); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(5,2,10,0.32)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
       hook(ctx, t);
       for (const p of cfg.pops) popText(ctx, t, p);
-      for (const f of cfg.flashes) { const k = clamp(1 - (t - f.at) / (f.dur || 0.14)); if (t >= f.at && k > 0) { ctx.fillStyle = `rgba(${f.col || '255,255,255'},${k * (f.a || 0.85)})`; ctx.fillRect(0, 0, W, H); } }
+      for (const f of cfg.flashes) { const k = clamp(1 - (t - f.at) / (f.dur || 0.14)); if (t >= f.at && k > 0) { ctx.fillStyle = `rgba(${f.col || '255,255,255'},${k * Math.min(0.45, f.a || 0.45)})`; ctx.fillRect(0, 0, W, H); } }
       if (!frozen) subtitles(ctx, t);
       endCard(ctx, t);
     },
