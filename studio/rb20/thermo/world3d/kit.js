@@ -133,6 +133,7 @@ export function router() { const g = group(); part(1.6, 0.35, 1.0, '#F5F5F5', { 
 export function rocket() { const g = group(); mesh(new THREE.CylinderGeometry(0.16, 0.16, 1.0, 12), M('#E53935'), 0, 0.5, 0, g); mesh(new THREE.ConeGeometry(0.2, 0.4, 12), M('#FDD835'), 0, 1.2, 0, g); g.flame = mesh(new THREE.ConeGeometry(0.15, 0.6, 10), new THREE.MeshBasicMaterial({ color: 0xFFB300 }), 0, -0.3, 0, g); g.flame.rotation.x = Math.PI; return g; }
 export function sparks(n = 60) { return cubeBurst(n, ['#FFE45A', '#FF5AC8', '#5AE0FF', '#FFFFFF', '#7CFF7C'], 0.22).map((m) => { m.material.emissive = m.material.color.clone(); m.material.emissiveIntensity = 2.5; return m; }); }
 export function burst(arr, at, t, origin, { speed = 8, up = 6, g = 9, life = 1.4, spin = 6 } = {}) {
+  if (origin.isVector3) origin = [origin.x, origin.y, origin.z];
   const d = t - at; arr.forEach((m, i) => { if (d < 0 || d > life) { m.visible = false; return; } m.visible = true; const a = hsh(i) * Math.PI * 2, b = (hsh(i + 7) - 0.3) * Math.PI, sp = speed * (0.4 + hsh(i + 3) * 0.6);
     m.position.set(origin[0] + Math.cos(a) * Math.cos(b) * sp * d, origin[1] + (Math.sin(b) * sp + up * hsh(i + 5)) * d - g * d * d, origin[2] + Math.sin(a) * Math.cos(b) * sp * d); m.rotation.set(d * spin * hsh(i), d * spin, 0); if (m.material.transparent !== undefined) { m.material.transparent = true; m.material.opacity = 1 - d / life; } });
 }

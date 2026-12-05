@@ -10,7 +10,7 @@
   const DURATION = 10.1;
   const ev = {"write": 1.3, "forged": 1.9, "show": 2.3, "mag": 4.6, "look": 5.5, "busted": 7.2, "end": 9.2};
   const vo = [{"at": 2.45, "dur": 2.16, "who": "hamoudi", "file": "audio/l1.wav", "text": "ماما! جبت تسعة بالرياضيات!", "hi": ["تسعة"]}, {"at": 5.6, "dur": 1.34, "who": "mama", "file": "audio/l2.wav", "text": "ليش التسعة لونها أزرق؟", "hi": ["أزرق؟"]}];
-  const cfg = {"frames": 276, "knots": [[0, 0], [9.2, 9.2]], "hook": "صلّحت درجتي بالقلم الأزرق ✍️", "hookOut": 2.2, "pops": [{"at": 1.95, "dur": 0.6, "text": "4 ← 9 ✅", "y": 520, "col": "#1E5BFF", "size": 110}, {"at": 4.65, "dur": 0.8, "text": "🔍", "y": 520, "col": "#FFFFFF", "size": 140}, {"at": 7.25, "dur": 0.9, "text": "انكشف 💀", "y": 520, "col": "#FF4A4A", "size": 120}], "flashes": [{"at": 7.2, "dur": 0.12, "a": 0.45, "col": "255,60,60"}], "end": ["منو صلّح درجته قبل؟", "اكتب \"آني\" 👇"]};
+  const cfg = {"frames": 276, "knots": [[0, 0], [9.2, 9.2]], "hook": "صلّحت درجتي بالقلم الأزرق ✍️", "hookOut": 2.2, "pops": [{"at": 1.9, "dur": 0.6, "text": "4 ← 9 ✅", "y": 520, "col": "#1E5BFF", "size": 110}, {"at": 4.65, "dur": 0.8, "text": "🔍", "y": 520, "col": "#FFFFFF", "size": 140}, {"at": 7.25, "dur": 0.9, "text": "انكشف 💀", "y": 520, "col": "#FF4A4A", "size": 120}], "flashes": [{"at": 1.9, "dur": 0.1, "a": 0.3, "col": "80,140,255"}, {"at": 7.2, "dur": 0.12, "a": 0.45, "col": "255,60,60"}], "end": ["منو صلّح درجته قبل؟", "اكتب \"آني\" 👇"]};
   const markers = {"forged": {"t": 1.9, "sync": "av"}, "busted": {"t": 7.2, "sync": "av"}, "end": 9.2};
   const SCORE = { FPS, FORMAT, STYLE, W, H, SAFE, DURATION, clock, T, BEAT, m, ev, vo, cfg, markers };
   if (node) module.exports = SCORE; else globalThis.SCORE = SCORE;
