@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<script type="module">
+// "The power cut out one hit before I won" — renderAt(t), t in [0, 10.6].
+import { THREE, scene, composer, renderer, part, avatar, pose, place, lookCam, clamp, ease, hsh, cubeBurst } from './rbx.js';
+import { livingRoom, canvasTex } from './sets.js';
+
+renderer.toneMappingExposure = 1.1;
+scene.background = new THREE.Color(0x05070F);
+const R = livingRoom({ night: true });
+// ---------- the yard outside for the generator shot (far away on +x) ----------
+const YX = 60;
+part(30, 0.5, 30, '#6E6658', { x: YX, y: -0.25, z: 0, studs: false, r: 0 });
+part(30, 9, 0.6, '#B9A27E', { x: YX, y: 4.5, z: -8, studs: false });
+const winGlow = part(4, 3, 0.3, '#FFD27A', { x: YX - 4, y: 5, z: -7.6, studs: false, emissive: 0 });
+const GEN = new THREE.Group(); scene.add(GEN); GEN.position.set(YX, 0, -3);
+part(4.2, 2.6, 2.6, '#2E7D32', { y: 1.5, studs: false, parent: GEN }); part(4.4, 0.35, 2.8, '#1B5E20', { y: 2.9, studs: false, parent: GEN });
+part(1.6, 1.2, 0.2, '#E0E0E0', { x: -0.8, y: 1.8, z: 1.35, studs: false, parent: GEN }); part(0.5, 0.5, 0.5, '#B71C1C', { x: 1.2, y: 1.8, z: 1.4, studs: false, parent: GEN });
+const pipe = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 1.6, 12), new THREE.MeshStandardMaterial({ color: 0x555 })); pipe.position.set(1.5, 3.8, -0.6); GEN.add(pipe);
+for (const [x, z] of [[-1.8, 1.1], [1.8, 1.1], [-1.8, -1.1], [1.8, -1.1]]) { const w = new THREE.Mesh(new THREE.CylinderGeometry(0.4, 0.4, 0.3, 12), new THREE.MeshStandardMaterial({ color: 0x111 })); w.rotation.x = Math.PI / 2; w.position.set(x, 0.3, z); GEN.add(w); }
+const cord = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 1, 6), new THREE.MeshStandardMaterial({ color: 0x222 })); scene.add(cord);
+const yardLight = new THREE.PointLight(0xFFE0A0, 0, 30, 1.2); yardLight.position.set(YX - 4, 6, -5); scene.add(yardLight);
+const yardMoon = new THREE.PointLight(0x8FA8FF, 10, 40, 1.0); yardMoon.position.set(YX + 6, 10, 8); scene.add(yardMoon);
+const SMOKE = cubeBurst(14, ['#9E9E9E', '#BDBDBD'], 0.6);
+const SPARK = cubeBurst(10, ['#FFE45A', '#FFFFFF'], 0.2);
+
+// ---------- cast ----------
+const HAM = avatar({ kind: 'ham', shirt: '#D62828', pants: '#2F5DA8', tag: 'حمودي', tagCol: '#FFFFFF' });
+const MAMA = avatar({ kind: 'mama', shirt: '#1B1A22', pants: '#1B1A22', tag: 'ماما 🕯️', tagCol: '#FFD23A' });
+const pad = part(1.2, 0.3, 0.6, '#15151A', { studs: false, parent: HAM.body }); pad.position.set(0, 2.35, 1.4);
+// candle in Mama's left hand
+const candle = new THREE.Group(); { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 0.8, 12), new THREE.MeshStandardMaterial({ color: 0xF5F0E0 })); candle.add(b); const f = new THREE.Mesh(new THREE.SphereGeometry(0.16, 10, 8), new THREE.MeshBasicMaterial({ color: 0xFFB040 })); f.scale.y = 1.6; f.position.y = 0.6; candle.add(f); candle.flame = f; }
+MAMA.aL.add(candle); candle.position.set(0, -2.4, 0.4);
+const candleL = new THREE.PointLight(0xFF9A3C, 0, 14, 1.5); scene.add(candleL);
+
+// ---------- the TV game ----------
+const S = R.screen;
+function drawTV(t, mode) {
+  const g = S.g, W = 640, H = 384;
+  if (mode === 'off') { g.fillStyle = '#020203'; g.fillRect(0, 0, W, H); S.t.needsUpdate = true; return; }
+  if (mode === 'over') { g.fillStyle = '#2A0000'; g.fillRect(0, 0, W, H); g.fillStyle = '#FF2E2E'; g.textAlign = 'center'; g.font = '900 86px sans-serif'; g.fillText('GAME OVER', W / 2, 170); g.direction = 'rtl'; g.font = '900 64px "Noto Naskh Arabic", sans-serif'; g.fillStyle = '#fff'; g.fillText('خسرت 💀', W / 2, 270); S.t.needsUpdate = true; return; }
+  const gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, '#3A0E5A'); gr.addColorStop(1, '#0E0A22'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  // boss: a big blocky monster, hero hitting it
+  const sh = Math.sin(t * 30) * 4; g.fillStyle = '#5E2A84'; g.fillRect(380 + sh, 90, 180, 200); g.fillStyle = '#FF3B3B'; g.fillRect(410 + sh, 140, 40, 30); g.fillRect(490 + sh, 140, 40, 30); g.fillStyle = '#111'; g.fillRect(420 + sh, 220, 100, 20);
+  g.fillStyle = '#D62828'; g.fillRect(150, 200 - Math.abs(Math.sin(t * 7)) * 30, 50, 70); g.fillStyle = '#C98E5A'; g.fillRect(155, 160 - Math.abs(Math.sin(t * 7)) * 30, 40, 40);
+  g.fillStyle = '#222'; g.fillRect(40, 30, 560, 34); g.fillStyle = '#FF2E2E'; g.fillRect(44, 34, 552 * 0.012, 26); g.fillStyle = '#fff'; g.font = '700 26px sans-serif'; g.textAlign = 'left'; g.fillText('BOSS HP 1%', 50, 92);
+  S.t.needsUpdate = true;
+}
+
+// ---------- timeline ----------
+const T = { cut: 3.2, mama: 5.8, yard: 7.2, pull: [7.6, 8.1, 8.6], start: 9.0, back: 9.5, end: 10.6 };
+window.renderAt = (t) => {
+  const dark = t >= T.cut && t < T.start;
+  const shot = t < T.cut ? 1 : t < T.mama ? 2 : t < T.yard ? 3 : t < T.back ? 4 : 5;
+  drawTV(t, t < T.cut ? 'game' : t < T.back ? 'off' : 'over');
+  R.lamp.intensity = dark ? 0 : t >= T.back ? 22 : 9; R.bulb.material.emissiveIntensity = dark ? 0 : 2; R.tvLight.intensity = t < T.cut ? 14 + 4 * Math.sin(t * 20) : t >= T.back ? 10 : 0; R.tvLight.color.set(t >= T.back ? 0xFF3030 : 0x7FA8FF);
+  R.hemi.intensity = dark ? 0.14 : t < T.cut ? 0.45 : 0.8; R.moon.intensity = dark ? 0.35 : 0.6;
+  // Hamoudi
+  if (shot <= 3) { place(HAM, -8, 0.9, -1, Math.PI / 2); pose(HAM, { sit: 1 }); HAM.aL.rotation.x = -1.15; HAM.aR.rotation.x = -1.15; HAM.aL.rotation.z = 0.25; HAM.aR.rotation.z = -0.25; pad.visible = true; HAM.face(t < T.cut ? 'ham' : 'hamShock'); if (t < T.cut) HAM.body.position.x = Math.sin(t * 25) * 0.04; HAM.headG.rotation.y = shot === 3 ? 0.9 : 0; }
+  else if (shot === 4) { const k = t - T.yard; place(HAM, YX - 3.6, 0, -0.6, Math.PI / 2 - 0.2); pose(HAM, {}); pad.visible = false; HAM.face(t < T.start ? 'hamScared' : 'ham');
+    const pulls = T.pull.map((p) => clamp((t - p) / 0.28)); const pk = pulls.reduce((a, b, i) => (t >= T.pull[i] && t < T.pull[i] + 0.4 ? Math.sin(b * Math.PI) : a), 0); HAM.aR.rotation.x = -0.6 - pk * 1.2; HAM.body.rotation.x = -pk * 0.25; HAM.aL.rotation.x = -0.4; if (t >= T.start) { HAM.aL.rotation.x = HAM.aR.rotation.x = -2.8; HAM.aL.rotation.z = -0.3; HAM.aR.rotation.z = 0.3; }
+    const hp = new THREE.Vector3(); HAM.aR.getWorldPosition(hp); hp.y -= 1.9; const gp = new THREE.Vector3(YX - 1.4, 2.2, -1.7); cord.position.copy(hp.clone().lerp(gp, 0.5)); cord.scale.y = hp.distanceTo(gp); cord.lookAt(gp); cord.rotateX(Math.PI / 2); cord.visible = true; }
+  else { place(HAM, 5.5, 0, -1, Math.PI / 2); pose(HAM, { sit: 0.5 }); HAM.body.position.y = -1.0; HAM.aL.rotation.x = HAM.aR.rotation.x = -0.3; pad.visible = false; HAM.face('hamCry'); HAM.headG.rotation.x = 0.25; }
+  if (shot !== 4) cord.visible = false;
+  HAM.tag.visible = shot === 1;
+  // Mama with the candle
+  MAMA.root.visible = shot === 3;
+  if (shot === 3) { const k = ease(clamp((t - T.mama) / 0.8)); place(MAMA, 1.5 - 5 * k, 0, 2.6 - 1.2 * k, -Math.PI / 2 + 0.7); pose(MAMA, {}); MAMA.aL.rotation.x = -1.3; MAMA.face('mama'); }
+  candleL.intensity = shot === 3 ? 18 * (0.9 + 0.1 * Math.sin(t * 23)) : 0; { const cp = new THREE.Vector3(); candle.flame.getWorldPosition(cp); candleL.position.copy(cp); }
+  // yard: smoke + window lights on start
+  const st = t - T.start;
+  winGlow.material.emissiveIntensity = shot === 4 && st >= 0 ? 2 : 0; yardLight.intensity = shot === 4 && st >= 0 ? 20 : 0;
+  GEN.position.x = YX + (st >= 0 && shot === 4 ? Math.sin(t * 60) * 0.04 : 0);
+  SMOKE.forEach((s, i) => { const ph = st >= 0 ? (st * 1.5 + i / 14) % 1 : -1; s.visible = shot === 4 && ph >= 0; if (s.visible) { s.position.set(YX + 1.5 + ph * 2, 4.6 + ph * 4, -3.6 + Math.sin(i) * 0.4); s.scale.setScalar(0.6 + ph * 2); s.material.opacity = 0.7 * (1 - ph); } });
+  SPARK.forEach((s, i) => { const pt = T.pull.find((p) => t >= p && t < p + 0.25); s.visible = shot === 4 && pt !== undefined; if (s.visible) { const d = t - pt, a = i / 10 * Math.PI * 2; s.position.set(YX - 1.4 + Math.cos(a) * d * 5, 2.2 + Math.sin(a) * d * 5, -1.6); } });
+  // cameras
+  const shk = (amp) => [Math.sin(t * 61) * amp, Math.cos(t * 47) * amp];
+  if (shot === 1) { if (t < 1.8) { const k = ease(clamp(t / 1.8)); lookCam(3.5 - 1.5 * k, 4.4, 4.2 - 0.6 * k, -8, 3.9, -1.2, 0.02, 44); } else { const k = ease(clamp((t - 1.8) / 1.4)); lookCam(0.6 + 0.8 * k, 3.7, -0.6, 10, 3.6, -1, 0, 54 - 4 * k); } }
+  else if (shot === 2) { const [a, b] = shk(0.12 * Math.max(0, 1 - (t - T.cut) / 0.5)); const k = ease(clamp((t - T.cut) / 2.5)); lookCam(-4.2 + a, 4.6 + b, 2.6 - 0.8 * k, -8, 4.6, -1, 0, 46 - 6 * k); }
+  else if (shot === 3) { lookCam(-1.2, 4.6, 9, -4.6, 4, -0.8, 0.02, 58); }
+  else if (shot === 4) { const k = ease(clamp((t - T.yard) / 2.2)); const [a, b] = shk(st >= 0 && st < 0.4 ? 0.12 : 0); lookCam(YX - 11 + 1.5 * k + a, 5 + b, 11 - 1.5 * k, YX - 1.6, 2.6, -1.6, 0.02, 50); }
+  else { const k = ease(clamp((t - T.back) / 1.1)); lookCam(-0.5, 4.4, 6.5 - k, 7.4, 3.4, -1, 0, 56); }
+  composer.render(); return true;
+};
+window.READY = true;
+</script>
+</body>
+</html>
