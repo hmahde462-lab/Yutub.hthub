@@ -5,3 +5,5 @@ studio/hamoudi-2d/season/render-log.txt
 videos/hamoudi/compilations/*.mp4
 !videos/hamoudi/compilations/*-16x9.mp4
 studio/openmontage/
+studio/rb20/*/assets/game/story/
+studio/rb20/__pycache__/
