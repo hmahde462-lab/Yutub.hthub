@@ -1,0 +1,704 @@
+[
+ {
+  "vo": "بغداد... ليلة الخميس، ثلاثة كانون الأول، ألفين وستة وعشرين.",
+  "img": "Baghdad at night from the air, Tahrir Square glowing with lights and crowds, the Freedom Monument.",
+  "part": 1,
+  "prompt": "Baghdad at night from the air, Tahrir Square glowing with lights and crowds, the Freedom Monument. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "hud": "day",
+  "day": "٣ كانون الأول ٢٠٢٦"
+ },
+ {
+  "vo": "ساحة التحرير مليانة... أعلام عراقية بكل مكان، وناس إجت من كل المحافظات.",
+  "img": "A huge crowd of Iraqi people in Tahrir Square at night waving many Iraqi flags, the Freedom Monument behind.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A huge crowd of Iraqi people in Tahrir Square at night waving many Iraqi flags, the Freedom Monument behind. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وفجأة... يوصل رئيس الوزراء علي الزيدي للساحة.",
+  "img": "The leader arriving and walking into a crowded square at night, seen from behind, guards around, flags waving.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The leader: a generic cartoon man in a dark suit with short dark hair, seen mostly from behind or far away. The leader arriving and walking into a crowded square at night, seen from behind, guards around, flags waving. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "sfx": "boom"
+ },
+ {
+  "vo": "يوگف گدام الناس... والساحة كلها تسكت.",
+  "img": "The leader standing at a podium from behind facing a silent huge crowd under night lights, flags.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The leader: a generic cartoon man in a dark suit with short dark hair, seen mostly from behind or far away. The leader standing at a podium from behind facing a silent huge crowd under night lights, flags. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "العراق... إلى وين؟",
+  "img": "",
+  "part": 1,
+  "hud": "title",
+  "sfx": "boom"
+ },
+ {
+  "vo": "ويحچي للعراقيين... وگال: لا مكان للفاسدين بمسيرة بناء الدولة.",
+  "img": "Wide shot of the crowd listening intently at night, the podium far in the distance, spotlights.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Wide shot of the crowd listening intently at night, the podium far in the distance, spotlights. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "لا مكان للفاسدين",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وگال: راح نكمل الإصلاح، ونحارب الفساد والتهريب، ونثبّت سلطة القانون.",
+  "img": "Close shot of Iraqi people in the crowd nodding, some holding flags, faces lit by stage lights.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Close shot of Iraqi people in the crowd nodding, some holding flags, faces lit by stage lights. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "الإصلاح… القانون",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وگال جملة الناس صفّگت إلها: البلد ما يمشي بالإملاءات الخارجية... والقرار يبقى عراقي.",
+  "img": "The crowd erupting in applause and cheering at night, flags raised high, confetti of lights.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The crowd erupting in applause and cheering at night, flags raised high, confetti of lights. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "القرار يبقى عراقي",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وحمودي، واگف بنص الناس ويا جدّه، گال: إذا صرنا إيد وحدة... محد يگدر يوگفنا.",
+  "img": "The hero and his grandfather standing in the crowd at night holding an Iraqi flag, the hero speaking with determination.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The hero and his grandfather standing in the crowd at night holding an Iraqi flag, the hero speaking with determination. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "إيد وحدة",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "جدّه ابتسم وگال: يا ابني، سمعنا هواية كلام بهالساحة... خلّي نشوف الفعل.",
+  "img": "Close-up of the grandfather smiling wisely but skeptical in the crowd at night.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. Close-up of the grandfather smiling wisely but skeptical in the crowd at night. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وهنا السؤال: هاي بداية مرحلة جديدة؟ لو وعود جديدة ننتظر نتايجها؟",
+  "img": "Tahrir Square at night slowly emptying, flags left on the ground, the monument lit.",
+  "part": 2,
+  "prompt": "Tahrir Square at night slowly emptying, flags left on the ground, the monument lit. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "خلّي نطلع من الساحة... ونشوف العراق مثل ما هو اليوم.",
+  "img": "Morning traffic jam in Baghdad, hundreds of cars, dust and heat, crowded roads.",
+  "part": 3,
+  "prompt": "Morning traffic jam in Baghdad, hundreds of cars, dust and heat, crowded roads. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "بلد عنده نفط، من أكبر احتياطيات العالم.",
+  "img": "Oil fields in southern Iraq at sunset with gas flares and pumpjacks.",
+  "part": 3,
+  "prompt": "Oil fields in southern Iraq at sunset with gas flares and pumpjacks. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "من أكبر احتياطيات النفط",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وعنده دجلة والفرات، وأرض خصبة من آلاف السنين.",
+  "img": "The Tigris river with green farmland and palm groves on both banks, aerial.",
+  "part": 3,
+  "prompt": "The Tigris river with green farmland and palm groves on both banks, aerial. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "وعنده شباب... ملايين الشباب.",
+  "img": "A crowded Baghdad street full of young Iraqi people walking, busy market.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A crowded Baghdad street full of young Iraqi people walking, busy market. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بس بنفس الوقت... الكهرباء تنگطع بالصيف.",
+  "img": "A dark Baghdad street at night during a power cut, only a few generator lights.",
+  "part": 3,
+  "prompt": "A dark Baghdad street at night during a power cut, only a few generator lights. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "والمستشفيات مزدحمة، والمدارس صفوفها مليانة.",
+  "img": "A crowded old Iraqi hospital corridor with patients waiting on chairs.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A crowded old Iraqi hospital corridor with patients waiting on chairs. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وهواية خريجين... گاعدين بالبيت بلا شغل.",
+  "img": "Young Iraqi graduates in caps holding diplomas standing sadly outside a closed office.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Young Iraqi graduates in caps holding diplomas standing sadly outside a closed office. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وبين حي فقير وحي حديث... شارع واحد.",
+  "img": "Split view in one scene: a poor neighborhood with old houses next to a modern glass building across a street in Baghdad.",
+  "part": 3,
+  "prompt": "Split view in one scene: a poor neighborhood with old houses next to a modern glass building across a street in Baghdad. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "وبيت حمودي... مثل ملايين البيوت.",
+  "img": "The hero's family home in Baghdad, simple living room, evening, the family sitting.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The hero's family home in Baghdad, simple living room, evening, the family sitting. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "حمودي يضرب إيده على الميز ويگول: إحنا شنو ناقصنا؟ عدنا نفط وثروات وشباب وعقول!",
+  "img": "The hero angrily hitting the table with his hand at home, the family watching.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The hero angrily hitting the table with his hand at home, the family watching. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "شنو ناقصنا؟!",
+    "at": 0.35
+   }
+  ],
+  "sfx": "hit"
+ },
+ {
+  "vo": "ليش المواطن بعده يركض حتى ياخذ أبسط حقوقه؟",
+  "img": "",
+  "part": 4,
+  "reuse": true
+ },
+ {
+  "vo": "أمه تگول بهدوء: آني ما أريد المستحيل... أريد أطفال المحلة يدرسون بمدارس زينة.",
+  "img": "The mother speaking calmly and sadly at home, holding a cup of tea.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The mother speaking calmly and sadly at home, holding a cup of tea. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وإذا واحد مرض، يلگى مستشفى يعالجه... وأعيش ببلد أحس بيه بالأمان.",
+  "img": "",
+  "part": 4,
+  "reuse": true
+ },
+ {
+  "vo": "وعلي ابن الجيران يدخل ويگول: والله نريد فرصة نشتغل... مو كل أحلامنا تصير نطلع من العراق.",
+  "img": "Ali the young neighbor entering the house holding his CV papers, frustrated.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. Ali the young neighbor entering the house holding his CV papers, frustrated. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "نريد فرصة",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وجدّه يسمع... ويگول: هاي مو شكاوى يا ولدي، هاي أسئلة... وتنتظر جواب من الدولة.",
+  "img": "The grandfather listening seriously in his armchair, raising a finger.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The grandfather listening seriously in his armchair, raising a finger. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بس شنو يعني هيبة الدولة؟",
+  "img": "The Iraqi flag waving on a tall pole over Baghdad at sunrise.",
+  "part": 5,
+  "prompt": "The Iraqi flag waving on a tall pole over Baghdad at sunrise. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "هيبة الدولة؟",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "مو صورة قائد، ولا خطاب قوي، ولا ساحة مليانة.",
+  "img": "An empty podium with microphones in an empty square at dawn.",
+  "part": 5,
+  "prompt": "An empty podium with microphones in an empty square at dawn. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "الهيبة تبدي لما المواطن يحس إن القانون يحميه... مو يخوّفه.",
+  "img": "An Iraqi policeman helping an old man cross a street politely, Baghdad.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. An Iraqi policeman helping an old man cross a street politely, Baghdad. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "لما يراجع دائرة حكومية ويخلص معاملته بيوم... بلا واسطة، وبلا رشوة.",
+  "img": "A clean modern government office with an Iraqi employee smiling and serving a citizen at a counter.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A clean modern government office with an Iraqi employee smiling and serving a citizen at a counter. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "بلا واسطة… بلا رشوة",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "لما الحدود محمية، والسلاح بس بيد الدولة.",
+  "img": "Iraqi army soldiers guarding a desert border post at sunset, Iraqi flag.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Iraqi army soldiers guarding a desert border post at sunset, Iraqi flag. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "السلاح بيد الدولة",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "والقانون ينطبق على الكل... على الكبير قبل الصغير.",
+  "img": "A courtroom in Iraq with a judge, scales of justice, serious atmosphere.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A courtroom in Iraq with a judge, scales of justice, serious atmosphere. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وعلي يگول: نريد نشوف الدولة بكل مكان... مو بس وقت الانتخابات!",
+  "img": "Ali speaking passionately on a Baghdad street with election posters peeling off the wall behind him.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. Ali speaking passionately on a Baghdad street with election posters peeling off the wall behind him. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "ويا ظهور الزيدي... بدت مقارنات بالسوشيال ميديا.",
+  "img": "Close-up of a phone screen in a hand scrolling social media comments with many reactions, dark room.",
+  "part": 6,
+  "prompt": "Close-up of a phone screen in a hand scrolling social media comments with many reactions, dark room. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "ناس گالوا: صورته تذكّرنا بصدام... بالقائد القوي.",
+  "img": "Old black and white archive-style photos of 1980s Baghdad scattered on a table under a lamp.",
+  "part": 6,
+  "prompt": "Old black and white archive-style photos of 1980s Baghdad scattered on a table under a lamp. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "وناس رفضوا... وگالوا ما ينحكم على أحد من شكله.",
+  "img": "Two Iraqi young men arguing politely in a cafe over phones, tea glasses on the table.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Two Iraqi young men arguing politely in a cafe over phones, tea glasses on the table. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بس التاريخ لازم نشوفه كامل... عهد صدام بيه حروب طويلة، وقمع، وحصار جوّع الناس سنين.",
+  "img": "Old ruined buildings and an empty market in 1990s Iraq, sepia tones, sad atmosphere.",
+  "part": 6,
+  "prompt": "Old ruined buildings and an empty market in 1990s Iraq, sepia tones, sad atmosphere. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "حروب… قمع… حصار",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "ملايين عوايل خسرت ولد، لو أب، لو بيت.",
+  "img": "A row of old framed portraits of young men on a wall in an Iraqi home, candles, sorrow.",
+  "part": 6,
+  "prompt": "A row of old framed portraits of young men on a wall in an Iraqi home, candles, sorrow. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "فالسؤال الحقيقي مو: هل يشبه صدام؟",
+  "img": "Close-up of an old mirror reflecting an empty chair, dramatic shadows.",
+  "part": 6,
+  "prompt": "Close-up of an old mirror reflecting an empty chair, dramatic shadows. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "السؤال: نگدر نبني دولة قوية... تحترم شعبها وقانونها، وما ترجع لأخطاء الماضي؟",
+  "img": "The Freedom Monument in Baghdad at dawn, symbolic, birds flying.",
+  "part": 6,
+  "prompt": "The Freedom Monument in Baghdad at dawn, symbolic, birds flying. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "قوة الدولة… لو قوة الأشخاص؟",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "والاختبار الحقيقي ما يبدي بالوعود... يبدي بالنتايج.",
+  "img": "A big wall calendar with pages flying off, an office in Baghdad, symbolizing time passing.",
+  "part": 7,
+  "prompt": "A big wall calendar with pages flying off, an office in Baghdad, symbolizing time passing. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "أول ملف: الفساد والمال العام.",
+  "img": "Stacks of money and documents on a desk under a spotlight, investigators' hands.",
+  "part": 7,
+  "prompt": "Stacks of money and documents on a desk under a spotlight, investigators' hands. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "ثاني ملف: السلاح المنفلت.",
+  "img": "Confiscated weapons laid out in rows on a table in a police storage room.",
+  "part": 7,
+  "prompt": "Confiscated weapons laid out in rows on a table in a police storage room. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "ثالث ملف: الكهرباء والخدمات.",
+  "img": "New electric power lines and towers being installed in the Iraqi desert at sunset.",
+  "part": 7,
+  "prompt": "New electric power lines and towers being installed in the Iraqi desert at sunset. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "وبعدها: شغل للشباب، ومدارس وجامعات، ومستشفيات.",
+  "img": "Young Iraqi workers in helmets at a construction site, sunny.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Young Iraqi workers in helmets at a construction site, sunny. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "واقتصاد ما يعتمد بس على النفط... وزراعة وصناعة ترجع تعيش.",
+  "img": "An old Iraqi factory being renovated, workers repairing machines.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. An old Iraqi factory being renovated, workers repairing machines. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "مو بس نفط",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وعلاقات زينة ويا الدول... بس القرار يبقى عراقي.",
+  "img": "Iraqi diplomats shaking hands at an international meeting table with flags.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Iraqi diplomats shaking hands at an international meeting table with flags. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "علي يسأل حمودي: إذا الحكومة نجحت، شنو يتغير بحياتنا؟",
+  "img": "Ali and the hero sitting on a Baghdad riverside wall at sunset talking.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. Ali and the hero sitting on a Baghdad riverside wall at sunset talking. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وحمودي يگله: راح نعرف من الكهرباء، ومن الشغل، ومن المستشفى... مو من الكلام.",
+  "img": "",
+  "part": 7,
+  "reuse": true
+ },
+ {
+  "vo": "وجدّه يكمل: والنجاح يحتاج خطة، ورقابة، وشفافية... وصبر سنين.",
+  "img": "The grandfather standing with the two young men by the river, pointing to the city.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The grandfather standing with the two young men by the river, pointing to the city. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بس شنو لو... الوعود صارت حقيقة؟ شنو لو العراقيين صاروا صدگ... إيد وحدة؟",
+  "img": "The hero closing his eyes and imagining, golden light starting to glow around him at dusk.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The hero closing his eyes and imagining, golden light starting to glow around him at dusk. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "شنو لو…؟",
+    "at": 0.35
+   }
+  ],
+  "sfx": "whoosh"
+ },
+ {
+  "vo": "خلّي نغمّض عيوننا... ونطير عشر سنين لگدّام.",
+  "img": "A magical golden light transition over the Tigris river, the city transforming.",
+  "part": 8,
+  "prompt": "A magical golden light transition over the Tigris river, the city transforming. Photorealistic futuristic Iraq in 2035, bright hopeful light. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "سنة ألفين وخمسة وثلاثين.",
+  "img": "A breathtaking aerial view of a futuristic Baghdad skyline with modern skyscrapers along the Tigris at sunrise.",
+  "part": 8,
+  "prompt": "A breathtaking aerial view of a futuristic Baghdad skyline with modern skyscrapers along the Tigris at sunrise. Photorealistic futuristic Iraq in 2035, bright hopeful light. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "hud": "day",
+  "day": "٢٠٣٥"
+ },
+ {
+  "vo": "تخيّلوا بغداد... ناطحات سحاب على دجلة، وجسور حديثة، وحدايق تمتد على الضفاف.",
+  "img": "Modern elegant bridges over the Tigris in futuristic Baghdad with lush green riverside parks.",
+  "part": 8,
+  "prompt": "Modern elegant bridges over the Tigris in futuristic Baghdad with lush green riverside parks. Photorealistic futuristic Iraq in 2035, bright hopeful light. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "شوارع نظيفة، ومترو يمشي تحت الأرض، وما اكو زحمة.",
+  "img": "A clean modern metro train arriving at a bright station in futuristic Baghdad.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A clean modern metro train arriving at a bright station in futuristic Baghdad. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وحمودي، صار عمره بالأربعين، يمشي ويا ولده بالحديقة.",
+  "img": "The hero at age 40, slightly grey hair, walking with his young son in a beautiful green park in futuristic Baghdad.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The hero at age 40, slightly grey hair, walking with his young son in a beautiful green park in futuristic Baghdad. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وولده يسأله: بابا، صدگ قبل جانت الكهرباء تنگطع؟ ويضحك... كأنها حكاية من زمان.",
+  "img": "",
+  "part": 8,
+  "reuse": true
+ },
+ {
+  "vo": "والسياح... من كل العالم، يجون يشوفون بابل وأور والزقورة.",
+  "img": "Tourists from around the world visiting the restored ancient ziggurat of Ur with a modern visitor center.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Tourists from around the world visiting the restored ancient ziggurat of Ur with a modern visitor center. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "تخيّلوا اقتصاد... ما يعتمد بس على النفط.",
+  "img": "A modern Iraqi factory assembly line with robots building cars, bright and clean.",
+  "part": 9,
+  "prompt": "A modern Iraqi factory assembly line with robots building cars, bright and clean. Photorealistic futuristic Iraq in 2035, bright hopeful light. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "اقتصاد جديد",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "مصانع سيارات ومعدات... صنع بالعراق.",
+  "img": "Brand new cars lined up outside a modern factory in Iraq, workers celebrating.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Brand new cars lined up outside a modern factory in Iraq, workers celebrating. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "صنع في العراق",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وشركات تكنولوجيا، وشباب عراقيين يسوّون تطبيقات يستخدمها العالم.",
+  "img": "Young Iraqi tech workers in a bright modern startup office with screens, smiling.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Young Iraqi tech workers in a bright modern startup office with screens, smiling. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وعلي... اللي جان يدوّر شغل، صار عنده شركته، وبيها مية موظف.",
+  "img": "Ali older, confident, in a suit in his own modern office with a team of employees.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. Ali older, confident, in a suit in his own modern office with a team of employees. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 100,
+    "suffix": " موظف",
+    "at": 0.4,
+    "dur": 1.5
+   }
+  ]
+ },
+ {
+  "vo": "ويگول للشباب الجداد: لا تطلعون... البلد يحتاجكم.",
+  "img": "",
+  "part": 9,
+  "reuse": true
+ },
+ {
+  "vo": "والأرض... ترجع خضرة.",
+  "img": "Vast green wheat fields in Iraq under a blue sky, modern irrigation pivots.",
+  "part": 10,
+  "prompt": "Vast green wheat fields in Iraq under a blue sky, modern irrigation pivots. Photorealistic futuristic Iraq in 2035, bright hopeful light. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "حقول قمح تمتد لآخر النظر، وأنظمة ري حديثة توفّر الماي.",
+  "img": "Modern drip irrigation pipes in an Iraqi farm with green crops and date palms.",
+  "part": 10,
+  "prompt": "Modern drip irrigation pipes in an Iraqi farm with green crops and date palms. Photorealistic futuristic Iraq in 2035, bright hopeful light. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "والتمر العراقي... يرجع الأول بالعالم.",
+  "img": "Workers packing high-quality Iraqi dates into boxes for export in a modern facility.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Workers packing high-quality Iraqi dates into boxes for export in a modern facility. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وجدّ حمودي، رغم عمره، يگعد بالبستان ويگول: أخيراً... رجعت الأرض تعطي.",
+  "img": "The grandfather, very old now, sitting happily in a lush green orchard of palms, smiling.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The grandfather, very old now, sitting happily in a lush green orchard of palms, smiling. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بدل ما نستورد كلشي... صرنا نصدّر للعالم.",
+  "img": "Cargo ships at a modern Iraqi port loading containers, sunny.",
+  "part": 10,
+  "prompt": "Cargo ships at a modern Iraqi port loading containers, sunny. Photorealistic futuristic Iraq in 2035, bright hopeful light. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "نصدّر للعالم",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "والجامعات... مختبرات حديثة، وباحثين عراقيين ينشرون للعالم.",
+  "img": "A modern Iraqi university laboratory with young researchers in white coats.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A modern Iraqi university laboratory with young researchers in white coats. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "والمدارس... صفوف نظيفة، وأطفال يتعلمون بفرح.",
+  "img": "Happy Iraqi children in a bright modern classroom with tablets and a smiling teacher.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Happy Iraqi children in a bright modern classroom with tablets and a smiling teacher. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وأم حمودي... تشوف حفيدها بمدرسة جنت تحلم بيها.",
+  "img": "The mother, older, watching proudly through a classroom window as her grandson learns.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The mother, older, watching proudly through a classroom window as her grandson learns. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "والمستشفيات... بمستوى عالمي، والمريض ما يحتاج يسافر برّا حتى يتعالج.",
+  "img": "A modern world-class hospital in Baghdad with Iraqi doctors and advanced equipment.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A modern world-class hospital in Baghdad with Iraqi doctors and advanced equipment. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "والأمن... مؤسسات محترفة، والقانون فوق الكل.",
+  "img": "Professional modern Iraqi police officers in a clean city, citizens walking calmly at night.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Professional modern Iraqi police officers in a clean city, citizens walking calmly at night. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "والمواطن ما يخاف من القانون... يلگى بيه حمايته.",
+  "img": "Families having a picnic at night by the Tigris in futuristic Baghdad, safe and joyful.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Families having a picnic at night by the Tigris in futuristic Baghdad, safe and joyful. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "القانون يحمي الكل",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وشنو لو العراق صار من أقوى اقتصادات الشرق الأوسط؟",
+  "img": "A grand international economic conference in a modern Baghdad hall with many flags.",
+  "part": 12,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. A grand international economic conference in a modern Baghdad hall with many flags. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "مطارات حديثة، ومؤتمرات عالمية، واستثمار يجي من كل مكان.",
+  "img": "A stunning modern airport terminal in Baghdad with planes outside at sunset.",
+  "part": 12,
+  "prompt": "A stunning modern airport terminal in Baghdad with planes outside at sunset. Photorealistic futuristic Iraq in 2035, bright hopeful light. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "وعلي يصيح من فرحته: هذا العراق اللي نريده! نريد نرفع راسنا ببلدنا!",
+  "img": "Ali shouting joyfully with raised arms on a rooftop overlooking futuristic Baghdad at sunset.",
+  "part": 12,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. Ali shouting joyfully with raised arms on a rooftop overlooking futuristic Baghdad at sunset. Background: photorealistic futuristic Baghdad, Iraq in 2035, bright hopeful golden light, clean and modern. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "نرفع راسنا!",
+    "at": 0.35
+   }
+  ],
+  "sfx": "boom"
+ },
+ {
+  "vo": "مو مستحيل... بس يحتاج شغل حقيقي، وإصلاح يستمر سنين.",
+  "img": "Futuristic Baghdad at golden hour with the Tigris shining, epic wide view.",
+  "part": 12,
+  "prompt": "Futuristic Baghdad at golden hour with the Tigris shining, epic wide view. Photorealistic futuristic Iraq in 2035, bright hopeful light. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "بس... الأحلام وحدها ما تبني دول.",
+  "img": "The hero opening his eyes back in present-day Baghdad, dusty street, the golden light fading.",
+  "part": 13,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The hero opening his eyes back in present-day Baghdad, dusty street, the golden light fading. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "sfx": "boom"
+ },
+ {
+  "vo": "شنو لو الفساد بقى؟ شنو لو الإصلاح وگف؟",
+  "img": "A Baghdad street at dusk with piles of trash and broken streetlights.",
+  "part": 13,
+  "prompt": "A Baghdad street at dusk with piles of trash and broken streetlights. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "شنو لو ما تحقق؟",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "شنو لو بقينا نعيش على النفط وحده... والوعود تخلص ويا الخطابات؟",
+  "img": "Old rusted pipes and a lonely oil pump in the desert at dusk, grey sky.",
+  "part": 13,
+  "prompt": "Old rusted pipes and a lonely oil pump in the desert at dusk, grey sky. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "حمودي يگول بصوت تعبان: تعبنا من الانتظار... نريد نشوف التغيير بعيوننا، ونعيش بكرامة.",
+  "img": "The hero sitting tired on the curb of a busy Baghdad street, looking at the traffic.",
+  "part": 13,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The hero sitting tired on the curb of a busy Baghdad street, looking at the traffic. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "المستقبل مو مضمون... وما يصنعه شخص واحد.",
+  "img": "The hero standing up and looking at many different Iraqi people passing by on the street.",
+  "part": 13,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. The hero: messy curly dark-brown hair on top of the white round head, a thin mustache and a small chin beard, grey t-shirt, dark blue jeans, brown boots. His mother: black abaya and black headscarf. His grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap. Ali: skinny young man, short black hair, white shirt. The hero standing up and looking at many different Iraqi people passing by on the street. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "يصنعه القرار، والمؤسسات، والشغل، والمحاسبة... ويصنعه الناس لما يصيرون إيد وحدة.",
+  "img": "Many Iraqi hands of different people joining together on top of each other, Iraqi flag background.",
+  "part": 13,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Many Iraqi hands of different people joining together on top of each other, Iraqi flag background. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "إيد وحدة",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "هذا هو العراق... أرض الحضارات، وبلد الخيرات.",
+  "img": "The ancient ziggurat of Ur at sunset, majestic.",
+  "part": 14,
+  "prompt": "The ancient ziggurat of Ur at sunset, majestic. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "ووطن ملايين... بعدهم يآمنون إن باچر يگدر يكون أحسن.",
+  "img": "Iraqi children laughing and running with a big Iraqi flag along the Tigris riverbank at sunset.",
+  "part": 14,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Iraqi children laughing and running with a big Iraqi flag along the Tigris riverbank at sunset. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "يمكن الزيدي عنده فرصة لبداية جديدة... بس الحكم ما تصنعه الكلمات، يصنعه اللي يصير على الأرض.",
+  "img": "Tahrir Square in daylight with ordinary life, people walking, the Freedom Monument.",
+  "part": 14,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters. Tahrir Square in daylight with ordinary life, people walking, the Freedom Monument. Background: photorealistic Baghdad, Iraq. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "والجواب ما تكتبه الكاميرات... يكتبه المستقبل.",
+  "img": "A cinematic aerial view of Baghdad at night with the Tigris shining and city lights.",
+  "part": 14,
+  "prompt": "A cinematic aerial view of Baghdad at night with the Tigris shining and city lights. Photorealistic Iraq. Cinematic, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "وانتم؟ شلون تتخيلون عراق ألفين وخمسة وثلاثين؟ اكتبوها بالتعليقات.",
+  "img": "",
+  "part": 14,
+  "hud": "black",
+  "sfx": "boom"
+ }
+]
