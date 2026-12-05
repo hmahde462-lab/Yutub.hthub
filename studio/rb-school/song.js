@@ -16,10 +16,11 @@ const { chordAt } = makeChords(clock, { Am: { notes: ['C4', 'E4', 'A4'], bass: '
 for (let k = 0; k < 4; k++) add(fx, I.pulse(m('A6'), 0.08, { duty: 0.5 }), 0.02 + k * 0.12, 0.12);
 add(fx, I.thud(80, 0.1, 3), 0.08, 0.6);
 add(fx, I.boing(), ev.up, 0.4);
-add(fx, I.noiseSweep(0.25, 600, 6000, { q: 1.3, pink: true, shape: (x) => x }), ev.street - 0.2, 0.3);
+add(fx, I.thwack(), ev.street, 0.8); add(fx, I.subBoom(0.5, 80, 40), ev.street, 0.4);
 Genre.play('edm', { clock, from: ev.street, to: ev.gate - 0.05, chordAt, buses: { drums, bass, pad, keys }, gain: 0.55 });
 for (const j of [ev.jump1, ev.jump2]) { add(fx, I.boing(), j - 0.35, 0.4); add(fx, I.noiseSweep(0.35, 500, 4000, { q: 1.2, pink: true }), j - 0.3, 0.2); }
 for (const [dt, n] of [[0, 'C5'], [0.12, 'E5'], [0.24, 'G5'], [0.36, 'C6']]) add(keys, I.brassNote(m(n), 0.3, { stab: true, bright: 1.1, seed: dt * 50 }), ev.gate + dt, 0.12);
+add(fx, I.pop(2200), ev.ring, 0.9);
 for (let k = 0; k < 3; k++) for (let j = 0; j < 6; j++) add(fx, I.ting(m(j % 2 ? 'E6' : 'G6'), { gap: 0.01 }), ev.ring + k * 0.5 + j * 0.04, 0.05);
 add(fx, I.thud(65, 0.18, 9), ev.faint, 0.9); add(fx, I.bwomp(), ev.faint + 0.05, 0.35);
 add(fx, I.scratch(0.3), ev.end - 0.05, 0.55);
