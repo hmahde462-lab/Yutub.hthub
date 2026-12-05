@@ -102,7 +102,7 @@ for i, (p, vo, img, ppl, ex) in enumerate(S):
     if img and not ex.get("map"):
         if ppl:
             who = [P[k] for k in ppl if k in P]
-            crowd = "Other people around are cartoon Iraqi men and women, each with visible hair, headscarves or keffiyehs. " if 'crowd' in ppl or len(who) < 2 else ""
+            crowd = "Other people around are cartoon Iraqi men and women, each with visible hair, headscarves or keffiyehs. " if 'crowd' in ppl else ""
             d["prompt"] = C + ("Characters: " + "; ".join(who) + ". " if who else "") + crowd + img + BG
         else:
             d["prompt"] = img + NO
