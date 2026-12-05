@@ -139,7 +139,7 @@ SPECS['wifi'] = dict(
     hook='ماما غيرت باسورد الواي فاي 🔐', hookOut=2.4,
     pops=[{'at': 3.45, 'dur': 1.1, 'text': 'محاولة 100 😩', 'y': 520, 'col': '#FFFFFF', 'size': 100},
           {'at': 8.85, 'dur': 0.4, 'text': '✅', 'y': 520, 'col': '#FFFFFF', 'size': 140},
-          {'at': 9.35, 'dur': 0.8, 'text': '💀', 'y': 520, 'col': '#FFFFFF', 'size': 150}],
+          {'at': 9.3, 'dur': 0.8, 'text': '💀', 'y': 520, 'col': '#FFFFFF', 'size': 150}],
     flashes=[{'at': 9.3, 'dur': 0.12, 'a': 0.4, 'col': '255,255,255'}],
     endq=['شنو باسورد الواي فاي عدكم؟', 'اكتبه 👇'], markers=['cut', 'unplug'], genre='chiptune', bpm=128,
     sound='a game tune that dies with the internet; keyboard clatter and an error buzz per wrong password; a little win arpeggio on CONNECTED, and the plug pulled with a slam.',
