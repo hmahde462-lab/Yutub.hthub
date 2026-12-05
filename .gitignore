@@ -24,3 +24,5 @@ studio/kahraba30/*/*.mp4
 __pycache__/
 studio/stories/*/narr/vo.wav
 studio/stories/*/ct.wav
+studio/stories/*/ct.txt
+studio/stories/mosul/lines/
