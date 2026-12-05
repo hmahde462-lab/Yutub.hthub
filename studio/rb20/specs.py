@@ -78,10 +78,10 @@ SPECS['report'] = dict(
     flashes=[{'at': 1.9, 'dur': 0.1, 'a': 0.3, 'col': '80,140,255'}, {'at': 7.2, 'dur': 0.12, 'a': 0.45, 'col': '255,60,60'}],
     endq=['منو صلّح درجته قبل؟', 'اكتب "آني" 👇'], markers=['forged', 'busted'], genre='boombap',
     sound='a nervous boom-bap; a scribble for the pen and a ding for the 9; tension on the magnifier; a hard hit + bwomp on BUSTED.',
-    bed=[[0, 1.82], [2.3, 4.55], [7.45, 9.15]],
+    bed=[[0, 1.5], [2.3, 4.55], [7.45, 9.15]],
     sfx="""
-add(fx, I.scribble(0.55), ev.write, 0.4); add(fx, I.thwack(), ev.forged, 0.6); add(fx, I.subBoom(0.4, 85, 30), ev.forged, 0.5); add(fx, I.ting(m('E6'), { gap: 0.03 }), ev.forged + 0.2, 0.2);
-add(fx, I.paperFwip(1, 2), ev.show - 0.1, 0.35);
+add(fx, I.scribble(0.4), ev.write - 0.1, 0.4); add(fx, I.thwack(), ev.forged, 0.8); add(fx, I.ting(m('E6'), { gap: 0.03 }), ev.forged + 0.4, 0.15);
+add(fx, I.paperFwip(1, 2), ev.show + 0.05, 0.35);
 add(fx, I.noiseSweep(0.8, 200, 2400, { q: 1.5, pink: true, shape: (x) => x }), ev.mag, 0.15);
 for (let i = 0; i < 6; i++) add(fx, I.heartbeat(), ev.look + i * 0.28, 0.3 + i * 0.05);
 add(fx, I.thwack(), ev.busted, 0.7); add(fx, I.subBoom(0.6, 70, 28), ev.busted, 0.6);
