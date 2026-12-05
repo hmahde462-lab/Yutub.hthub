@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<script type="module">
+// "Late for school!" — speedrun across Baghdad... it's Friday. renderAt(t), t in [0, 10.9].
+import { THREE, scene, composer, renderer, part, noiseTex, avatar, pose, place, lookCam, clamp, ease, hsh, cubeBurst } from './rbx.js';
+import { street, car, tuktuk, signMesh, canvasTex } from './sets.js';
+
+renderer.toneMappingExposure = 1.05;
+scene.background = new THREE.Color(0x8CC8FF);
+scene.fog = new THREE.Fog(0xBFE2FF, 60, 160);
+scene.add(new THREE.HemisphereLight(0xFFF1D8, 0x6B5A48, 1.3));
+const sun = new THREE.DirectionalLight(0xFFF1D6, 2.4); sun.position.set(-30, 60, 40); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -40, right: 40, top: 40, bottom: -40, near: 1, far: 200 }); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.03; scene.add(sun, sun.target);
+
+// ---------- bedroom (far away at x = -200) ----------
+const BX = -200;
+const plaster = noiseTex('#A8C8E0', ['#9DBDD6', '#B4D2E8'], 300, 7); plaster.repeat.set(3, 1.5);
+part(20, 0.5, 16, '#8A6A4A', { x: BX, y: -0.25, z: -1, map: noiseTex('#8A6A4A', ['#7A5A3A', '#9A7A5A'], 400, 2), r: 0 });
+part(20, 10, 0.6, '#A8C8E0', { x: BX, y: 5, z: -8.3, map: plaster, r: 0 }); part(0.6, 10, 16, '#A8C8E0', { x: BX - 10, y: 5, z: -1, map: plaster, r: 0 }); part(0.6, 10, 16, '#A8C8E0', { x: BX + 10, y: 5, z: -1, map: plaster, r: 0 });
+part(20, 0.5, 16, '#E8E8E8', { x: BX, y: 10.2, z: -1, r: 0, studs: false });
+// bed
+part(5, 1.2, 8, '#6B4226', { x: BX - 5, y: 0.8, z: -3.5, studs: false }); part(4.6, 0.6, 7.6, '#F5F5F5', { x: BX - 5, y: 1.6, z: -3.5, studs: false }); part(5, 3, 0.5, '#6B4226', { x: BX - 5, y: 2, z: -7.6, studs: false });
+const blanket = part(4.7, 0.5, 4.6, '#1E88E5', { x: BX - 5, y: 2.0, z: -1.9, studs: false }); part(2.4, 0.6, 1.4, '#FFFFFF', { x: BX - 5, y: 2.1, z: -6.6, studs: false });
+// nightstand + alarm clock showing 8:00
+part(2, 2, 2, '#8A5A34', { x: BX - 1.5, y: 1, z: -6.8, studs: false });
+const clk = canvasTex(256, 128); const clock = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.9, 0.6), [...Array(4).fill(new THREE.MeshStandardMaterial({ color: 0x222 })), new THREE.MeshBasicMaterial({ map: clk.t }), new THREE.MeshStandardMaterial({ color: 0x222 })]); clock.position.set(BX - 1.5, 2.45, -6.6); scene.add(clock);
+// window with sunlight + posters + door
+part(5, 4, 0.3, '#FFF6C8', { x: BX + 3, y: 6, z: -8, studs: false, emissive: 0.6 }); for (const [x, y, w, h] of [[3, 8.1, 5.4, 0.3], [3, 3.9, 5.4, 0.3], [0.4, 6, 0.3, 4.4], [5.6, 6, 0.3, 4.4], [3, 6, 0.2, 4]]) part(w, h, 0.5, '#FFFFFF', { x: BX + x, y, z: -7.9, studs: false });
+const door = new THREE.Group(); door.position.set(BX + 9.6, 0, 3); scene.add(door); part(0.3, 7, 3.2, '#8A5A34', { x: 0, y: 3.5, z: -1.6, studs: false, parent: door });
+const roomSun = new THREE.SpotLight(0xFFF1C8, 120, 40, 0.6, 0.6, 1); roomSun.position.set(BX + 3, 12, 8); roomSun.target.position.set(BX - 4, 0, -3); roomSun.castShadow = true; scene.add(roomSun, roomSun.target);
+const dust = cubeBurst(12, ['#FFF6D0'], 0.08);
+
+// ---------- the street + school ----------
+street({ len: 120 });
+const C1 = car(16, 0, '#E53935'), C2 = tuktuk(31, 1);
+car(40, -3.2, '#1E88E5', 0); car(6, 3.4, '#FDD835', Math.PI);
+const SCH = 60;
+part(30, 8, 1, '#E3D3B5', { x: SCH + 6, y: 4, z: -6, studs: false });
+const gateL = part(0.4, 6, 4, '#3A6B3A', { x: SCH, y: 3, z: -4, studs: false }); const gateR = part(0.4, 6, 4, '#3A6B3A', { x: SCH, y: 3, z: 0, studs: false });
+for (let i = 0; i < 6; i++) part(0.15, 6, 0.15, '#2E4A2E', { x: SCH, y: 3, z: -5.6 + i * 1.3, studs: false });
+part(0.8, 9, 0.8, '#C9B08E', { x: SCH, y: 4.5, z: -6.4, studs: false }); part(0.8, 9, 0.8, '#C9B08E', { x: SCH, y: 4.5, z: 2.2, studs: false });
+const sg = signMesh(['مدرسة الرافدين', 'الابتدائية'], 6, 1.8, { bg: '#1E3A8A', fg: '#FFFFFF', border: '#FFD23A', sub: '#FFD23A' }); sg.position.set(SCH - 0.5, 8.4, -2); sg.rotation.y = -Math.PI / 2;
+part(30, 0.5, 20, '#BDB3A0', { x: SCH + 16, y: 0.1, z: -2, studs: false, r: 0 });
+for (let i = 0; i < 3; i++) part(6, 10, 6, ['#E3D3B5', '#D8C4A0', '#C9B08E'][i], { x: SCH + 10 + i * 7, y: 5, z: -14, studs: false });
+
+// ---------- cast ----------
+const HAM = avatar({ kind: 'ham', shirt: '#D62828', pants: '#2F5DA8', tag: 'حمودي', tagCol: '#FFFFFF' });
+const MAMA = avatar({ kind: 'mama', shirt: '#1B1A22', pants: '#1B1A22', tag: 'ماما ⏰', tagCol: '#FFD23A' });
+const bag = part(1.6, 1.9, 0.8, '#FB8C00', { studs: false, parent: HAM.body }); bag.position.set(0, 3.1, -0.9);
+const phoneM = part(0.25, 0.9, 0.5, '#111', { studs: false, parent: HAM.aR }); phoneM.position.set(0.45, -1.9, 0.3);
+const WIND = []; for (let i = 0; i < 16; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.06, 0.06), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.6 })); scene.add(m); WIND.push(m); }
+const DUST2 = cubeBurst(14, ['#D9C9B0'], 0.35);
+
+// ---------- timeline ----------
+const T = { up: 1.4, street: 2.6, jump1: 3.45, jump2: 4.55, gate: 6.2, ring: 8.3, faint: 10.5, end: 10.9 };
+function runX(t) { const k = (t - T.street) / (T.gate - T.street); return -2 + 60 * clamp(k); }
+function drawClock(t) { const g = clk.g; g.fillStyle = '#111'; g.fillRect(0, 0, 256, 128); g.fillStyle = (Math.floor(t * 4) % 2 && t < T.up + 0.5) ? '#FF2020' : '#FF6A6A'; g.font = '900 86px monospace'; g.textAlign = 'center'; g.fillText('8:00', 128, 96); clk.t.needsUpdate = true; }
+window.renderAt = (t) => {
+  const shot = t < T.street ? 1 : t < T.gate ? 2 : 3;
+  drawClock(t);
+  HAM.tag.visible = false; MAMA.tag.visible = shot === 1; phoneM.visible = t >= T.ring; bag.visible = shot >= 2 || t > T.up;
+  // ---- bedroom ----
+  if (shot === 1) {
+    door.rotation.y = -ease(clamp((t - 0.05) / 0.2)) * 1.6;
+    if (t < T.up) { place(HAM, BX - 5, 2.2, -3.1, 0); HAM.root.rotation.x = -Math.PI / 2; pose(HAM, {}); HAM.face('hamSleep'); blanket.visible = true; }
+    else { const k = clamp((t - T.up) / 0.4); place(HAM, BX - 5 + 3 * ease(k), Math.sin(k * Math.PI) * 3, -1.5, -0.3); HAM.root.rotation.x = 0; pose(HAM, { armsUp: k < 1 ? 1 : 0, jump: Math.sin(k * Math.PI) }); HAM.face('hamShock'); blanket.visible = false; if (k >= 1) { pose(HAM, { walk: 1, ph: t * 20 }); } }
+    MAMA.root.visible = true; { const mk = ease(clamp((t - 0.05) / 0.5)); place(MAMA, BX + 8 - 6.5 * mk, 0, 2.4 - 1.6 * mk, -Math.PI / 2 - 0.4); } pose(MAMA, { akimbo: 0.5 }); MAMA.aR.rotation.x = -2.6 + Math.sin(t * 10) * 0.3; MAMA.face('mamaRage');
+    dust.forEach((d, i) => { d.visible = true; d.position.set(BX - 2 + hsh(i) * 6, 1 + ((t * 0.3 + hsh(i + 3)) % 1) * 7, -5 + hsh(i + 5) * 6); });
+  } else { MAMA.root.visible = false; dust.forEach((d) => (d.visible = false)); }
+  // ---- the run ----
+  if (shot === 2) {
+    const x = runX(t); let y = 0;
+    for (const [jt, h] of [[T.jump1, 4.2], [T.jump2, 4.6]]) { const k = (t - jt + 0.35) / 0.7; if (k >= 0 && k <= 1) y = Math.sin(k * Math.PI) * h; }
+    place(HAM, x, y, 0.2, Math.PI / 2); HAM.root.rotation.x = 0; pose(HAM, y > 0.2 ? { armsUp: 0.8, jump: 1 } : { walk: 1.3, ph: t * 26 }); HAM.face('hamScared'); HAM.body.rotation.x = 0.2;
+    WIND.forEach((w, i) => { w.visible = true; w.position.set(x - 4 - ((t * 30 + i * 3) % 10), 1 + hsh(i) * 5, -1 + hsh(i + 2) * 3); });
+    DUST2.forEach((d, i) => { const ph = (t * 3 + i / 14) % 1; d.visible = y < 0.2; d.position.set(x - 1 - ph * 3, 0.3 + ph * 0.8, 0.2 + Math.sin(i) * 0.5); d.material.opacity = 1 - ph; });
+  } else { WIND.forEach((w) => (w.visible = false)); DUST2.forEach((d) => (d.visible = false)); }
+  // ---- the gate ----
+  if (shot === 3) {
+    if (t < T.ring) { place(HAM, SCH - 3, 0, -1.8, -Math.PI / 2 + 0.9); HAM.root.rotation.x = 0; pose(HAM, { armsUp: 1 }); HAM.body.position.y = Math.abs(Math.sin(t * 8)) * 0.4; HAM.face('ham'); HAM.body.rotation.x = 0; }
+    else { const fk = clamp((t - T.faint) / 0.3); place(HAM, SCH - 3, 0, -1.8, -Math.PI / 2 + 0.9); pose(HAM, {}); HAM.aR.rotation.x = -2.6; HAM.aR.rotation.z = 0.5; HAM.face(t < 9.6 ? 'ham' : 'hamShock'); HAM.root.rotation.x = fk * 1.5; HAM.body.rotation.x = 0; if (fk > 0) { HAM.aL.rotation.x = HAM.aR.rotation.x = -2.9; } }
+  }
+  // ---- cameras ----
+  if (shot === 1) { const k = ease(clamp(t / 2.6)); if (t < T.up) lookCam(BX + 4.5 - k, 6.2, 8.5 - k, BX - 2.2, 2.8, -2.4, 0.03, 60); else lookCam(BX + 3.5, 4.6, 7.5, BX - 0.5, 3.6, -1.2, 0, 58); }
+  else if (shot === 2) { const x = runX(t); const k = (t - T.street); lookCam(x - 6 + Math.min(1, k) * 2, 4.6, 15, x + 3, 3, 0, -0.04, 52); }
+  else { const k = ease(clamp((t - T.gate) / 4)); const [a, b] = t > T.faint && t < T.faint + 0.4 ? [Math.sin(t * 60) * 0.15, Math.cos(t * 50) * 0.15] : [0, 0]; lookCam(SCH - 12 + 2 * k + a, 4.4 + b, 7 - 1 * k, SCH - 1.5, 4, -2, 0.02, 54); }
+  composer.render(); return true;
+};
+window.READY = true;
+</script>
+</body>
+</html>
