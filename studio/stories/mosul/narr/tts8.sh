@@ -9,6 +9,7 @@ for j in range(k):
     open(f'vo_p{j}.txt','w').write('\n\n'.join(x['vo'] for x in s[a:b])+'\n')
 P
 for j in 0 1 2 3 4 5 6 7; do
+  [ -s vo_p$j.wav ] && continue
   for t in 1 2 3; do python3 ../../../whiteboard-p3/tts.py Algieba vo_p$j.wav vo_p$j.txt > tts_p$j.log 2>&1 && break; sleep 20; done
 done
 ffmpeg -nostdin -v error -y -f lavfi -t 0.6 -i anullsrc=r=24000:cl=mono s.wav

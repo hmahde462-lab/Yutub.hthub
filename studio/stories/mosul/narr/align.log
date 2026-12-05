@@ -1,0 +1,8 @@
+retry 120 HTTP Error 503: Service Unavailable
+retry 120 HTTP Error 429: Too Many Requests
+retry 150 HTTP Error 429: Too Many Requests
+retry 150 HTTP Error 429: Too Many Requests
+retry 150 HTTP Error 503: Service Unavailable
+retry 150 HTTP Error 429: Too Many Requests
+retry 150 HTTP Error 429: Too Many Requests
+retry 150 HTTP Error 429: Too Many Requests
