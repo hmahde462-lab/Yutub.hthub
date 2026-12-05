@@ -9,7 +9,7 @@
   const clock = makeClock({ bpm: 128, offset: 0 }); const { T, BEAT } = clock;
   const DURATION = 10.3;
   const ev = {"leave": 2.0, "burn": 3.4, "mama": 5.4, "grab": 7.2, "spray": 7.8, "foamed": 8.6, "end": 9.4};
-  const vo = [{"at": 0.3, "dur": 1.58, "who": "mama", "file": "audio/l1.wav", "text": "راقب القدر خمس دقايق!", "hi": ["القدر", "دقايق!"]}, {"at": 5.6, "dur": 2.09, "who": "mama", "file": "audio/l2.wav", "text": "حمودي! الدولمة احترگت!", "hi": ["الدولمة", "احترگت!"]}];
+  const vo = [{"at": 0.3, "dur": 1.58, "who": "mama", "file": "audio/l1.wav", "text": "راقب القدر خمس دقايق!", "hi": ["القدر", "دقايق!"]}, {"at": 5.45, "dur": 2.09, "who": "mama", "file": "audio/l2.wav", "text": "حمودي! الدولمة احترگت!", "hi": ["الدولمة", "احترگت!"]}];
   const cfg = {"frames": 282, "knots": [[0, 0], [9.4, 9.4]], "hook": "أمي قالتلي راقب القدر 🍲", "hookOut": 2.0, "pops": [{"at": 2.05, "dur": 1.2, "text": "بعد ساعة... ⏰", "y": 520, "col": "#FFFFFF", "size": 96}, {"at": 3.45, "dur": 0.9, "text": "🔥🔥🔥", "y": 520, "col": "#FFFFFF", "size": 130}, {"at": 8.65, "dur": 0.7, "text": "أوبس 💀", "y": 520, "col": "#FFFFFF", "size": 120}], "flashes": [{"at": 7.8, "dur": 0.12, "a": 0.4, "col": "255,255,255"}], "end": ["منو حرگ أكل أمه قبل؟", "اعترف 👇"]};
   const markers = {"burn": {"t": 3.4, "sync": "av"}, "spray": {"t": 7.8, "sync": "av"}, "end": 9.4};
   const SCORE = { FPS, FORMAT, STYLE, W, H, SAFE, DURATION, clock, T, BEAT, m, ev, vo, cfg, markers };

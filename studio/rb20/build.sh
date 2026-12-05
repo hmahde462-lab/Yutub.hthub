@@ -2,7 +2,7 @@
 # rb20/build.sh <name>: music -> 4K video -> mux -> verify -> final grade/sharpen encode into videos/hamoudi/rb20/<name>-4k.mp4
 set -e; cd "$(dirname "$0")/$1"; N=$1
 node song.js
-node engine/render.js video 2 --res 2160
+[ -n "$SKIPVIDEO" ] || node engine/render.js video 2 --res 2160
 node engine/render.js mux $N --res 2160
 node engine/render.js verify $N --res 2160 || echo "VERIFY-FAIL $N"
 mkdir -p ../../../videos/hamoudi/rb20

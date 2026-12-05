@@ -9,7 +9,7 @@
   const clock = makeClock({ bpm: 128, offset: 0 }); const { T, BEAT } = clock;
   const DURATION = 9.9;
   const ev = {"jump": 0.9, "fly": 2.0, "mama": 3.4, "land": 5.2, "throw": 5.6, "hit": 6.6, "blow": 7.0, "end": 9.0};
-  const vo = [{"at": 1.0, "dur": 1.72, "who": "hamoudi", "file": "audio/l1.wav", "text": "ماما! صرصور!", "hi": ["صرصور!"]}, {"at": 3.6, "dur": 1.88, "who": "mama", "file": "audio/l2.wav", "text": "لا تتحرك.", "hi": ["تتحرك."]}];
+  const vo = [{"at": 0.2, "dur": 1.72, "who": "hamoudi", "file": "audio/l1.wav", "text": "ماما! صرصور!", "hi": ["صرصور!"]}, {"at": 3.6, "dur": 1.88, "who": "mama", "file": "audio/l2.wav", "text": "لا تتحرك.", "hi": ["تتحرك."]}];
   const cfg = {"frames": 270, "knots": [[0, 0], [9.0, 9.0]], "hook": "أخطر شي بالبيت العراقي 🪳", "hookOut": 2.6, "pops": [{"at": 2.05, "dur": 0.9, "text": "طـــار 😱", "y": 520, "col": "#FF4A4A", "size": 130}, {"at": 6.65, "dur": 0.9, "text": "هيدشوت 🎯", "y": 520, "col": "#FFD23A", "size": 120}], "flashes": [{"at": 6.6, "dur": 0.12, "a": 0.45, "col": "255,255,255"}], "end": ["أمك شگد دقيقة بالنعال؟", "من ١ إلى ١٠ 👇"]};
   const markers = {"fly": {"t": 2.0, "sync": "av"}, "hit": {"t": 6.6, "sync": "av"}, "end": 9.0};
   const SCORE = { FPS, FORMAT, STYLE, W, H, SAFE, DURATION, clock, T, BEAT, m, ev, vo, cfg, markers };

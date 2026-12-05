@@ -13,7 +13,7 @@ SPECS['eid'] = dict(
     flashes=[{'at': 4.6, 'dur': 0.12, 'a': 0.4, 'col': '255,255,255'}],
     endq=['أمك وين وديت عيديتك؟', 'اكتبها بالتعليقات 👇'], markers=['year', 'innocent'], genre='desi', chords='major',
     sound='a festive Eid groove, coins and a cash flutter; the year flips with a whoosh + page flip; it all stops for "يا عيدية؟" and a bwomp.',
-    bed=[[0, 4.55], [5.6, 7.95]],
+    bed=[[0, 4.55], [5.6, 7.85]],
     sfx="""
 for (let i = 0; i < 10; i++) add(fx, I.ting(m('A6') + (i % 3) * 3, { gap: 0.02, seed: i }), 0.2 + i * 0.09, 0.05);
 for (let i = 0; i < 5; i++) add(fx, I.paperFwip(1 + i * 0.1, i), 0.3 + i * 0.18, 0.18);
@@ -21,25 +21,24 @@ add(fx, I.paperFwip(0.8, 7), ev.give, 0.35); add(fx, I.pop(1400), ev.give + 0.1,
 add(fx, I.noiseSweep(0.5, 300, 4000, { q: 1, pink: true, shape: (x) => x }), ev.year - 0.45, 0.3);
 add(fx, I.thwack(), ev.year, 0.55); add(fx, I.paperFwip(1.4, 3), ev.year + 0.02, 0.4);
 add(fx, I.woodTick(1.2), ev.ask, 0.3);
-add(fx, I.scratch(0.3), ev.innocent - 0.05, 0.55);
+add(fx, I.thwack(), ev.innocent, 0.55); add(fx, I.subBoom(0.4, 80, 30), ev.innocent, 0.45);
 add(fx, I.bwomp(), ev.innocent + 1.05, 0.45);
 """)
 
 SPECS['roach'] = dict(
     title='الصرصور الطاير', ev={'jump': 0.9, 'fly': 2.0, 'mama': 3.4, 'land': 5.2, 'throw': 5.6, 'hit': 6.6, 'blow': 7.0, 'end': 9.0},
-    vo=[(1.0, 1.72, 'hamoudi', 'l1', 'ماما! صرصور!', ['صرصور!']),
+    vo=[(0.2, 1.72, 'hamoudi', 'l1', 'ماما! صرصور!', ['صرصور!']),
         (3.6, 1.88, 'mama', 'l2', 'لا تتحرك.', ['تتحرك.'])],
     hook='أخطر شي بالبيت العراقي 🪳', pops=[{'at': 2.05, 'dur': 0.9, 'text': 'طـــار 😱', 'y': 520, 'col': '#FF4A4A', 'size': 130},
                                          {'at': 6.65, 'dur': 0.9, 'text': 'هيدشوت 🎯', 'y': 520, 'col': '#FFD23A', 'size': 120}],
     flashes=[{'at': 6.6, 'dur': 0.12, 'a': 0.45, 'col': '255,255,255'}],
     endq=['أمك شگد دقيقة بالنعال؟', 'من ١ إلى ١٠ 👇'], markers=['fly', 'hit'], genre='chiptune', bpm=128,
     sound='a tiny night chiptune; buzzing wings when it flies; the music cuts for "لا تتحرك"; a whistle on the throw, THWACK + splat on the hit, then a fanfare.',
-    bed=[[0, 3.35], [7.0, 8.95]],
+    bed=[[0, 1.98], [7.0, 8.95]],
     sfx="""
 for (let tt = 0.0; tt < 0.9; tt += 0.11) add(fx, I.woodTick(2.4 + (Math.round(tt * 9) % 2) * 0.3), tt, 0.06);
-add(fx, I.boing(), ev.jump + 0.1, 0.35); add(fx, I.thud(70, 0.12, 3), ev.fly - 0.15, 0.5);
-for (let tt = ev.fly; tt < ev.land; tt += 0.06) add(fx, I.chipNoise('hat', Math.round(tt * 50)), tt, 0.05 + 0.04 * Math.sin(tt * 7) ** 2);
-add(fx, I.subBoom(0.6, 60, 30), ev.fly, 0.4);
+add(fx, I.boing(), ev.jump + 0.1, 0.35); add(fx, I.thwack(), ev.fly, 0.7); add(fx, I.subBoom(0.5, 80, 30), ev.fly, 0.6);
+for (let tt = ev.fly + 0.3; tt < ev.land; tt += 0.06) add(fx, I.chipNoise('hat', Math.round(tt * 50)), tt, 0.05 + 0.04 * Math.sin(tt * 7) ** 2);
 add(fx, I.heartbeat(), ev.mama + 0.2, 0.5); add(fx, I.heartbeat(), ev.mama + 1.1, 0.5);
 add(fx, I.whistle(0.9), ev.throw, 0.35);
 add(fx, I.thwack(), ev.hit, 0.8); add(fx, I.subBoom(0.5, 80, 30), ev.hit, 0.6); add(fx, I.glass(4, { size: 0.5 }), ev.hit + 0.02, 0.15);
@@ -48,8 +47,8 @@ for (const [i, n] of ['C5', 'E5', 'G5', 'C6'].entries()) add(keys, I.pulse(m(n),
 
 SPECS['thermo'] = dict(
     title='الترمومتر', ev={'give': 1.8, 'heat': 3.9, 'grin': 5.0, 'back': 5.6, 'read': 6.4, 'freeze': 8.7, 'end': 9.6},
-    vo=[(0.2, 3.58, 'hamoudi', 'l1', 'ماما... آني مريض، ما أگدر أروح.', ['مريض،']),
-        (6.55, 2.83, 'mama', 'l2', 'سبعين؟! يمّه انت ميت!', ['سبعين؟!', 'ميت!'])],
+    vo=[(0.1, 3.58, 'hamoudi', 'l1', 'ماما... آني مريض، ما أگدر أروح.', ['مريض،']),
+        (6.7, 2.83, 'mama', 'l2', 'سبعين؟! يمّه انت ميت!', ['سبعين؟!', 'ميت!'])],
     hook='خطة الغياب عن المدرسة 🤒', hookOut=3.2,
     pops=[{'at': 3.95, 'dur': 1.0, 'text': 'الخطة 😏🔥', 'y': 520, 'col': '#FFD23A', 'size': 110},
           {'at': 8.75, 'dur': 0.8, 'text': '💀', 'y': 560, 'col': '#FFFFFF', 'size': 150}],
@@ -58,7 +57,8 @@ SPECS['thermo'] = dict(
     sound='sad lofi for the fake sickness; a sneaky pizzicato while the thermometer cooks (rising whistle); a beep and a hit on 70°; silence for Mama.',
     bed=[[0, 3.85], [8.7, 9.55]],
     sfx="""
-for (let i = 0; i < 4; i++) add(fx, I.pizz(m(['E4', 'G4', 'A4', 'B4'][i] ) + 12), ev.heat + 0.05 + i * 0.25, 0.25);
+add(fx, I.thwack(), ev.heat, 0.6); add(fx, I.subBoom(0.5, 80, 30), ev.heat, 0.5);
+for (let i = 0; i < 4; i++) add(fx, I.pizz(m(['E4', 'G4', 'A4', 'B4'][i]) + 12), ev.heat + 0.3 + i * 0.2, 0.2);
 for (let i = 0; i < 6; i++) add(fx, I.pizz(m(['A3', 'C4', 'E4', 'A4', 'C5', 'E5'][i])), ev.heat + 1.1 + i * 0.12, 0.22);
 add(fx, I.noiseSweep(2.4, 300, 3200, { q: 2, pink: false, shape: (x) => x * x }), ev.heat, 0.12);
 add(fx, I.pop(1800), ev.grin, 0.25); add(fx, I.woodTick(1), ev.back, 0.3);
@@ -91,7 +91,7 @@ add(fx, I.bwomp(), ev.busted + 0.5, 0.4); add(fx, I.thud(90, 0.12, 4), ev.busted
 SPECS['pot'] = dict(
     title='القدر', ev={'leave': 2.0, 'burn': 3.4, 'mama': 5.4, 'grab': 7.2, 'spray': 7.8, 'foamed': 8.6, 'end': 9.4},
     vo=[(0.3, 1.58, 'mama', 'l1', 'راقب القدر خمس دقايق!', ['القدر', 'دقايق!']),
-        (5.6, 2.09, 'mama', 'l2', 'حمودي! الدولمة احترگت!', ['الدولمة', 'احترگت!'])],
+        (5.45, 2.09, 'mama', 'l2', 'حمودي! الدولمة احترگت!', ['الدولمة', 'احترگت!'])],
     hook='أمي قالتلي راقب القدر 🍲', hookOut=2.0,
     pops=[{'at': 2.05, 'dur': 1.2, 'text': 'بعد ساعة... ⏰', 'y': 520, 'col': '#FFFFFF', 'size': 96},
           {'at': 3.45, 'dur': 0.9, 'text': '🔥🔥🔥', 'y': 520, 'col': '#FFFFFF', 'size': 130},
@@ -110,4 +110,102 @@ add(fx, I.woodTick(1.3), ev.grab, 0.35);
 add(fx, I.noiseSweep(0.85, 5000, 1500, { q: 0.7, pink: false, shape: (x) => Math.min(1, x * 12) * (1 - x * 0.5) }), ev.spray, 0.45);
 add(fx, I.thwack(), ev.spray, 0.4);
 add(fx, I.bwomp(), ev.foamed + 0.1, 0.45);
+""")
+
+SPECS['bill'] = dict(
+    title='فاتورة الروبوكس', ev={'grab': 2.4, 'robux': 3.2, 'explain': 4.0, 'chase': 5.8, 'leap': 7.6, 'land': 8.3, 'end': 9.4},
+    vo=[(0.3, 2.25, 'mama', 'l1', 'خمسمية ألف؟! على شنو؟!', ['خمسمية', 'ألف؟!']),
+        (4.1, 1.77, 'hamoudi', 'l2', 'ماما... خليني أفهمج!', ['أفهمج!'])],
+    hook='شحنت روبوكس من رصيد ماما 💎', hookOut=2.2,
+    pops=[{'at': 5.85, 'dur': 1.0, 'text': 'مطاردة 🏃‍♂️🩴', 'y': 520, 'col': '#FFFFFF', 'size': 100},
+          {'at': 8.35, 'dur': 0.95, 'text': 'ماما أسرع 💀', 'y': 520, 'col': '#FFD23A', 'size': 110}],
+    flashes=[{'at': 3.2, 'dur': 0.12, 'a': 0.35, 'col': '120,255,140'}],
+    endq=['منو شحن من رصيد أمه؟', 'اعترف 👇'], markers=['robux', 'land'], genre='edm', bpm=128,
+    sound='shock stab on the bill, a cash-register ding for ROBUX, silence for the excuse, then a pumping EDM chase; a whoosh for her flip and a slam on the landing.',
+    bed=[[5.8, 8.15], [8.5, 9.35]],
+    sfx="""
+add(fx, I.subBoom(0.6, 70, 30), 0.25, 0.4);
+add(fx, I.paperFwip(1.2, 4), ev.grab, 0.4);
+add(fx, I.thwack(), ev.robux, 0.6); add(fx, I.bell(2600, 0.3), ev.robux, 0.35); add(fx, I.ting(m('E7'), { gap: 0.03 }), ev.robux + 0.12, 0.2);
+add(fx, I.woodTick(1.1), ev.explain, 0.3);
+add(fx, I.noiseSweep(0.7, 300, 3000, { q: 1.2, pink: true, shape: (x) => Math.sin(Math.PI * x) }), ev.leap, 0.35);
+add(fx, I.thwack(), ev.land, 0.8); add(fx, I.subBoom(0.6, 75, 28), ev.land, 0.6);
+""")
+
+SPECS['wifi'] = dict(
+    title='الواي فاي', ev={'cut': 0.8, 'tries': 3.4, 'mama': 5.8, 'type': 7.0, 'connect': 8.8, 'unplug': 9.3, 'end': 10.2},
+    vo=[(1.05, 2.21, 'hamoudi', 'l1', 'ماما! غيرتي باسورد الواي فاي؟!', ['باسورد']),
+        (5.85, 2.70, 'mama', 'l2', 'الباسورد: حمودي ما يلعب.', ['حمودي', 'يلعب.'])],
+    hook='ماما غيرت باسورد الواي فاي 🔐', hookOut=2.4,
+    pops=[{'at': 3.45, 'dur': 1.1, 'text': 'محاولة 100 😩', 'y': 520, 'col': '#FFFFFF', 'size': 100},
+          {'at': 8.85, 'dur': 0.4, 'text': '✅', 'y': 520, 'col': '#FFFFFF', 'size': 140},
+          {'at': 9.35, 'dur': 0.8, 'text': '💀', 'y': 520, 'col': '#FFFFFF', 'size': 150}],
+    flashes=[{'at': 9.3, 'dur': 0.12, 'a': 0.4, 'col': '255,255,255'}],
+    endq=['شنو باسورد الواي فاي عدكم؟', 'اكتبه 👇'], markers=['cut', 'unplug'], genre='chiptune', bpm=128,
+    sound='a game tune that dies with the internet; keyboard clatter and an error buzz per wrong password; a little win arpeggio on CONNECTED, and the plug pulled with a slam.',
+    bed=[[0, 0.7], [8.85, 9.25]],
+    sfx="""
+add(fx, I.noiseSweep(0.5, 2500, 90, { q: 0.9, pink: true, shape: (x) => Math.exp(-x * 3) }), ev.cut, 0.45); add(fx, I.subBoom(0.6, 70, 28), ev.cut, 0.55); add(fx, I.thwack(), ev.cut, 0.55);
+for (let tt = ev.tries; tt < ev.mama - 0.1; tt += 1 / 6) { for (let k = 0; k < 3; k++) add(fx, I.woodTick(2 + k * 0.2), tt + k * 0.035, 0.12); add(fx, I.pulse(m('A2'), 0.06, { duty: 0.5, decay: 12 }), tt + 0.12, 0.08); }
+for (let tt = ev.type; tt < ev.connect - 0.2; tt += 0.11) add(fx, I.woodTick(2.2), tt, 0.1);
+for (const [i, n] of ['C5', 'E5', 'G5'].entries()) add(keys, I.pulse(m(n), 0.12, { duty: 0.25, decay: 8 }), ev.connect + i * 0.08, 0.1);
+add(fx, I.thwack(), ev.unplug, 0.8); add(fx, I.subBoom(0.6, 70, 28), ev.unplug, 0.6); add(fx, I.bwomp(), ev.unplug + 0.25, 0.4);
+""")
+
+SPECS['robrun'] = dict(
+    title='روب رن ويا ماما', ev={'mama': 1.2, 'flip': 3.4, 'land': 4.4, 'fall': 5.2, 'dive': 5.6, 'catch': 6.4, 'safe': 7.2, 'end': 8.8},
+    vo=[(0.3, 1.98, 'hamoudi', 'l1', 'ماما وگفي! بس جولة وحدة!', ['وگفي!', 'وحدة!']),
+        (2.45, 0.68, 'mama', 'l2', 'تعال هنا!', ['هنا!'])],
+    hook='روب رن.. بس ماما تلاحگك 🩴', hookOut=2.2,
+    pops=[{'at': 3.45, 'dur': 0.9, 'text': 'ماما باركور 😳', 'y': 520, 'col': '#FFD23A', 'size': 100},
+          {'at': 6.45, 'dur': 0.9, 'text': 'انلزم 💀', 'y': 520, 'col': '#FFFFFF', 'size': 120}],
+    flashes=[{'at': 6.4, 'dur': 0.12, 'a': 0.4, 'col': '255,255,255'}],
+    endq=['أمك تلحگك لو لا؟', 'اكتبها 👇'], markers=['flip', 'catch'], genre='edm', bpm=132,
+    sound='a running EDM beat; whoosh + hit on the triple flip; a falling whistle over the lava; a hard catch slam and a sad bwomp.',
+    bed=[[0, 3.3], [3.6, 5.1], [7.3, 8.75]],
+    sfx="""
+add(fx, I.thwack(), ev.flip, 0.7); add(fx, I.subBoom(0.5, 80, 30), ev.flip, 0.5); add(fx, I.noiseSweep(0.9, 300, 3200, { q: 1.2, pink: true, shape: (x) => Math.sin(Math.PI * x) }), ev.flip + 0.05, 0.3);
+add(fx, I.thud(80, 0.12, 2), ev.land, 0.5);
+add(fx, I.whistle(1.1), ev.fall, 0.3); add(fx, I.subBoom(1.0, 50, 30), ev.fall + 0.2, 0.25);
+add(fx, I.thwack(), ev.catch, 0.8); add(fx, I.subBoom(0.6, 75, 28), ev.catch, 0.6);
+add(fx, I.bwomp(), ev.safe + 0.15, 0.45);
+""")
+
+SPECS['cold'] = dict(
+    title='البرد', ev={'dress': 1.7, 'stuck': 4.4, 'tip': 6.8, 'land': 8.6, 'end': 9.6},
+    vo=[(0.2, 1.36, 'mama', 'l1', 'البس يمّه، برد اليوم!', ['برد']),
+        (4.35, 2.19, 'hamoudi', 'l2', 'ماما... ما أگدر أتحرك!', ['أتحرك!'])],
+    hook='ماما لبستني 7 بلوزات 🥶', hookOut=1.6,
+    pops=[{'at': 1.7 + i * 0.36, 'dur': 0.33, 'text': f'🧥 x{i + 1}', 'y': 520, 'col': '#FFFFFF', 'size': 90 + i * 8} for i in range(7)] +
+         [{'at': 8.65, 'dur': 0.9, 'text': 'صرت كرة ⚽💀', 'y': 520, 'col': '#FFD23A', 'size': 110}],
+    flashes=[{'at': 8.6, 'dur': 0.12, 'a': 0.4, 'col': '255,255,255'}],
+    endq=['أمك تلبسك هيچ بالشتا؟', 'اكتب كم بلوزة 👇'], markers=['dress', 'land'], genre='lofi',
+    sound='a sleepy winter lofi; a puffy pop that climbs in pitch with every sweater; bumps down every stair; a heavy thud at the bottom.',
+    bed=[[0, 1.6], [8.7, 9.55]],
+    sfx="""
+for (let i = 0; i < 7; i++) { add(fx, I.pop(900 + i * 220, i), ev.dress + i * 0.36, 0.45); add(fx, I.paperFwip(0.8 + i * 0.1, i), ev.dress + i * 0.36 + 0.02, 0.2); }
+add(fx, I.thwack(), ev.dress, 0.5);
+add(fx, I.noiseSweep(0.4, 1500, 300, { q: 1, pink: true, shape: (x) => Math.sin(Math.PI * x) }), ev.tip, 0.25);
+for (let i = 0; i < 9; i++) add(fx, I.thud(70 + (i % 3) * 10, 0.1, i), ev.tip + 0.25 + i * 0.17, 0.4);
+add(fx, I.thwack(), ev.land, 0.7); add(fx, I.subBoom(0.6, 70, 28), ev.land, 0.6); add(fx, I.boing(), ev.land + 0.2, 0.3);
+""")
+
+SPECS['aunt'] = dict(
+    title='الخالة', ev={'aunt': 1.0, 'hello': 2.1, 'hug': 4.0, 'kiss': 4.4, 'pinch': 6.8, 'drop': 8.0, 'end': 9.2},
+    vo=[(0.2, 1.64, 'mama', 'l1', 'حمودي، سلّم على خالتك!', ['خالتك!']),
+        (2.15, 1.74, 'aunt', 'l2', 'يا عيني! شكد كبرت!', ['كبرت!'])],
+    hook='زيارة الخالة العراقية 💋', hookOut=2.0,
+    pops=[{'at': 6.2, 'dur': 0.6, 'text': '💋 x10', 'y': 520, 'col': '#FF4F9A', 'size': 120},
+          {'at': 8.05, 'dur': 1.0, 'text': 'K.O 💀', 'y': 520, 'col': '#FFFFFF', 'size': 130}],
+    flashes=[{'at': 8.5, 'dur': 0.12, 'a': 0.35, 'col': '255,120,180'}],
+    endq=['خالتك هم تسويها؟', 'تاگ خالتك 👇'], markers=['hug', 'drop'], genre='desi', chords='major',
+    sound='a sweet family tune; a crushing hug squeeze; ten smacking kiss pops; a stretchy boing for the pinch; a knock-out thud.',
+    bed=[[0, 3.9], [8.6, 9.15]],
+    sfx="""
+for (let i = 0; i < 4; i++) add(fx, I.woodTick(1 + i * 0.1), ev.aunt + i * 0.25, 0.15);
+add(fx, I.thwack(), ev.hug, 0.6); add(fx, I.subBoom(0.4, 80, 30), ev.hug, 0.5);
+for (let i = 0; i < 10; i++) add(fx, I.pop(2400 + (i % 3) * 300, i), ev.kiss + i * 0.24, 0.4);
+add(fx, I.boing(), ev.pinch, 0.45); add(fx, I.boing(), ev.pinch + 0.5, 0.35);
+add(fx, I.thwack(), ev.drop, 0.6); add(fx, I.thud(60, 0.2, 4), ev.drop + 0.5, 0.6); add(fx, I.subBoom(0.5, 70, 28), ev.drop + 0.5, 0.5);
+for (let i = 0; i < 3; i++) add(fx, I.ting(m('C7') + i * 4, { gap: 0.03 }), ev.drop + 0.8 + i * 0.12, 0.1);
 """)

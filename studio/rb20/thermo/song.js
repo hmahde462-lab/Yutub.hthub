@@ -14,7 +14,8 @@ const add = (b, s, at, g, pan = 0) => { if (s && s.L) b.addStereo(s.L, s.R, at, 
 const { chordAt } = makeChords(clock, { Am: { notes: ['C4', 'E4', 'A4'], bass: 'A1' }, F: { notes: ['C4', 'F4', 'A4'], bass: 'F1' }, C: { notes: ['E4', 'G4', 'C5'], bass: 'C2' }, G: { notes: ['D4', 'G4', 'B4'], bass: 'G1' } }, [[0, 0, 4, 'Am'], [1, 0, 4, 'F'], [2, 0, 4, 'C'], [3, 0, 4, 'G'], [4, 0, 4, 'Am'], [5, 0, 4, 'F'], [6, 0, 4, 'C'], [7, 0, 4, 'G']]);
 Genre.play('lofi', { clock, from: 0, to: 3.85, chordAt, buses: { drums, bass, pad, keys }, gain: 0.42 });
 Genre.play('lofi', { clock, from: 8.7, to: 9.55, chordAt, buses: { drums, bass, pad, keys }, gain: 0.42 });
-for (let i = 0; i < 4; i++) add(fx, I.pizz(m(['E4', 'G4', 'A4', 'B4'][i] ) + 12), ev.heat + 0.05 + i * 0.25, 0.25);
+add(fx, I.thwack(), ev.heat, 0.6); add(fx, I.subBoom(0.5, 80, 30), ev.heat, 0.5);
+for (let i = 0; i < 4; i++) add(fx, I.pizz(m(['E4', 'G4', 'A4', 'B4'][i]) + 12), ev.heat + 0.3 + i * 0.2, 0.2);
 for (let i = 0; i < 6; i++) add(fx, I.pizz(m(['A3', 'C4', 'E4', 'A4', 'C5', 'E5'][i])), ev.heat + 1.1 + i * 0.12, 0.22);
 add(fx, I.noiseSweep(2.4, 300, 3200, { q: 2, pink: false, shape: (x) => x * x }), ev.heat, 0.12);
 add(fx, I.pop(1800), ev.grin, 0.25); add(fx, I.woodTick(1), ev.back, 0.3);
