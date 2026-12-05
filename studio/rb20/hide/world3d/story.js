@@ -33,9 +33,9 @@ window.renderAt = (t) => {
   // Mama: comes in with the remote → fan on → reads the card
   MAMA.root.visible = t >= T.mama; const mk = ease(clamp((t - T.mama) / 0.7));
   place(MAMA, -6.0 + mk * 5.0, 0, 1.5, Math.PI / 2); pose(MAMA, mk < 1 ? { walk: 1, ph: t * 9 } : {});
-  MAMA.aR.rotation.x = t >= T.on - 0.1 && t < T.fly ? -1.6 : t >= T.land ? -1.4 : -0.2; MAMA.aL.rotation.x = t >= T.land ? -1.4 : -0.2;
+  MAMA.aR.rotation.x = t >= T.on && t < T.fly ? -1.6 : t >= T.land ? -1.4 : -0.2; MAMA.aL.rotation.x = t >= T.land ? -1.4 : -0.2;
   MAMA.face(t < T.fly ? 'mamaKind' : t < T.land ? 'mamaShock' : 'mamaRage'); MAMA.tag.visible = t > T.mama + 0.2 && t < T.on;
-  REMOTE.visible = t >= T.mama && t < T.land; if (REMOTE.visible) { const hp = new THREE.Vector3(); MAMA.aR.getWorldPosition(hp); const up = t >= T.on - 0.1 && t < T.fly; REMOTE.position.set(hp.x + (up ? 1.9 : 0.1), hp.y + (up ? 0 : -1.9), hp.z); }
+  REMOTE.visible = t >= T.mama && t < T.land; if (REMOTE.visible) { const hp = new THREE.Vector3(); MAMA.aR.getWorldPosition(hp); const up = t >= T.on && t < T.fly; REMOTE.position.set(hp.x + (up ? 1.9 : 0.1), hp.y + (up ? 0 : -1.9), hp.z); }
   cams(t, [
     { t: [0, T.hide], p: [2.6, 5.0, 4.0], p2: [2.8, 5.2, 3.6], l: [4.8, 7.4, -2.2], fov: 56 },                              // "nobody will find it here."
     { t: [T.hide, T.mama], p: [-3.2, 6.0, 3.6], p2: [-3.4, 5.9, 3.2], l: [-8.0, 4.6, -1.0], fov: 50 },                        // innocent

@@ -340,11 +340,11 @@ SPECS['newyear'] = dict(
     bed=[[0, 2.9], [3.1, 3.95]],
     sfx="""
 add(fx, I.noiseSweep(0.5, 500, 4000, { q: 1.4, pink: true, shape: (x) => x }), ev.light, 0.15);
-add(fx, I.whistle(0.8), ev.launch, 0.3);
-add(fx, I.thwack(), ev.burst, 0.7); add(fx, I.subBoom(0.6, 70, 28), ev.burst, 0.6);
+add(fx, I.whistle(0.6), ev.launch, 0.25);
+add(fx, I.thwack(), ev.burst, 0.9);
 for (let i = 0; i < 12; i++) add(fx, I.pop(2600 + (i % 4) * 400, i), ev.burst + 0.1 + i * 0.06, 0.18);
-add(fx, I.whistle(1.1), ev.rocket2 + 0.05, 0.3);
-add(fx, I.thwack(), ev.crash, 0.9); add(fx, I.subBoom(0.8, 55, 25), ev.crash, 0.7); add(fx, I.bwomp(), ev.crash + 0.35, 0.35);
+add(fx, I.whistle(0.9), ev.rocket2 + 0.05, 0.25);
+add(fx, I.thwack(), ev.crash, 0.9); add(fx, I.bwomp(), ev.crash + 0.35, 0.35);
 add(fx, I.thud(80, 0.12, 3), ev.mama + 0.3, 0.4);
 """)
 
@@ -363,7 +363,7 @@ SPECS['suhoor'] = dict(
     sfx="""
 for (let i = 0; i < 3; i++) add(fx, I.noiseSweep(0.6, 200, 500, { q: 1, pink: true, shape: (x) => Math.sin(Math.PI * x) }), ev.sleep + i * 0.9, 0.12);
 add(fx, I.thwack(), ev.lapse, 0.5); add(fx, I.subBoom(0.4, 85, 30), ev.lapse, 0.4);
-for (let tt = ev.lapse + 0.15, g = 0.3; tt < ev.up - 0.1; tt += g, g = Math.max(0.07, g * 0.9)) add(fx, I.woodTick(1.3), tt, 0.2);
+for (let tt = ev.lapse + 0.15, g = 0.3; tt < ev.up - 0.35; tt += g, g = Math.max(0.07, g * 0.9)) add(fx, I.woodTick(1.3), tt, 0.2);
 add(fx, I.thwack(), ev.up, 0.7); add(fx, I.subBoom(0.5, 75, 28), ev.up, 0.5);
 for (let i = 0; i < 4; i++) add(fx, I.ting(m('A6'), { gap: 0.02 }), ev.up + 0.05 + i * 0.1, 0.12);
 add(fx, I.subBoom(0.9, 45, 25), ev.answer + 0.95, 0.5);
@@ -374,7 +374,7 @@ SPECS['hide'] = dict(
     vo=[(0.3, 1.80, 'hamoudi', 'l1', 'هنا محد يلگاها.', ['محد']),
         (6.3, 2.48, 'mama', 'l2', 'حمودي... ليش الشهادة بالمروحة؟', ['بالمروحة؟'])],
     hook='خبيت الشهادة بمكان محد يلگاه 🤫', hookOut=1.9,
-    pops=[{'at': 4.05, 'dur': 0.9, 'text': 'شغلت المروحة 😨', 'y': 520, 'col': '#FFFFFF', 'size': 100},
+    pops=[{'at': 4.0, 'dur': 0.9, 'text': 'شغلت المروحة 😨', 'y': 520, 'col': '#FFFFFF', 'size': 100},
           {'at': 6.05, 'dur': 0.8, 'text': '3/10 ❌', 'y': 520, 'col': '#FF4A4A', 'size': 120}],
     flashes=[{'at': 6.0, 'dur': 0.12, 'a': 0.35, 'col': '255,255,255'}],
     endq=['وين تخبي الشهادة؟', 'اكتب مخبأك 👇'], markers=['on', 'land'], genre='chiptune',
@@ -402,7 +402,7 @@ SPECS['valentine'] = dict(
     sfx="""
 add(fx, I.thwack(), ev.give, 0.45); add(fx, I.subBoom(0.3, 90, 30), ev.give, 0.35);
 for (let i = 0; i < 5; i++) add(fx, I.ting(m('E6') + i * 3, { gap: 0.03 }), ev.give + 0.08 + i * 0.08, 0.15);
-for (let i = 0; i < 6; i++) add(fx, I.heartbeat(), ev.look + i * 0.26, 0.25 + i * 0.04);
+for (let i = 0; i < 5; i++) add(fx, I.heartbeat(), ev.look + i * 0.26, 0.25 + i * 0.04);
 add(fx, I.thwack(), ev.reveal, 0.8); add(fx, I.subBoom(0.6, 70, 28), ev.reveal, 0.6);
 for (let i = 0; i < 6; i++) add(fx, I.ting(m('C7') + (i % 3) * 5, { gap: 0.02 }), ev.reveal + 0.05 + i * 0.05, 0.12);
 add(fx, I.thud(70, 0.15, 4), ev.rage, 0.5); add(fx, I.bwomp(), ev.rage + 0.3, 0.35);

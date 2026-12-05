@@ -16,7 +16,7 @@ Genre.play('desi', { clock, from: 0, to: 1.95, chordAt, buses: { drums, bass, pa
 Genre.play('desi', { clock, from: 2.15, to: 2.55, chordAt, buses: { drums, bass, pad, keys }, gain: 0.42 });
 add(fx, I.thwack(), ev.give, 0.45); add(fx, I.subBoom(0.3, 90, 30), ev.give, 0.35);
 for (let i = 0; i < 5; i++) add(fx, I.ting(m('E6') + i * 3, { gap: 0.03 }), ev.give + 0.08 + i * 0.08, 0.15);
-for (let i = 0; i < 6; i++) add(fx, I.heartbeat(), ev.look + i * 0.26, 0.25 + i * 0.04);
+for (let i = 0; i < 5; i++) add(fx, I.heartbeat(), ev.look + i * 0.26, 0.25 + i * 0.04);
 add(fx, I.thwack(), ev.reveal, 0.8); add(fx, I.subBoom(0.6, 70, 28), ev.reveal, 0.6);
 for (let i = 0; i < 6; i++) add(fx, I.ting(m('C7') + (i % 3) * 5, { gap: 0.02 }), ev.reveal + 0.05 + i * 0.05, 0.12);
 add(fx, I.thud(70, 0.15, 4), ev.rage, 0.5); add(fx, I.bwomp(), ev.rage + 0.3, 0.35);

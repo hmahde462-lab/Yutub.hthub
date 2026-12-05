@@ -10,7 +10,7 @@
   const DURATION = 9.9;
   const ev = {"climb": 0.2, "hide": 1.8, "mama": 3.2, "on": 4.0, "fly": 5.0, "land": 6.0, "end": 9.0};
   const vo = [{"at": 0.3, "dur": 1.8, "who": "hamoudi", "file": "audio/l1.wav", "text": "هنا محد يلگاها.", "hi": ["محد"]}, {"at": 6.3, "dur": 2.48, "who": "mama", "file": "audio/l2.wav", "text": "حمودي... ليش الشهادة بالمروحة؟", "hi": ["بالمروحة؟"]}];
-  const cfg = {"frames": 270, "knots": [[0, 0], [9.0, 9.0]], "hook": "خبيت الشهادة بمكان محد يلگاه 🤫", "hookOut": 1.9, "pops": [{"at": 4.05, "dur": 0.9, "text": "شغلت المروحة 😨", "y": 520, "col": "#FFFFFF", "size": 100}, {"at": 6.05, "dur": 0.8, "text": "3/10 ❌", "y": 520, "col": "#FF4A4A", "size": 120}], "flashes": [{"at": 6.0, "dur": 0.12, "a": 0.35, "col": "255,255,255"}], "end": ["وين تخبي الشهادة؟", "اكتب مخبأك 👇"]};
+  const cfg = {"frames": 270, "knots": [[0, 0], [9.0, 9.0]], "hook": "خبيت الشهادة بمكان محد يلگاه 🤫", "hookOut": 1.9, "pops": [{"at": 4.0, "dur": 0.9, "text": "شغلت المروحة 😨", "y": 520, "col": "#FFFFFF", "size": 100}, {"at": 6.05, "dur": 0.8, "text": "3/10 ❌", "y": 520, "col": "#FF4A4A", "size": 120}], "flashes": [{"at": 6.0, "dur": 0.12, "a": 0.35, "col": "255,255,255"}], "end": ["وين تخبي الشهادة؟", "اكتب مخبأك 👇"]};
   const markers = {"on": {"t": 4.0, "sync": "av"}, "land": {"t": 6.0, "sync": "av"}, "end": 9.0};
   const SCORE = { FPS, FORMAT, STYLE, W, H, SAFE, DURATION, clock, T, BEAT, m, ev, vo, cfg, markers };
   if (node) module.exports = SCORE; else globalThis.SCORE = SCORE;

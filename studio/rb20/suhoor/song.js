@@ -16,7 +16,7 @@ Genre.play('lofi', { clock, from: 0, to: 2.3, chordAt, buses: { drums, bass, pad
 Genre.play('lofi', { clock, from: 2.5, to: 5.5, chordAt, buses: { drums, bass, pad, keys }, gain: 0.36 });
 for (let i = 0; i < 3; i++) add(fx, I.noiseSweep(0.6, 200, 500, { q: 1, pink: true, shape: (x) => Math.sin(Math.PI * x) }), ev.sleep + i * 0.9, 0.12);
 add(fx, I.thwack(), ev.lapse, 0.5); add(fx, I.subBoom(0.4, 85, 30), ev.lapse, 0.4);
-for (let tt = ev.lapse + 0.15, g = 0.3; tt < ev.up - 0.1; tt += g, g = Math.max(0.07, g * 0.9)) add(fx, I.woodTick(1.3), tt, 0.2);
+for (let tt = ev.lapse + 0.15, g = 0.3; tt < ev.up - 0.35; tt += g, g = Math.max(0.07, g * 0.9)) add(fx, I.woodTick(1.3), tt, 0.2);
 add(fx, I.thwack(), ev.up, 0.7); add(fx, I.subBoom(0.5, 75, 28), ev.up, 0.5);
 for (let i = 0; i < 4; i++) add(fx, I.ting(m('A6'), { gap: 0.02 }), ev.up + 0.05 + i * 0.1, 0.12);
 add(fx, I.subBoom(0.9, 45, 25), ev.answer + 0.95, 0.5);

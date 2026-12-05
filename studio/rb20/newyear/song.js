@@ -15,11 +15,11 @@ const { chordAt } = makeChords(clock, { C: { notes: ['E4', 'G4', 'C5'], bass: 'C
 Genre.play('edm', { clock, from: 0, to: 2.9, chordAt, buses: { drums, bass, pad, keys }, gain: 0.42 });
 Genre.play('edm', { clock, from: 3.1, to: 3.95, chordAt, buses: { drums, bass, pad, keys }, gain: 0.42 });
 add(fx, I.noiseSweep(0.5, 500, 4000, { q: 1.4, pink: true, shape: (x) => x }), ev.light, 0.15);
-add(fx, I.whistle(0.8), ev.launch, 0.3);
-add(fx, I.thwack(), ev.burst, 0.7); add(fx, I.subBoom(0.6, 70, 28), ev.burst, 0.6);
+add(fx, I.whistle(0.6), ev.launch, 0.25);
+add(fx, I.thwack(), ev.burst, 0.9);
 for (let i = 0; i < 12; i++) add(fx, I.pop(2600 + (i % 4) * 400, i), ev.burst + 0.1 + i * 0.06, 0.18);
-add(fx, I.whistle(1.1), ev.rocket2 + 0.05, 0.3);
-add(fx, I.thwack(), ev.crash, 0.9); add(fx, I.subBoom(0.8, 55, 25), ev.crash, 0.7); add(fx, I.bwomp(), ev.crash + 0.35, 0.35);
+add(fx, I.whistle(0.9), ev.rocket2 + 0.05, 0.25);
+add(fx, I.thwack(), ev.crash, 0.9); add(fx, I.bwomp(), ev.crash + 0.35, 0.35);
 add(fx, I.thud(80, 0.12, 3), ev.mama + 0.3, 0.4);
 for (const l of sc.vo) { const b = MIX.loadAudio(path.join(__dirname, l.file), { at: l.at, length: DURATION }); for (let i = 0; i < N; i++) { voice.L[i] += b.L[i] || 0; voice.R[i] += b.R[i] || 0; } }
 MIX.duck([drums, bass, pad, keys], voice, { depth: 0.6 });
