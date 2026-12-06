@@ -60,5 +60,67 @@
     "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Sonnenaufgang_--_2015_--_4952.jpg/1920px-D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Sonnenaufgang_--_2015_--_4952.jpg"
    ]
   }
+ ],
+ "2": [
+  {
+   "title": "File:Porto_Covo_July_2011-6.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Porto_Covo_July_2011-6.jpg/1920px-Porto_Covo_July_2011-6.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "",
+   "page": "https://commons.wikimedia.org/wiki/File%3APorto_Covo_July_2011-6.jpg",
+   "q": "ocean waves",
+   "file": "0.jpg",
+   "alts": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Waves_of_Luputhana_11.jpg/1920px-Waves_of_Luputhana_11.jpg"
+   ]
+  },
+  {
+   "title": "File:Smoke_Shrouds_the_Sawtooth_Range_and_Salmon_River_Mountains_(MODIS_2022-09-12).jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Smoke_Shrouds_the_Sawtooth_Range_and_Salmon_River_Mountains_%28MODIS_2022-09-12%29.jpg/1920px-Smoke_Shrouds_the_Sawtooth_Range_and_Salmon_River_Mountains_%28MODIS_2022-09-12%29.jpg",
+   "lic": "Public domain",
+   "artist": "",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASmoke_Shrouds_the_Sawtooth_Range_and_Salmon_River_Mountains_%28MODIS_2022-09-12%29.jpg",
+   "q": "river mountains",
+   "file": "1.jpg",
+   "alts": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/2015-11-03_11_08_37_View_south_across_Las_Vegas_Bay_on_Lake_Mead%2C_Nevada_from_an_airplane.jpg/1920px-2015-11-03_11_08_37_View_south_across_Las_Vegas_Bay_on_Lake_Mead%2C_Nevada_from_an_airplane.jpg"
+   ]
+  },
+  {
+   "title": "File:Dead_Sea_salt_crystals.jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Dead_Sea_salt_crystals.jpg/1920px-Dead_Sea_salt_crystals.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADead_Sea_salt_crystals.jpg",
+   "q": "sea salt crystals",
+   "file": "2.jpg",
+   "alts": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Salt_crystals%2C_Dead_Sea..jpg/1280px-Salt_crystals%2C_Dead_Sea..jpg"
+   ]
+  },
+  {
+   "title": "File:Marakkanam_Salt_Pans.JPG",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Marakkanam_Salt_Pans.JPG/1920px-Marakkanam_Salt_Pans.JPG",
+   "lic": "CC BY 3.0",
+   "artist": "",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMarakkanam_Salt_Pans.JPG",
+   "q": "salt evaporation pond",
+   "file": "3.jpg",
+   "alts": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Salt_pans_at_%C5%BBonqor_Point_06.jpg/1920px-Salt_pans_at_%C5%BBonqor_Point_06.jpg"
+   ]
+  },
+  {
+   "title": "File:Dead_Sea_salt_formation_(Aerial_view,_2007).jpg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Dead_Sea_salt_formation_%28Aerial_view%2C_2007%29.jpg/1920px-Dead_Sea_salt_formation_%28Aerial_view%2C_2007%29.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADead_Sea_salt_formation_%28Aerial_view%2C_2007%29.jpg",
+   "q": "Dead Sea salt",
+   "file": "4.jpg",
+   "alts": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/%D7%A2%D7%A5_%D7%A2%D7%9C_%D7%90%D7%99_%D7%9E%D7%9C%D7%97_%D7%91%D7%90%D7%9E%D7%A6%D7%A2_%D7%99%D7%9D_%D7%94%D7%9E%D7%9C%D7%97.jpg/1920px-%D7%A2%D7%A5_%D7%A2%D7%9C_%D7%90%D7%99_%D7%9E%D7%9C%D7%97_%D7%91%D7%90%D7%9E%D7%A6%D7%A2_%D7%99%D7%9D_%D7%94%D7%9E%D7%9C%D7%97.jpg"
+   ]
+  }
  ]
 }
