@@ -1,0 +1,30 @@
+// THE SOUND: a boom-bap beat that dies with the power; dark hum and footsteps; a low drone under the look; the generator roars back to life.
+const path = require('path');
+const { SR, Bus, reverb } = require('./engine/audio/dsp');
+const I = require('./engine/audio/instruments');
+const MIX = require('./engine/audio/mix');
+const Genre = require('./engine/audio/genres');
+const sc = require('./score');
+const { DURATION, m, ev, clock } = sc;
+const { makeChords } = require('./engine/music');
+const N = Math.ceil(DURATION * SR);
+const bus = () => new Bus(N);
+const drums = bus(), bass = bus(), pad = bus(), keys = bus(), fx = bus(), verb = bus(), voice = bus();
+const add = (b, s, at, g, pan = 0) => { if (s && s.L) b.addStereo(s.L, s.R, at, g); else b.addMono(s, at, g, pan); };
+const { chordAt } = makeChords(clock, { Am: { notes: ['C4', 'E4', 'A4'], bass: 'A1' }, F: { notes: ['C4', 'F4', 'A4'], bass: 'F1' }, C: { notes: ['E4', 'G4', 'C5'], bass: 'C2' }, G: { notes: ['D4', 'G4', 'B4'], bass: 'G1' } }, [[0, 0, 4, 'Am'], [1, 0, 4, 'F'], [2, 0, 4, 'C'], [3, 0, 4, 'G'], [4, 0, 4, 'Am'], [5, 0, 4, 'F'], [6, 0, 4, 'C'], [7, 0, 4, 'G']]);
+Genre.play('boombap', { clock, from: 0, to: 0.95, chordAt, buses: { drums, bass, pad, keys }, gain: 0.42 });
+Genre.play('boombap', { clock, from: 6.7, to: 8.55, chordAt, buses: { drums, bass, pad, keys }, gain: 0.42 });
+add(fx, I.thwack(), ev.cut, 0.7); add(fx, I.subBoom(0.6, 60, 25), ev.cut, 0.6); add(fx, I.bwomp(), ev.cut + 0.2, 0.35);
+for (let i = 0; i < 7; i++) add(fx, I.thud(90, 0.07, i), ev.out + 0.15 + i * 0.28, 0.25);
+add(fx, I.subBoom(1.3, 45, 30), ev.stare, 0.35);
+for (let i = 0; i < 4; i++) add(fx, I.noiseSweep(0.18, 200, 1200, { q: 1, pink: true, shape: (x) => Math.sin(Math.PI * x) }), ev.pull + i * 0.14, 0.25);
+add(fx, I.thwack(), ev.start, 0.8); add(fx, I.subBoom(0.7, 55, 25), ev.start, 0.6);
+for (let tt = ev.start + 0.1; tt < ev.end; tt += 0.06) add(fx, I.thud(55, 0.05, tt * 10), tt, 0.12);
+for (const l of sc.vo) { const b = MIX.loadAudio(path.join(__dirname, l.file), { at: l.at, length: DURATION }); for (let i = 0; i < N; i++) { voice.L[i] += b.L[i] || 0; voice.R[i] += b.R[i] || 0; } }
+MIX.duck([drums, bass, pad, keys], voice, { depth: 0.6 });
+const room = reverb(verb, { room: 0.4, damp: 0.5 });
+const mix = MIX.mixdown({ drums, bass, pad, keys, fx, voice, verb: room }, { drums: 0.8, bass: 0.7, pad: 0.8, keys: 0.9, fx: 1, voice: 1.45, verb: 0.3 }, { stemDir: null });
+MIX.highpass(mix, 28); MIX.fadeOut(mix, DURATION - 0.35, DURATION);
+const res = MIX.master(mix, 0.8, undefined, { lufs: -14 });
+MIX.writeWav(path.join(__dirname, 'out', 'music.wav'), mix);
+console.log(`out/music.wav  ${DURATION.toFixed(1)}s  ${res.lufs.toFixed(1)} LUFS`);

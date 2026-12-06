@@ -133,3 +133,33 @@ Higgsfield credits = 0, so no AI image-to-3D. Options offered: buy credits / buy
 - ريلز القرآن (شهر): 30 ريل `videos/quran/month/qr-NN.mp4` (كود studio/quran-reels/build.py، reels.json، خط AmiriQuran، نص عثماني من npm quran-json). مجدولة يومياً 21:00 بغداد 16/11 → 15/12 على @7ll.ajr. postIds بـ studio/quran-reels/posts.txt.
 - افكار غريبة (شهر): 60 شورت. خطة `studio/afkar_month_plan.json` (خدعة 16:00 + أسئلة دول 20:00 بغداد، 16/11→15/12). فيديوهات `videos/afkar/illusions/ilNN.mp4` (أجزاء 7-36) و`videos/afkar/countries/kNN.mp4`. كل الـ60 مجدولة (16/11→15/12) — بـ studio/afkar_posts.txt.
 - ملاحظة: نداءات vidIQ المتوازية الكثيرة تسبب restart للجلسة → سوّها 1-4 بالمرة.
+
+## حمودي وماما: الستايل القديم المطوّر (01/12/2026)
+- عينة كلاش رويال (13.6 ثانية): `videos/hamoudi/hamoudi-clash-sample.mp4`، والكود `studio/hamoudi-clash/` (محرك animation-studio).
+- إضاءة وظلال وتوهج، 7 لقطات بزوايا مختلفة، وكارت Knight حقيقي من RoyaleAPI على GitHub raw.
+- أصوات ElevenLabs عبر Flows: Osama لحمودي، وLeen لماما. الـ API يرجّع 402 لهالأصوات.
+- السكل الثابت: `.claude/skills/hamoudi-mama/SKILL.md`، يشرح طريقة صنع أي حلقة جديدة.
+- سكلات studio صار لها روابط على مستوى الريبو: `.claude/skills/`.
+- animation-studio بلگن على مستوى الحساب، فهو موجود بكل جلسة أصلاً.
+
+## حمودي وماما الجزء 2: ماينكرافت والكهرباء الوطنية (01/12/2026)
+- `videos/hamoudi/hamoudi-minecraft-part2.mp4` (14.2 ثانية)، والكود `studio/hamoudi-minecraft/`.
+- رؤوس واقعية (Canva generate-image، كروما كي) على أجسام كارتون، وملفات ماينكرافت الحقيقية من GitHub raw.
+- الصوت: ElevenLabs (باقي ~300 كريدت لحد التجديد الشهري).
+- كروما كي: alpha = clip(1-((g-max(r,b))-18)/40)، والأخضر g=min(g,max(r,b)*1.02)، وقص 8px من فوق.
+- مسموح بالبيئة: media.canva.com و export-download.canva.com.
+
+## حمودي وماما الجزء 3: ببجي + قطع النت عالوزاري (01/12/2026)
+- `videos/hamoudi/hamoudi-pubg-part3.mp4` (15 ثانية)، والكود `studio/hamoudi-pubg/`. صور ببجي الرسمية من pubg/api-assets.
+- ElevenLabs باقي ~290 كريدت لحد التجديد الشهري (يكفي حلقة وحدة تقريباً).
+
+## حمودي وماما الجزء 4 (فيفا) و5 (GTA 6) (01/12/2026)
+- `videos/hamoudi/hamoudi-fifa-part4-2k.mp4` و`videos/hamoudi/hamoudi-gta6-part5-2k.mp4` (2K). الكود: `studio/hamoudi-fifa/` و`studio/hamoudi-gta6/`.
+- صور رسمية: FC 26 من drop-assets.ea.com، وGTA VI من www.rockstargames.com/VI (`/VI/_next/static/media/*.jpg` بدقة 4K). المضيفين مسموحين بالبيئة.
+- Kling: المفتاح محفوظ كـ Network secret (api-singapore.klingai.com) واشتغل، بس رصيد الـ API صفر ("Account balance not enough"). سكربت التوليد بـ scratchpad: OpenMontage KlingOfficialVideo، image_to_video kling-v3 pro، وصور البداية على خلفية خضرة بـ `studio/hamoudi-gta6/assets/start/`.
+- OpenMontage منزّل محلياً بـ `studio/openmontage/` (gitignored). مكتباته من cdn.jsdelivr.net محجوبة، فنزّلتها بـ npm pack.
+
+## Prompt pack (Dec 2026)
+- 10 YouTube growth prompts from the user's screenshots saved in `docs/youtube-growth-prompts.md` (niche score, brand
+  brief, channel DNA, keywords, 30-day calendar, CTR titles, thumbnail brief, 60 s hook, full script, growth roadmap).
+- Applied to حمودي وماما as the "Packaging + retention" section in `.claude/skills/hamoudi-mama/SKILL.md`.

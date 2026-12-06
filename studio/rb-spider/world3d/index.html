@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<script type="module">
+// "Hamoudi thinks he's Spider-Man" — Baghdad rooftops, Mama's slipper, the neighbour's water tank. renderAt(t), t in [0, 8.6].
+import { THREE, scene, composer, renderer, part, noiseTex, avatar, pose, place, lookCam, clamp, ease, hsh, cubeBurst } from './rbx.js';
+
+renderer.toneMappingExposure = 1.05;
+scene.background = new THREE.Color(0x86C5FF);
+scene.fog = new THREE.Fog(0xCFE8FF, 60, 200);
+scene.add(new THREE.HemisphereLight(0xFFF1D8, 0x6B5A48, 1.3));
+const sun = new THREE.DirectionalLight(0xFFF1D6, 2.5); sun.position.set(-30, 70, 30); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -40, right: 40, top: 40, bottom: -40, near: 1, far: 200 }); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.03; scene.add(sun, sun.target);
+
+const RY = 10; // roof height
+const brick = noiseTex('#D8C4A0', ['#CBB590', '#E3D3B5', '#BFA27A'], 400, 4); brick.repeat.set(3, 2);
+// two houses with a gap (x 0..6) and an alley far below
+part(16, RY, 16, '#D8C4A0', { x: -8, y: RY / 2, z: -2, map: brick, r: 0 }); part(16, RY, 16, '#C9B08E', { x: 14, y: RY / 2, z: -2, map: brick, r: 0 });
+part(6, 0.5, 30, '#3A3A40', { x: 3, y: -0.25, z: -2, studs: false, r: 0 });
+for (const [x, w] of [[-8, 16], [14, 16]]) { part(w, 1.2, 0.5, '#BFA27A', { x, y: RY + 0.6, z: 5.8, studs: false }); part(w, 1.2, 0.5, '#BFA27A', { x, y: RY + 0.6, z: -9.8, studs: false }); }
+part(0.5, 1.2, 16, '#BFA27A', { x: -15.8, y: RY + 0.6, z: -2, studs: false }); part(0.5, 1.2, 16, '#BFA27A', { x: 21.8, y: RY + 0.6, z: -2, studs: false });
+// city around
+for (let i = 0; i < 22; i++) { const h = 6 + hsh(i) * 14; part(8, h, 8, ['#D8C4A0', '#E3D3B5', '#C9B08E', '#BFA27A'][i % 4], { x: -60 + (i % 11) * 12, y: h / 2, z: -30 - Math.floor(i / 11) * 14, studs: false }); }
+// Hamoudi's roof: stair hut with a door, satellite dish, laundry line
+part(5, 4, 4, '#C9B08E', { x: -11, y: RY + 2, z: -6, map: brick, r: 0 }); const door = new THREE.Group(); door.position.set(-9.6, RY, -3.95); scene.add(door); part(2.4, 3.2, 0.2, '#6B4226', { x: -1.2, y: 1.6, z: 0, studs: false, parent: door });
+const dish = new THREE.Mesh(new THREE.SphereGeometry(1.2, 20, 10, 0, Math.PI * 2, 0, Math.PI / 3), new THREE.MeshStandardMaterial({ color: 0xF0F0F0, side: THREE.DoubleSide })); dish.position.set(-4, RY + 2.2, -8); dish.rotation.x = -1.2; scene.add(dish); part(0.2, 2, 0.2, '#888', { x: -4, y: RY + 1, z: -8.4, studs: false });
+const line = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 10, 6), new THREE.MeshStandardMaterial({ color: 0x333 })); line.rotation.z = Math.PI / 2; line.position.set(-8, RY + 4, 2); scene.add(line);
+for (let i = 0; i < 5; i++) part(1.2, 1.6, 0.1, ['#E53935', '#FDD835', '#1E88E5', '#FFFFFF', '#43A047'][i], { x: -12 + i * 2, y: RY + 3.2, z: 2, studs: false });
+// neighbour roof: two water tanks (one open, full of water)
+part(3, 3.4, 3, '#1A1A1A', { x: 18, y: RY + 1.7, z: -6, studs: false });
+const TANK = { x: 10, z: -1 };
+const tank = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.2, 3.4, 28, 1, true), new THREE.MeshStandardMaterial({ color: 0x2F6FD6, roughness: 0.4, side: THREE.DoubleSide })); tank.position.set(TANK.x, RY + 1.7, TANK.z); tank.castShadow = true; scene.add(tank);
+const water = new THREE.Mesh(new THREE.CircleGeometry(2.15, 28), new THREE.MeshStandardMaterial({ color: 0x66C2FF, roughness: 0.05, metalness: 0.2, transparent: true, opacity: 0.85 })); water.rotation.x = -Math.PI / 2; water.position.set(TANK.x, RY + 3.0, TANK.z); scene.add(water);
+const lid = part(1.2, 0.2, 1.2, '#2F6FD6', { x: TANK.x + 2.6, y: RY + 0.1, z: TANK.z + 1.5, studs: false });
+
+// ---------- cast ----------
+const HAM = avatar({ kind: 'ham', shirt: '#C62828', pants: '#1E3A8A', tag: 'سبايدر_حمودي 🕷️', tagCol: '#FFFFFF' });
+HAM.face('spider'); HAM.headG.children.forEach((c) => { if (c !== HAM.headG.children[0] && !c.isGroup) c.visible = false; }); // hide the hair under the mask
+const web = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 2.2), new THREE.MeshBasicMaterial({ map: (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'); g.strokeStyle = '#111'; g.lineWidth = 3; for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; g.beginPath(); g.moveTo(64, 64); g.lineTo(64 + Math.cos(a) * 64, 64 + Math.sin(a) * 64); g.stroke(); } for (let r = 12; r < 64; r += 13) { g.beginPath(); g.arc(64, 64, r, 0, 7); g.stroke(); } const t = new THREE.CanvasTexture(c); return t; })(), transparent: true })); web.position.set(0, 3, 0.52); HAM.body.add(web);
+const MAMA = avatar({ kind: 'mama', shirt: '#1B1A22', pants: '#1B1A22', tag: 'ماما 🩴', tagCol: '#FFD23A' });
+const FLY = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.22, 1.5), new THREE.MeshStandardMaterial({ color: 0x2E74D6, emissive: 0x2E74D6, emissiveIntensity: 1.2 })); FLY.castShadow = true; scene.add(FLY);
+const TRAIL = []; for (let i = 0; i < 7; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.22, 1.5), new THREE.MeshBasicMaterial({ color: 0x6FB4FF, transparent: true, opacity: 0.25 * (1 - i / 7), blending: THREE.AdditiveBlending, depthWrite: false })); scene.add(m); TRAIL.push(m); }
+const SPLASH = cubeBurst(40, ['#9FD8FF', '#E8F6FF', '#66C2FF'], 0.35);
+const DROPS = cubeBurst(10, ['#9FD8FF'], 0.15);
+const STARS = cubeBurst(12, ['#FFE45A', '#FFFFFF'], 0.3);
+
+// ---------- timeline ----------
+const T = { jump: 1.8, mama: 2.4, release: 3.6, hit: 4.5, splash: 5.3, pop: 5.8, end: 8.6 };
+const jumpPos = (t) => { const k = clamp((t - T.jump) / (T.hit - T.jump)); return new THREE.Vector3(-1.5 + 4.5 * k, RY + Math.sin(k * Math.PI * 0.62) * 4.5, -1); };
+const HIT = jumpPos(T.hit);
+const fallPos = (t) => { const k = clamp((t - T.hit) / (T.splash - T.hit)); return new THREE.Vector3(HIT.x + (TANK.x - HIT.x) * k, HIT.y + 3 * Math.sin(k * Math.PI * 0.5) - (HIT.y - RY - 1.2) * k * k * 1.6, -1 + (TANK.z + 1) * k); };
+const MHAND = new THREE.Vector3(-8.2, RY + 6, -2.2);
+const slipPath = (u) => MHAND.clone().lerp(HIT.clone().add(new THREE.Vector3(0, 4.8, 0)), u).add(new THREE.Vector3(0, Math.sin(u * Math.PI) * 2, 0));
+window.renderAt = (t) => {
+  const shot = t < T.jump ? 1 : t < T.hit ? 2 : t < T.splash ? 3 : 4;
+  HAM.tag.visible = shot === 1; MAMA.tag.visible = shot === 2 && t > T.mama + 0.2;
+  // ---- Hamoudi ----
+  if (shot === 1) { place(HAM, -1.5, RY, -1, Math.PI / 2 - 0.5); HAM.root.rotation.x = 0; pose(HAM, {}); HAM.aR.rotation.x = -2.9; HAM.aR.rotation.z = 0.4; HAM.aL.rotation.z = -0.3; HAM.body.rotation.x = 0; HAM.face('spider'); }
+  else if (shot === 2) { const p = jumpPos(t); place(HAM, p.x, p.y, p.z, Math.PI / 2); HAM.root.rotation.x = 0; pose(HAM, { armsUp: 0.3, jump: 1 }); HAM.aR.rotation.x = -3.0; HAM.aL.rotation.x = -1.5; HAM.body.rotation.x = 0.5; HAM.face('spider'); }
+  else if (shot === 3) { const p = fallPos(t); place(HAM, p.x, p.y, p.z, Math.PI / 2); const k = (t - T.hit) / (T.splash - T.hit); HAM.root.rotation.x = k * 3.5; HAM.root.rotation.z = k * 2; pose(HAM, { armsUp: 1 }); HAM.lL.rotation.x = Math.sin(t * 30); HAM.lR.rotation.x = -Math.sin(t * 30); HAM.face('spider'); }
+  else { const k = clamp((t - T.pop) / 0.3); place(HAM, TANK.x, RY - 3.4 + 2.4 * ease(k), TANK.z, -0.9); HAM.root.rotation.set(0, -0.9, Math.sin(t * 40) * 0.04); pose(HAM, {}); HAM.face(t > T.pop ? 'hamWet' : 'spider'); HAM.body.position.x = Math.sin(t * 45) * 0.06; }
+  web.visible = true;
+  // ---- Mama ----
+  door.rotation.y = shot >= 2 ? -ease(clamp((t - T.mama) / 0.25)) * 1.8 : 0;
+  MAMA.root.visible = shot === 2 || shot === 4;
+  if (shot === 2) { const k = ease(clamp((t - T.mama) / 0.5)); place(MAMA, -10.6 + 2.4 * k, RY, -3 + 1.6 * k, Math.PI / 2 - 0.25); const tk = clamp((t - 3.2) / 0.4) * 0.5 + clamp((t - T.release) / 0.2) * 0.5; pose(MAMA, t > 3.2 ? { throwK: tk } : { akimbo: 0.6 }); MAMA.face('mamaRage'); MAMA.ex.slipper.visible = t < T.release; }
+  else if (shot === 4) { place(MAMA, 4.6, RY, 3.5, -2.3); pose(MAMA, { akimbo: 1 }); MAMA.face('mamaSmug'); MAMA.ex.slipper.visible = true; MAMA.root.position.x = 4.6; }
+  // ---- slipper ----
+  const u = (t - T.release) / (T.hit - T.release);
+  FLY.visible = u >= 0 && u <= 1; TRAIL.forEach((m) => (m.visible = FLY.visible));
+  if (FLY.visible) { FLY.position.copy(slipPath(u)); FLY.rotation.set(u * 16, u * 5, 0); TRAIL.forEach((m, i) => { const uu = Math.max(0, u - (i + 1) * 0.035); m.position.copy(slipPath(uu)); m.rotation.set(uu * 16, uu * 5, 0); }); }
+  const hd = t - T.hit; STARS.forEach((s, i) => { s.visible = hd >= 0 && hd < 0.45; if (s.visible) { const a = i / 12 * Math.PI * 2; s.position.set(HIT.x + Math.cos(a) * (0.5 + hd * 7), HIT.y + 5 + Math.sin(a) * (0.5 + hd * 7), -1); } });
+  // ---- splash ----
+  const sd = t - T.splash;
+  SPLASH.forEach((s, i) => { s.visible = sd >= 0 && sd < 1.2; if (s.visible) { const a = hsh(i) * Math.PI * 2, r = 0.5 + 2.5 * hsh(i + 1) * (0.5 + sd); s.position.set(TANK.x + Math.cos(a) * r, RY + 3 + (6 + 4 * hsh(i + 2)) * sd - 14 * sd * sd, TANK.z + Math.sin(a) * r); s.material.opacity = 1 - sd / 1.2; } });
+  water.position.y = RY + 3.0 + (sd > 0 ? Math.sin(sd * 18) * 0.15 * Math.exp(-sd * 2) : 0);
+  DROPS.forEach((d, i) => { d.visible = shot === 4 && t > T.pop; if (d.visible) { const ph = (t * 1.2 + i / 10) % 1; d.position.set(TANK.x + Math.sin(i * 2) * 0.5, RY + 6.6 - ph * 2.5, TANK.z + Math.cos(i * 2) * 0.5 + 0.6); } });
+  // ---- cameras ----
+  const shk = (amp) => [Math.sin(t * 61) * amp, Math.cos(t * 47) * amp];
+  if (shot === 1) { const k = ease(clamp(t / 1.8)); lookCam(4 - 1.5 * k, RY + 3 - 0.5 * k, 7 - 1.5 * k, -1.8, RY + 3.6, -1.2, 0.04, 52); }
+  else if (shot === 2) { const k = ease(clamp((t - T.jump) / 2.7)); lookCam(-3.5 + 1.5 * k, RY + 3.5, 24 - 2 * k, -3.2 + 1.5 * k, RY + 6.6, -2, -0.04, 58); }
+  else if (shot === 3) { const p = fallPos(t); const [a, b] = shk(t - T.hit < 0.3 ? 0.2 : 0); lookCam(p.x - 4 + a, RY + 7 + b, 13, p.x + 1, p.y + 1, -1, 0, 56); }
+  else { const k = ease(clamp((t - T.splash) / 3)); const [a, b] = shk(sd < 0.3 ? 0.25 : 0); lookCam(TANK.x - 5.5 + k + a, RY + 6.2 - 0.6 * k + b, 6.5 - 1.2 * k, TANK.x - 0.5, RY + 4.4, TANK.z, 0.02, 52); }
+  composer.render(); return true;
+};
+window.READY = true;
+</script>
+</body>
+</html>

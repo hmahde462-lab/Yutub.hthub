@@ -1,0 +1,12 @@
+const path = require('path');
+const { SR, Bus, reverb } = require('./engine/audio/dsp');
+const I = require('./engine/audio/instruments');
+const MIX = require('./engine/audio/mix');
+const Genre = require('./engine/audio/genres');
+const sc = require('./score');
+const { DURATION, m, ev, clock } = sc;
+const { makeChords } = require('./engine/music');
+const N = Math.ceil(DURATION * SR);
+const bus = () => new Bus(N);
+const drums = bus(), bass = bus(), pad = bus(), keys = bus(), fx = bus(), verb = bus(), voice = bus();
+const add = (b, s, at, g, pan = 0) => { if (s && s.L) b.addStereo(s.L, s.R, at, g); else b.addMono(s, at, g, pan); };
