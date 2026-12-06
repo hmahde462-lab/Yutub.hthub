@@ -1,0 +1,505 @@
+[
+ {
+  "vo": "وفي مفاجأة انتخابية... الشاب حمودي، صاحب الفيديوهات الساخرة، يفوز بمقعد بالبرلمان!",
+  "img": "The TV news anchor at his desk announcing breaking election news, a photo frame of a curly-haired cartoon young man on the screen behind him.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: the TV news anchor: man with neat short black hair, dark suit and red tie, sitting at a news desk. The TV news anchor at his desk announcing breaking election news, a photo frame of a curly-haired cartoon young man on the screen behind him. Background: TV news studio with blue screens. Cinematic lighting. 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "news",
+  "say": "Read it like an excited formal Arabic TV news anchor"
+ },
+ {
+  "vo": "آني؟! نائب؟! والله بس نزّلت فيديو أتشاقة!",
+  "img": "Hamoudi in the living room in pajamas, dropping his tea glass in shock, staring at the TV.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, grey t-shirt, dark blue jeans, brown boots. Hamoudi in the living room in pajamas, dropping his tea glass in shock, staring at the TV. Background: photorealistic modest Baghdad home interior, hot summer, dim light. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Shout it in total shock",
+  "sfx": "boom"
+ },
+ {
+  "vo": "حمودي نزّل فيديو يتشاقة بيه: لو صرت نائب، أول شي أصلّح الكهرباء والماي... والفيديو ضرب ملايين المشاهدات.",
+  "img": "Hamoudi recording a funny selfie video on his phone on the rooftop, making a big speech gesture.",
+  "part": 1,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, grey t-shirt, dark blue jeans, brown boots. Hamoudi recording a funny selfie video on his phone on the rooftop, making a big speech gesture. Background: photorealistic flat rooftop in Baghdad at sunset. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 5,
+    "suffix": " مليون مشاهدة",
+    "at": 1.0,
+    "dur": 1.6
+   }
+  ]
+ },
+ {
+  "vo": "والناس صوّتتله... حمودي صار نائب. ثلاثين يوم، خل نشوف شنو يصير.",
+  "img": "",
+  "part": 1,
+  "hud": "title",
+  "title": [
+   "حمودي صار نائب",
+   "٣٠ يوم",
+   "شنو راح يصير؟"
+  ],
+  "sfx": "boom"
+ },
+ {
+  "vo": "اليوم الأول... وگفت بباب البيت سيارة مصفّحة سودة، ووياها أربع حمايات.",
+  "img": "A big black armored SUV parked in a narrow poor Baghdad alley, four bodyguards in black suits standing beside it, neighbors staring from doorways.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: the bodyguard: huge muscular man with a shaved head, short black beard, black sunglasses, black suit, earpiece. Other people around are cartoon Iraqi men and women, each with visible hair, headscarves or keffiyehs. A big black armored SUV parked in a narrow poor Baghdad alley, four bodyguards in black suits standing beside it, neighbors staring from doorways. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ١"
+ },
+ {
+  "vo": "تفضّل أستاذ... هاي سيارتك، واحنا حمايتك.",
+  "img": "The bodyguard opening the SUV door respectfully for Hamoudi at the house door.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: the bodyguard: huge muscular man with a shaved head, short black beard, black sunglasses, black suit, earpiece; Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. The bodyguard opening the SUV door respectfully for Hamoudi at the house door. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "guard",
+  "say": "Say it in a deep serious respectful voice"
+ },
+ {
+  "vo": "أستاذ؟! البارحة أبو علي جان يصيحني: حمودي، جيب الصمّون!",
+  "img": "",
+  "part": 2,
+  "reuse": true,
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it laughing in disbelief"
+ },
+ {
+  "vo": "يمّه... هذوله الرجال المسلّحين شيسوّون بباب بيتنا؟!",
+  "img": "The mother peeking out of the front door, scared, at the bodyguards.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: his mother: black abaya, black headscarf, round gold-rimmed glasses; the bodyguard: huge muscular man with a shaved head, short black beard, black sunglasses, black suit, earpiece. The mother peeking out of the front door, scared, at the bodyguards. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "umm",
+  "say": "Say it scared and confused"
+ },
+ {
+  "vo": "ابني... الكرسي يغيّر الناس. لا تخلّيه يغيّرك.",
+  "img": "The grandfather holding Hamoudi's hands seriously at the door, looking into his eyes.",
+  "part": 2,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: his grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap, wooden walking cane; Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. The grandfather holding Hamoudi's hands seriously at the door, looking into his eyes. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "grandpa",
+  "say": "Say it slowly and seriously, like important advice"
+ },
+ {
+  "vo": "اليوم الثاني... أول جلسة بالبرلمان.",
+  "img": "Hamoudi in a navy suit walking into a huge parliament hall, looking around amazed.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Hamoudi in a navy suit walking into a huge parliament hall, looking around amazed. Background: photorealistic large modern parliament assembly hall with rows of curved desks and microphones. Cinematic lighting. Wide shot, 16:9, no readable text, no logos, no flags with text. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٢"
+ },
+ {
+  "vo": "مجلس النواب العراقي بيه ثلاثمية وتسعة وعشرين مقعد... وحمودي لگه نفسه گاعد بواحد منهم.",
+  "img": "Hamoudi sitting at one desk among many in the parliament hall, adjusting his microphone nervously.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Other people around are cartoon Iraqi men and women, each with visible hair, headscarves or keffiyehs. Hamoudi sitting at one desk among many in the parliament hall, adjusting his microphone nervously. Background: photorealistic large modern parliament assembly hall with rows of curved desks and microphones. Cinematic lighting. Wide shot, 16:9, no readable text, no logos, no flags with text. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 329,
+    "suffix": " مقعد",
+    "at": 1.2,
+    "dur": 1.6
+   }
+  ]
+ },
+ {
+  "vo": "وأول ما گعد... انرفعت الجلسة، لعدم اكتمال النصاب.",
+  "img": "A nearly empty parliament hall, only a few members sitting, the speaker banging a gavel.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Other people around are cartoon Iraqi men and women, each with visible hair, headscarves or keffiyehs. A nearly empty parliament hall, only a few members sitting, the speaker banging a gavel. Background: photorealistic large modern parliament assembly hall with rows of curved desks and microphones. Cinematic lighting. Wide shot, 16:9, no readable text, no logos, no flags with text. One single scene, not a collage.",
+  "sfx": "hit"
+ },
+ {
+  "vo": "شنو؟! بس هيچ؟ جيت من الفجر حتى أگعد خمس دقايق؟!",
+  "img": "Hamoudi alone standing in the empty parliament hall with his arms open, confused.",
+  "part": 3,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Hamoudi alone standing in the empty parliament hall with his arms open, confused. Background: photorealistic large modern parliament assembly hall with rows of curved desks and microphones. Cinematic lighting. Wide shot, 16:9, no readable text, no logos, no flags with text. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it confused and frustrated, funny"
+ },
+ {
+  "vo": "اليوم الثالث... وصله أول راتب.",
+  "img": "Hamoudi in a fancy office opening an envelope stuffed with banknotes, eyes wide.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Hamoudi in a fancy office opening an envelope stuffed with banknotes, eyes wide. Background: photorealistic fancy government office with a big wooden desk, leather chair, heavy curtains. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٣"
+ },
+ {
+  "vo": "هذا راتب شهر؟! هذا يكفي أهل المحلة كلهم!",
+  "img": "",
+  "part": 4,
+  "reuse": true,
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it shocked"
+ },
+ {
+  "vo": "وفوگه مخصّصات، وسكن، وحمايات... وحمودي بدا يحس بشي غريب.",
+  "img": "Hamoudi sitting in a huge leather chair behind a big desk, looking small and uncomfortable.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Hamoudi sitting in a huge leather chair behind a big desk, looking small and uncomfortable. Background: photorealistic fancy government office with a big wooden desk, leather chair, heavy curtains. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "حمودي! صرت كبير ها! بس لا تنسانا!",
+  "img": "Ali visiting Hamoudi's fancy office, laughing and pointing at the big leather chair.",
+  "part": 4,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Ali: skinny young man with short spiky black hair, white shirt, silver wristwatch; Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Ali visiting Hamoudi's fancy office, laughing and pointing at the big leather chair. Background: photorealistic fancy government office with a big wooden desk, leather chair, heavy curtains. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "ali",
+  "say": "Say it teasing and happy"
+ },
+ {
+  "vo": "اليوم الخامس... دخل عليه رجل أعمال، لابس بدلة تلمع.",
+  "img": "The slick businessman entering Hamoudi's office with a big fake smile and open arms.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: a slick businessman: man with slicked-back shiny black hair, thin trimmed beard, shiny grey suit, gold watch and gold rings; Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. The slick businessman entering Hamoudi's office with a big fake smile and open arms. Background: photorealistic fancy government office with a big wooden desk, leather chair, heavy curtains. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٥"
+ },
+ {
+  "vo": "أستاذ حمودي... عندي مشروع مدرسة بمنطقتك. بس توقّع هنا... وإلك نسبة حلوة.",
+  "img": "The slick businessman sliding a contract paper and a gold pen across the desk toward Hamoudi.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: a slick businessman: man with slicked-back shiny black hair, thin trimmed beard, shiny grey suit, gold watch and gold rings; Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. The slick businessman sliding a contract paper and a gold pen across the desk toward Hamoudi. Background: photorealistic fancy government office with a big wooden desk, leather chair, heavy curtains. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "contractor",
+  "say": "Say it smooth and sly, like a corrupt businessman"
+ },
+ {
+  "vo": "والمدرسة؟ موجودة بس على الورق... بالواقع، ولا طابوگة.",
+  "img": "An empty dusty plot of land with only a rusty project sign with no text, no building at all.",
+  "part": 5,
+  "prompt": "An empty dusty plot of land with only a rusty project sign with no text, no building at all. Photorealistic Iraq, scorching summer. Cinematic lighting, 16:9, no readable text, no logos, no people. One single scene, not a collage."
+ },
+ {
+  "vo": "يعني الفلوس تنصرف... والمدرسة ما تنبني؟",
+  "img": "Hamoudi frowning at the contract paper, the businessman smiling across the desk.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots; a slick businessman: man with slicked-back shiny black hair, thin trimmed beard, shiny grey suit, gold watch and gold rings. Hamoudi frowning at the contract paper, the businessman smiling across the desk. Background: photorealistic fancy government office with a big wooden desk, leather chair, heavy curtains. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Ask it slowly and suspicious"
+ },
+ {
+  "vo": "هيچ الشغل يمشي أستاذ... الكل ياخذ حصته.",
+  "img": "",
+  "part": 5,
+  "reuse": true,
+  "v": "C",
+  "who": "contractor",
+  "say": "Say it calm and sly, with a smile"
+ },
+ {
+  "vo": "وحط حقيبة فلوس على الميز... وطلع.",
+  "img": "An open briefcase full of stacks of money on a big wooden desk, Hamoudi staring at it.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. An open briefcase full of stacks of money on a big wooden desk, Hamoudi staring at it. Background: photorealistic fancy government office with a big wooden desk, leather chair, heavy curtains. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "sfx": "hit"
+ },
+ {
+  "vo": "وحمودي بقى الليل كله... يباوع على الحقيبة.",
+  "img": "Hamoudi sitting alone at night in a dark office lit only by a desk lamp, staring at the briefcase.",
+  "part": 5,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Hamoudi sitting alone at night in a dark office lit only by a desk lamp, staring at the briefcase. Background: photorealistic fancy government office with a big wooden desk, leather chair, heavy curtains. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "بهالفلوس... أشتري لأمي بيت، وأعالج جدو...",
+  "img": "",
+  "part": 5,
+  "reuse": true,
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Whisper it, tempted and conflicted"
+ },
+ {
+  "vo": "اليوم السادس... رجع للبيت، والحقيبة ويّاه.",
+  "img": "Hamoudi walking into the family courtyard carrying the briefcase, looking guilty.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Hamoudi walking into the family courtyard carrying the briefcase, looking guilty. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٦"
+ },
+ {
+  "vo": "منين هالفلوس يا حمودي؟",
+  "img": "The grandfather sitting in the courtyard looking at the open briefcase, then up at Hamoudi, serious.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: his grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap, wooden walking cane; Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. The grandfather sitting in the courtyard looking at the open briefcase, then up at Hamoudi, serious. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "grandpa",
+  "say": "Ask it calmly but suspicious"
+ },
+ {
+  "vo": "جدو... هاي... هدية.",
+  "img": "",
+  "part": 6,
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it nervously, lying",
+  "copy": 26
+ },
+ {
+  "vo": "الهدية اللي تجي بحقيبة... مو هدية. هاي حق جهال ما راح يگرون.",
+  "img": "The grandfather pointing his cane at the briefcase, stern and disappointed.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: his grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap, wooden walking cane. The grandfather pointing his cane at the briefcase, stern and disappointed. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "grandpa",
+  "say": "Say it stern and disappointed, slowly"
+ },
+ {
+  "vo": "وحمودي... نزّل راسه.",
+  "img": "Hamoudi with his head down in shame in the courtyard.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Hamoudi with his head down in shame in the courtyard. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وباچر... رجّع الحقيبة، وصوّر كلشي بموبايله، ونشره.",
+  "img": "Hamoudi in his office holding his phone up, recording a video with the closed briefcase on the desk.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Hamoudi in his office holding his phone up, recording a video with the closed briefcase on the desk. Background: photorealistic fancy government office with a big wooden desk, leather chair, heavy curtains. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "هاي الحقيبة إجتني رشوة... والمدرسة لازم تنبني صدگ، مو على الورق!",
+  "img": "",
+  "part": 6,
+  "reuse": true,
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it brave and firm, like a public statement"
+ },
+ {
+  "vo": "والفيديو... ضرب عشرة ملايين مشاهدة.",
+  "img": "Many people in a Baghdad cafe and street watching the same video on their phones, surprised.",
+  "part": 6,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Other people around are cartoon Iraqi men and women, each with visible hair, headscarves or keffiyehs. Many people in a Baghdad cafe and street watching the same video on their phones, surprised. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "count",
+    "from": 0,
+    "to": 10,
+    "suffix": " مليون",
+    "at": 0.8,
+    "dur": 1.6
+   }
+  ]
+ },
+ {
+  "vo": "اليوم العاشر... وبدت المشاكل.",
+  "img": "A dark bedroom at night, a phone ringing on the bedside table with an unknown number glow.",
+  "part": 7,
+  "prompt": "A dark bedroom at night, a phone ringing on the bedside table with an unknown number glow. Photorealistic Iraq, scorching summer. Cinematic lighting, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ١٠",
+  "sfx": "heart"
+ },
+ {
+  "vo": "تلفونات بنص الليل... وناس تهدد.",
+  "img": "Hamoudi sitting up in bed at night holding the phone to his ear, scared face.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, grey t-shirt, dark blue jeans, brown boots. Hamoudi sitting up in bed at night holding the phone to his ear, scared face. Background: photorealistic modest Baghdad home interior, hot summer, dim light. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "حمودي يمّه... والله خايفة عليك. اترك هالشغلة!",
+  "img": "The mother sitting beside Hamoudi on the bed at night, holding his arm, crying.",
+  "part": 7,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: his mother: black abaya, black headscarf, round gold-rimmed glasses; Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, grey t-shirt, dark blue jeans, brown boots. The mother sitting beside Hamoudi on the bed at night, holding his arm, crying. Background: photorealistic modest Baghdad home interior, hot summer, dim light. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "umm",
+  "say": "Say it crying and scared"
+ },
+ {
+  "vo": "يمّه... إذا آني تركت، منو يبقى؟",
+  "img": "",
+  "part": 7,
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it softly but firm",
+  "copy": 34
+ },
+ {
+  "vo": "اليوم الخامس عشر... حمودي قرر يصلّح محوّلة الكهرباء مال المحلة، اللي صارلها سنة عاطلة.",
+  "img": "A burnt-out electrical transformer on a pole in a Baghdad alley with tangled wires.",
+  "part": 8,
+  "prompt": "A burnt-out electrical transformer on a pole in a Baghdad alley with tangled wires. Photorealistic Iraq, scorching summer. Cinematic lighting, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ١٥"
+ },
+ {
+  "vo": "وراح لدائرة الكهرباء...",
+  "img": "Hamoudi in a navy suit standing in front of a tired government clerk's desk piled with files.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots; a tired government clerk: bald man with a thick black mustache, round glasses, beige short-sleeved shirt. Hamoudi in a navy suit standing in front of a tired government clerk's desk piled with files. Background: photorealistic crowded old Iraqi government office with piles of paper files and a ceiling fan. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "أستاذ، هذا يحتاج موافقة المدير، والمدير يحتاج موافقة الوزارة، والوزارة تحتاج لجنة...",
+  "img": "The tired government clerk counting on his fingers, bored, files piled around him.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: a tired government clerk: bald man with a thick black mustache, round glasses, beige short-sleeved shirt. The tired government clerk counting on his fingers, bored, files piled around him. Background: photorealistic crowded old Iraqi government office with piles of paper files and a ceiling fan. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "clerk",
+  "say": "Say it bored and slow, like a tired bureaucrat"
+ },
+ {
+  "vo": "يعني شگد ياخذ وقت؟",
+  "img": "",
+  "part": 8,
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Ask it impatient",
+  "copy": 38
+ },
+ {
+  "vo": "إن شاء الله... السنة الجاية.",
+  "img": "",
+  "part": 8,
+  "v": "C",
+  "who": "clerk",
+  "say": "Say it bored and indifferent",
+  "copy": 39
+ },
+ {
+  "vo": "فحمودي سوّى شي محد توقّعه.",
+  "img": "Hamoudi taking off his suit jacket and rolling up his sleeves in the alley, determined.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Hamoudi taking off his suit jacket and rolling up his sleeves in the alley, determined. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "جمع شباب المحلة... وراتبه كله راح للقطع، وصلّحوا المحوّلة بأيديهم.",
+  "img": "Young men of the neighborhood on ladders repairing the transformer with an electrician, Hamoudi passing them tools.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, grey t-shirt, dark blue jeans, brown boots; Ali: skinny young man with short spiky black hair, white shirt, silver wristwatch. Other people around are cartoon Iraqi men and women, each with visible hair, headscarves or keffiyehs. Young men of the neighborhood on ladders repairing the transformer with an electrician, Hamoudi passing them tools. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وبالليل... المحلة كلها ضوّت.",
+  "img": "A Baghdad alley at night suddenly lit up with all house lights on, people cheering in the street.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Other people around are cartoon Iraqi men and women, each with visible hair, headscarves or keffiyehs. A Baghdad alley at night suddenly lit up with all house lights on, people cheering in the street. Background: photorealistic Baghdad neighborhood at night, warm street lights, dark sky. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "حمودي! الكهرباء إجت! والمبرّدة اشتغلت!",
+  "img": "Zainab dancing happily in front of an air cooler blowing her hair.",
+  "part": 8,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: his little sister Zainab: 10-year-old girl with long black hair in a high ponytail with a yellow hair clip, yellow dress. Zainab dancing happily in front of an air cooler blowing her hair. Background: photorealistic modest Baghdad home interior, hot summer, dim light. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "zainab",
+  "say": "Shout it with pure joy"
+ },
+ {
+  "vo": "اليوم الخامس والعشرين... انتشرت إشاعات، وصور مفبركة، وحملة حتى يطلّعوه.",
+  "img": "A phone screen in someone's hand showing a social media feed full of blurry fake photos, angry emoji reactions, no readable text.",
+  "part": 9,
+  "prompt": "A phone screen in someone's hand showing a social media feed full of blurry fake photos, angry emoji reactions, no readable text. Photorealistic Iraq, scorching summer. Cinematic lighting, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٢٥",
+  "sfx": "heart"
+ },
+ {
+  "vo": "حمودي، شوف شنو دينشرون عنك! يگولون انت بايع ضميرك!",
+  "img": "Ali showing his phone to Hamoudi in the alley, angry.",
+  "part": 9,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Ali: skinny young man with short spiky black hair, white shirt, silver wristwatch; Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, grey t-shirt, dark blue jeans, brown boots. Ali showing his phone to Hamoudi in the alley, angry. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "ali",
+  "say": "Say it angry and worried"
+ },
+ {
+  "vo": "خلّيهم يگولون... الناس تعرف الحقيقة.",
+  "img": "",
+  "part": 9,
+  "reuse": true,
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it calm and confident"
+ },
+ {
+  "vo": "اليوم الثلاثين... حمودي وگف بالبرلمان، وطلب الكلمة.",
+  "img": "Hamoudi in a navy suit standing at a microphone in the parliament hall, other members watching.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Other people around are cartoon Iraqi men and women, each with visible hair, headscarves or keffiyehs. Hamoudi in a navy suit standing at a microphone in the parliament hall, other members watching. Background: photorealistic large modern parliament assembly hall with rows of curved desks and microphones. Cinematic lighting. Wide shot, 16:9, no readable text, no logos, no flags with text. One single scene, not a collage.",
+  "hud": "day",
+  "day": "اليوم ٣٠"
+ },
+ {
+  "vo": "آني ما جيت أصير غني... جيت أوصّل صوت المحلة. وإذا ما گدرت أوصّله من هنا... أرجع أوصّله من الشارع.",
+  "img": "",
+  "part": 10,
+  "reuse": true,
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it like a passionate brave speech, emotional"
+ },
+ {
+  "vo": "وطلع... بدون سيارة مصفّحة، وبدون حمايات.",
+  "img": "Hamoudi walking alone out of a big government building gate, the black SUV and bodyguards left behind.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots; the bodyguard: huge muscular man with a shaved head, short black beard, black sunglasses, black suit, earpiece. Hamoudi walking alone out of a big government building gate, the black SUV and bodyguards left behind. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "ورجع للمحلة... ماشي.",
+  "img": "Hamoudi with his jacket over his shoulder walking into his alley at sunset, neighbors waving and smiling from doors.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots. Other people around are cartoon Iraqi men and women, each with visible hair, headscarves or keffiyehs. Hamoudi with his jacket over his shoulder walking into his alley at sunset, neighbors waving and smiling from doors. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "هذا ابني... رجع مثل ما طلع.",
+  "img": "The grandfather hugging Hamoudi at the house door, the mother and Zainab smiling behind.",
+  "part": 10,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: his grandfather: old man, short white beard, white dishdasha, grey jacket, white skullcap, wooden walking cane; Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, now wearing a navy blue suit with a loose tie and brown boots; his mother: black abaya, black headscarf, round gold-rimmed glasses; his little sister Zainab: 10-year-old girl with long black hair in a high ponytail with a yellow hair clip, yellow dress. The grandfather hugging Hamoudi at the house door, the mother and Zainab smiling behind. Background: photorealistic Baghdad, Iraq, scorching summer heat, harsh sunlight and heat haze. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage.",
+  "v": "C",
+  "who": "grandpa",
+  "say": "Say it proud and emotional"
+ },
+ {
+  "vo": "جدو... الكرسي ما غيّرني. بس عرفت شگد صعب... إنك تبقى نظيف.",
+  "img": "",
+  "part": 10,
+  "reuse": true,
+  "v": "C",
+  "who": "hamoudi",
+  "say": "Say it tired but proud, softly"
+ },
+ {
+  "vo": "وهاي قصة خيال... بس منظمة الشفافية الدولية تحط العراق كل سنة بمراتب متأخرة بمؤشر مكافحة الفساد.",
+  "img": "Stacks of money and official papers on a dark desk under a single lamp, photoreal, moody.",
+  "part": 11,
+  "prompt": "Stacks of money and official papers on a dark desk under a single lamp, photoreal, moody. Photorealistic Iraq, scorching summer. Cinematic lighting, 16:9, no readable text, no logos, no people. One single scene, not a collage.",
+  "fx": [
+   {
+    "t": "kw",
+    "text": "مؤشر الفساد",
+    "at": 0.35
+   }
+  ]
+ },
+ {
+  "vo": "وسؤالي إلكم: لو انت صرت نائب ثلاثين يوم... شنو أول شي تسوّيه؟ اكتبولي بالتعليقات.",
+  "img": "Hamoudi in his grey t-shirt again facing the camera on the rooftop with a thinking pose, sunset.",
+  "part": 11,
+  "prompt": "A 2D cartoon character composited into a photorealistic cinematic scene. Character style: perfectly round plain white head with no ears and no nose, thick clean black outline, simple black oval eyes with thick angled black eyebrows, small expressive mouth, thin black stick arms and stick legs, black mitten-like hands, detailed flat-shaded cartoon clothes and chunky cartoon boots, clean vector cel shading. All people in the image are drawn as these cartoon characters, and every person has clearly visible hair or headwear. Characters: Hamoudi: young man with thick messy curly dark-brown hair on top of his head, thin mustache, small chin beard, grey t-shirt, dark blue jeans, brown boots. Hamoudi in his grey t-shirt again facing the camera on the rooftop with a thinking pose, sunset. Background: photorealistic flat rooftop in Baghdad at sunset. Cinematic lighting. Wide shot, 16:9, no readable text, no logos. One single scene, not a collage."
+ },
+ {
+  "vo": "وبالحلقة الجاية... حمودي يقرر يهاجر!",
+  "img": "",
+  "part": 11,
+  "hud": "black",
+  "end": [
+   "الحلقة الجاية...",
+   "حمودي يهاجر!"
+  ],
+  "sfx": "boom"
+ }
+]
