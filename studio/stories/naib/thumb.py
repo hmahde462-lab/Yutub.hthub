@@ -3,8 +3,6 @@ W, H = 1280, 720
 F = 'NotoNaskhArabic-Bold.ttf'
 def font(sz): return ImageFont.truetype(F, sz, layout_engine=ImageFont.Layout.RAQM)
 bg = Image.open('img_jpg/23.jpg').convert('RGB').resize((W, H), Image.LANCZOS)
-from PIL import ImageFilter
-bx=(640,150,830,320); bg.paste(bg.crop(bx).filter(ImageFilter.GaussianBlur(14)).point(lambda v:int(v*0.6)),bx[:2])
 bg = ImageEnhance.Contrast(ImageEnhance.Color(bg).enhance(1.25)).enhance(1.1)
 ov = Image.new('L', (W, H), 0); g = ImageDraw.Draw(ov)
 for x in range(W): g.line([(x, 0), (x, H)], fill=int(max(0, (x - 480) / (W - 480)) * 200))
