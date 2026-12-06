@@ -8,7 +8,9 @@
   "metricool_id": 456866371,
   "metricool_uuid": "7325050445736067934",
   "vidiq_done": false,
-  "metricool_drafted": false
+  "metricool_drafted": false,
+  "vidiq_postId": "16296ae1-b29a-4607-b42d-ffe0f77118c3",
+  "vidiq_revision": "98c646e8"
  },
  {
   "name": "eid",
@@ -19,7 +21,9 @@
   "metricool_id": 456869158,
   "metricool_uuid": "9056676483769847293",
   "vidiq_done": false,
-  "metricool_drafted": false
+  "metricool_drafted": false,
+  "vidiq_postId": "ac55d257-6a73-43bd-ab1b-3c6ec6d0579f",
+  "vidiq_revision": "660b3162"
  },
  {
   "name": "roach",
@@ -30,7 +34,9 @@
   "metricool_id": 456869225,
   "metricool_uuid": "-2433146111286751552",
   "vidiq_done": false,
-  "metricool_drafted": false
+  "metricool_drafted": false,
+  "vidiq_postId": "e9b88a93-5c35-40fd-b3fe-5beae25702c2",
+  "vidiq_revision": "43ce37aa"
  },
  {
   "name": "thermo",
