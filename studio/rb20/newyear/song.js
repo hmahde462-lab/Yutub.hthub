@@ -12,13 +12,12 @@ const bus = () => new Bus(N);
 const drums = bus(), bass = bus(), pad = bus(), keys = bus(), fx = bus(), verb = bus(), voice = bus();
 const add = (b, s, at, g, pan = 0) => { if (s && s.L) b.addStereo(s.L, s.R, at, g); else b.addMono(s, at, g, pan); };
 const { chordAt } = makeChords(clock, { C: { notes: ['E4', 'G4', 'C5'], bass: 'C2' }, G: { notes: ['D4', 'G4', 'B4'], bass: 'G1' }, Am: { notes: ['C4', 'E4', 'A4'], bass: 'A1' }, F: { notes: ['C4', 'F4', 'A4'], bass: 'F1' } }, [[0, 0, 4, 'C'], [1, 0, 4, 'G'], [2, 0, 4, 'Am'], [3, 0, 4, 'F'], [4, 0, 4, 'C'], [5, 0, 4, 'G'], [6, 0, 4, 'Am'], [7, 0, 4, 'F']]);
-Genre.play('edm', { clock, from: 0, to: 2.9, chordAt, buses: { drums, bass, pad, keys }, gain: 0.42 });
-Genre.play('edm', { clock, from: 3.1, to: 3.95, chordAt, buses: { drums, bass, pad, keys }, gain: 0.42 });
+Genre.play('edm', { clock, from: 0, to: 1.5, chordAt, buses: { drums, bass, pad, keys }, gain: 0.42 });
 add(fx, I.noiseSweep(0.5, 500, 4000, { q: 1.4, pink: true, shape: (x) => x }), ev.light, 0.15);
 add(fx, I.whistle(0.6), ev.launch, 0.25);
 add(fx, I.thwack(), ev.burst, 0.9);
 for (let i = 0; i < 12; i++) add(fx, I.pop(2600 + (i % 4) * 400, i), ev.burst + 0.1 + i * 0.06, 0.18);
-add(fx, I.whistle(0.9), ev.rocket2 + 0.05, 0.25);
+add(fx, I.noiseSweep(0.7, 2400, 600, { q: 2, pink: true, shape: (x) => Math.sin(Math.PI * x) }), ev.rocket2 + 0.1, 0.25);
 add(fx, I.thwack(), ev.crash, 0.9); add(fx, I.bwomp(), ev.crash + 0.35, 0.35);
 add(fx, I.thud(80, 0.12, 3), ev.mama + 0.3, 0.4);
 for (const l of sc.vo) { const b = MIX.loadAudio(path.join(__dirname, l.file), { at: l.at, length: DURATION }); for (let i = 0; i < N; i++) { voice.L[i] += b.L[i] || 0; voice.R[i] += b.R[i] || 0; } }

@@ -337,13 +337,13 @@ SPECS['newyear'] = dict(
     flashes=[{'at': 3.0, 'dur': 0.12, 'a': 0.3, 'col': '255,230,180'}, {'at': 5.2, 'dur': 0.12, 'a': 0.4, 'col': '255,180,120'}],
     endq=['شنو سويت براس السنة؟', 'اعترف 👇'], markers=['burst', 'crash'], genre='edm', bpm=128, chords='major',
     sound='a festive EDM countdown; a rocket whistle and a big firework crackle; a wobbly whistle then a window crash boom; silence for Mama.',
-    bed=[[0, 2.9], [3.1, 3.95]],
+    bed=[[0, 1.5]],
     sfx="""
 add(fx, I.noiseSweep(0.5, 500, 4000, { q: 1.4, pink: true, shape: (x) => x }), ev.light, 0.15);
 add(fx, I.whistle(0.6), ev.launch, 0.25);
 add(fx, I.thwack(), ev.burst, 0.9);
 for (let i = 0; i < 12; i++) add(fx, I.pop(2600 + (i % 4) * 400, i), ev.burst + 0.1 + i * 0.06, 0.18);
-add(fx, I.whistle(0.9), ev.rocket2 + 0.05, 0.25);
+add(fx, I.noiseSweep(0.7, 2400, 600, { q: 2, pink: true, shape: (x) => Math.sin(Math.PI * x) }), ev.rocket2 + 0.1, 0.25);
 add(fx, I.thwack(), ev.crash, 0.9); add(fx, I.bwomp(), ev.crash + 0.35, 0.35);
 add(fx, I.thud(80, 0.12, 3), ev.mama + 0.3, 0.4);
 """)
