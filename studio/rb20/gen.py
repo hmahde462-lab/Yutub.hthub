@@ -39,7 +39,11 @@ def song_js(n, s):
     head = open(os.path.join(HERE, '_kit', 'songhead.js')).read()
     tail = open(os.path.join(HERE, '_kit', 'songtail.js')).read()
     g = s.get('genre', 'chiptune'); bed = s.get('bed', [[0, s['ev']['end'] - 0.05]])
-    beds = '\n'.join(f"Genre.play('{g}', {{ clock, from: {a}, to: {b}, chordAt, buses: {{ drums, bass, pad, keys }}, gain: {s.get('bedGain', 0.42)} }});" for a, b in bed)
+    if s.get('gate'):  # bed windows in SECONDS: play whole bars covering each window, then gate the backing to the window (30 ms fades)
+        beds = '\n'.join(f"Genre.play('{g}', {{ clock, from: Math.floor({a} / clock.BAR), to: Math.ceil({b} / clock.BAR), chordAt, buses: {{ drums, bass, pad, keys }}, gain: {s.get('bedGain', 0.42)} }});" for a, b in bed)
+        beds += f"\n{{ const W = {json.dumps(bed)}, F = 0.03 * SR; for (const b of [drums, bass, pad, keys]) for (let i = 0; i < N; i++) {{ let g = 0; for (const [a, z] of W) g = Math.max(g, Math.min(1, (i - a * SR) / F + 1, (z * SR - i) / F)); g = Math.max(0, g); b.L[i] *= g; b.R[i] *= g; }} }}"
+    else:
+        beds = '\n'.join(f"Genre.play('{g}', {{ clock, from: {a}, to: {b}, chordAt, buses: {{ drums, bass, pad, keys }}, gain: {s.get('bedGain', 0.42)} }});" for a, b in bed)
     return (f"// THE SOUND: {s['sound']}\n" + head +
             f"const {{ chordAt }} = makeChords(clock, {CHORDS[s.get('chords', 'minor')]});\n" + beds + '\n' +
             s['sfx'].strip() + '\n' + tail)

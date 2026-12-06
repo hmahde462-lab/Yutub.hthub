@@ -407,3 +407,124 @@ add(fx, I.thwack(), ev.reveal, 0.8); add(fx, I.subBoom(0.6, 70, 28), ev.reveal, 
 for (let i = 0; i < 6; i++) add(fx, I.ting(m('C7') + (i % 3) * 5, { gap: 0.02 }), ev.reveal + 0.05 + i * 0.05, 0.12);
 add(fx, I.thud(70, 0.15, 4), ev.rage, 0.5); add(fx, I.bwomp(), ev.rage + 0.3, 0.35);
 """)
+
+# ---------------- rb15: five 15-second shorts with the cinematic look (look.js) ----------------
+SPECS['exam'] = dict(
+    title='ليلة الامتحان', gate=True, bpm=96,
+    ev={'study': 0.2, 'phone': 3.4, 'lapse': 5.4, 'door': 7.6, 'grab': 10.0, 'flip': 12.6, 'end': 14.4},
+    vo=[(0.3, 2.90, 'hamoudi', 'l1', 'باچر امتحان... لازم أدرس للصبح!', ['أدرس']),
+        (3.6, 1.68, 'hamoudi', 'l2', 'بس دقيقة وحدة تيك توك.', ['تيك', 'توك.']),
+        (7.8, 2.22, 'mama', 'l3', 'حمودي! دا تدرس لو نايم؟', ['تدرس']),
+        (10.1, 2.46, 'hamoudi', 'l4', 'أدرس ماما... أدرس!', ['أدرس!']),
+        (12.7, 1.63, 'mama', 'l5', 'زين ليش الكتاب مگلوب؟!', ['مگلوب؟!'])],
+    hook='ليلة الامتحان بالعراق 📚', hookOut=2.0,
+    pops=[{'at': 5.5, 'dur': 1.8, 'text': '⏰ 3:00 الفجر', 'y': 520, 'col': '#FFFFFF', 'size': 96},
+          {'at': 12.65, 'dur': 0.9, 'text': '🙃📕', 'y': 520, 'col': '#FFFFFF', 'size': 140}],
+    flashes=[{'at': 7.6, 'dur': 0.16, 'a': 0.25, 'col': '255,236,200'}],
+    endq=['انت هم تدرس هيچ؟', 'اكتب كم ساعة تدرس 👇'], markers=['phone', 'door', 'flip'], genre='lofi',
+    sound='a sleepy lo-fi study beat; a phone unlock chime; a fast clock tick time-lapse; the door bangs open; a record stop on the upside-down book.',
+    bed=[[0, 3.3], [3.5, 7.5]], bedGain=0.36,
+    sfx="""
+add(fx, I.woodTick(1.3), ev.study + 0.6, 0.2); add(fx, I.paperFwip(1, 3), ev.study + 1.6, 0.25);
+add(fx, I.thwack(), ev.phone, 0.6); for (let i = 0; i < 3; i++) add(fx, I.ting(m('E6') + i * 4, { gap: 0.03 }), ev.phone + 0.12 + i * 0.07, 0.12);
+for (let i = 0; i < 16; i++) add(fx, I.woodTick(1.6 + (i % 2) * 0.3), ev.lapse + 0.15 + i * 0.12, 0.16);
+add(fx, I.thwack(), ev.door, 0.85); add(fx, I.subBoom(0.4, 80, 30), ev.door, 0.4);
+add(fx, I.paperFwip(1.2, 5), ev.grab - 0.05, 0.35);
+add(fx, I.thwack(), ev.flip, 0.8); add(fx, I.scratch(0.3), ev.flip + 0.35, 0.3);
+""")
+
+SPECS['rain'] = dict(
+    title='أول مطرة', gate=True, bpm=110,
+    ev={'look': 0.2, 'run': 2.8, 'splash': 4.2, 'ping': 6.4, 'bolt': 8.8, 'lie': 9.1, 'mama': 11.6, 'end': 14.4},
+    vo=[(0.4, 2.19, 'hamoudi', 'l1', 'مطر! يعني باچر عطلة!', ['عطلة!']),
+        (6.7, 1.92, 'hamoudi', 'l2', 'شنوو؟ الدوام رسمي؟!', ['رسمي؟!']),
+        (9.3, 3.16, 'hamoudi', 'l3', 'ماما... آني مريض...', ['مريض...']),
+        (12.1, 2.19, 'mama', 'l4', 'گوم! حتى لو تغرگ تروح للمدرسة!', ['للمدرسة!'])],
+    hook='أول مطرة ببغداد 🌧️', hookOut=2.2,
+    pops=[{'at': 6.45, 'dur': 1.2, 'text': 'الدوام رسمي ✅', 'y': 520, 'col': '#FF4A4A', 'size': 100}],
+    flashes=[{'at': 8.8, 'dur': 0.14, 'a': 0.3, 'col': '210,225,255'}],
+    endq=['انتو المطر عدكم عطلة؟', 'اكتب محافظتك 👇'], markers=['splash', 'ping'], genre='afrobeats', chords='major',
+    sound='steady rain and distant thunder; a happy bouncy beat while he dances; a big splash; a phone ping kills the music; thunder; Mama is unimpressed.',
+    bed=[[2.8, 6.3]], bedGain=0.36,
+    sfx="""
+for (let i = 0; i < 60; i++) add(fx, I.noiseSweep(0.4, 2500, 3500, { q: 0.6, pink: true, seed: 40 + i }), i * 0.24, 0.06);
+add(fx, I.subBoom(1.6, 55, 25), 0.15, 0.25);
+add(fx, I.tvClick(), ev.run, 0.3);
+add(fx, I.thwack(), ev.splash, 0.75); add(fx, I.noiseSweep(0.5, 3000, 500, { q: 0.8, pink: true }), ev.splash + 0.02, 0.4);
+add(fx, I.thwack(), ev.ping, 0.55); for (let i = 0; i < 2; i++) add(fx, I.ting(m('A6') + i * 5, { gap: 0.04 }), ev.ping + 0.06 + i * 0.09, 0.2);
+add(fx, I.subBoom(1.8, 50, 22), ev.bolt, 0.6); add(fx, I.noiseSweep(1.2, 4000, 200, { q: 0.5, pink: true }), ev.bolt, 0.25);
+add(fx, I.noiseSweep(0.4, 2400, 600, { q: 0.8, pink: true }), ev.lie, 0.3);
+add(fx, I.thud(80, 0.12, 3), ev.mama, 0.4);
+""")
+
+SPECS['cake'] = dict(
+    title='كيكة ماما', gate=True, bpm=104,
+    ev={'mix': 0.2, 'boom': 3.6, 'oven': 5.2, 'dark': 7.0, 'enter': 7.5, 'wish': 8.0, 'lights': 11.2, 'blow': 13.0, 'end': 14.4},
+    vo=[(0.3, 2.52, 'hamoudi', 'l1', 'اليوم عيد ميلاد ماما... راح أسويلها كيكة!', ['كيكة!']),
+        (3.95, 0.97, 'hamoudi', 'l2', 'لا لا لا لا!', ['لا!']),
+        (8.0, 1.36, 'hamoudi', 'l3', 'عيد ميلاد سعيد ماما!', ['سعيد']),
+        (9.6, 1.10, 'mama', 'l4', 'يا روحي حمودي...', ['روحي']),
+        (11.5, 1.22, 'mama', 'l5', 'منو راح ينظف المطبخ؟!', ['المطبخ؟!'])],
+    hook='سويت كيكة لعيد ميلاد ماما 🎂', hookOut=2.4,
+    pops=[{'at': 3.65, 'dur': 0.9, 'text': '💥', 'y': 520, 'col': '#FFFFFF', 'size': 150},
+          {'at': 11.25, 'dur': 1.0, 'text': 'المطبخ 💀', 'y': 520, 'col': '#FF4A4A', 'size': 110}],
+    flashes=[{'at': 3.6, 'dur': 0.14, 'a': 0.35, 'col': '255,255,255'}],
+    endq=['شنو سويت لأمك بعيد ميلادها؟', 'اكتب هديتك 👇'], markers=['boom', 'dark', 'lights'], genre='desi', chords='major',
+    sound='a cheerful baking tune; a mixer whirr that explodes into a flour poof; an oven ding with smoke; the lights click off, a soft music-box happy birthday by candlelight; lights click on to a stinger.',
+    bed=[[0, 3.5], [7.9, 11.1]], bedGain=0.36,
+    sfx="""
+add(fx, I.noiseSweep(1.4, 300, 900, { q: 2, pink: false, shape: (x) => x }), ev.boom - 1.45, 0.2);
+add(fx, I.thwack(), ev.boom, 0.85); add(fx, I.subBoom(0.6, 75, 28), ev.boom, 0.5); add(fx, I.noiseSweep(0.8, 4000, 600, { q: 0.6, pink: true }), ev.boom + 0.03, 0.3);
+add(fx, I.ting(m('C6'), { gap: 0.2 }), ev.oven, 0.3); add(fx, I.noiseSweep(1.2, 200, 1200, { q: 0.7, pink: true }), ev.oven + 0.2, 0.15);
+add(fx, I.thwack(), ev.dark, 0.6);
+for (let i = 0; i < 4; i++) add(fx, I.ting(m('G5') + [0, 2, 4, 7][i], { gap: 0.05 }), ev.enter + i * 0.12, 0.12);
+add(fx, I.thwack(), ev.lights, 0.8); add(fx, I.subBoom(0.5, 70, 28), ev.lights, 0.45);
+add(fx, I.noiseSweep(0.5, 1200, 300, { q: 0.8, pink: true }), ev.blow, 0.35);
+""")
+
+SPECS['phone'] = dict(
+    title='الموبايل الجديد', gate=True, bpm=100,
+    ev={'box': 0.2, 'open': 2.8, 'tea': 5.8, 'walk': 7.6, 'trip': 8.6, 'splash': 10.0, 'cry': 10.3, 'rice': 12.2, 'end': 14.4},
+    vo=[(0.3, 2.19, 'hamoudi', 'l1', 'أخيراً... الموبايل الجديد وصل!', ['الموبايل']),
+        (5.9, 1.72, 'mama', 'l2', 'حمودي، تعال اشرب چاي.', ['چاي.']),
+        (10.3, 1.83, 'hamoudi', 'l3', 'لاااااا!', ['لاااااا!']),
+        (12.3, 1.77, 'mama', 'l4', 'ولا يهمك... ذبه بالتمن!', ['بالتمن!'])],
+    hook='وصلني موبايل جديد 📱✨', hookOut=2.4,
+    pops=[{'at': 10.05, 'dur': 1.0, 'text': '☕📱', 'y': 520, 'col': '#FFFFFF', 'size': 150}],
+    flashes=[{'at': 2.8, 'dur': 0.18, 'a': 0.3, 'col': '255,230,170'}],
+    endq=['شكم موبايل وگع منك؟', 'اكتب العدد 👇'], markers=['open', 'splash'], genre='orchestral', chords='major',
+    sound='an epic angelic reveal as the box opens; a calm tea tune; a slow-motion whoosh as he trips; a plop into the tea; sad violin; Mama shrugs.',
+    bed=[[2.8, 5.7], [5.8, 8.5]], bedGain=0.38,
+    sfx="""
+add(fx, I.noiseSweep(1.2, 400, 3000, { q: 1.4, pink: true, shape: (x) => x * x }), ev.open - 1.2, 0.15);
+add(fx, I.thwack(), ev.open, 0.6); for (let i = 0; i < 6; i++) add(fx, I.ting(m('C6') + [0, 4, 7, 12, 16, 19][i], { gap: 0.04 }), ev.open + 0.08 + i * 0.09, 0.14);
+add(fx, I.woodTick(1.1), ev.walk, 0.2);
+add(fx, I.thud(90, 0.1, 5), ev.trip, 0.5); add(fx, I.noiseSweep(1.3, 300, 1500, { q: 0.8, pink: true }), ev.trip + 0.1, 0.25);
+add(fx, I.thwack(), ev.splash, 0.75); add(fx, I.noiseSweep(0.35, 2500, 500, { q: 0.8, pink: true }), ev.splash + 0.02, 0.35);
+add(fx, I.thud(70, 0.15, 4), ev.rice, 0.35);
+""")
+
+SPECS['haircut'] = dict(
+    title='الحلاقة بالبيت', gate=True, bpm=112,
+    ev={'mama': 0.2, 'sit': 2.8, 'buzz': 5.0, 'oops': 7.5, 'mirror': 10.3, 'smug': 12.0, 'end': 14.4},
+    vo=[(0.3, 2.31, 'mama', 'l1', 'ليش تروح للحلاق؟ آني أحلگلك!', ['أحلگلك!']),
+        (2.9, 1.83, 'hamoudi', 'l2', 'خفيف ماما... خفيف!', ['خفيف!']),
+        (7.65, 0.46, 'mama', 'l3', 'اوووه.', ['اوووه.']),
+        (8.4, 1.61, 'hamoudi', 'l4', 'شنو اوووه؟!', ['اوووه؟!']),
+        (10.6, 1.00, 'hamoudi', 'l5', 'ماما!!', ['ماما!!']),
+        (12.1, 0.92, 'mama', 'l6', 'هسه هاي موضة!', ['موضة!'])],
+    hook='ماما حلگتلي بالبيت 💇‍♂️', hookOut=2.4,
+    pops=[{'at': 7.55, 'dur': 0.8, 'text': '😬', 'y': 520, 'col': '#FFFFFF', 'size': 150},
+          {'at': 10.35, 'dur': 1.0, 'text': '💀', 'y': 520, 'col': '#FFFFFF', 'size': 150}],
+    flashes=[{'at': 10.3, 'dur': 0.14, 'a': 0.3, 'col': '255,255,255'}],
+    endq=['أمك حلگتلك يوم؟', 'اكتب شلون طلعت 👇'], markers=['buzz', 'oops', 'mirror'], genre='chiptune',
+    sound='a playful barbershop-ish chiptune; the clipper buzzes on; snips; it cuts out on the oops; a dramatic sting on the mirror.',
+    bed=[[0, 4.9], [12.0, 14.3]], bedGain=0.36,
+    sfx="""
+add(fx, I.thwack(), ev.buzz, 0.55);
+for (let i = 0; i < 25; i++) add(fx, I.noiseSweep(0.1, 180, 220, { q: 6, pink: false, shape: (x) => 1 }), ev.buzz + 0.05 + i * 0.098, 0.12);
+add(fx, I.thwack(), ev.oops, 0.7); add(fx, I.tvClick(), ev.oops + 0.02, 0.3);
+for (let i = 0; i < 4; i++) add(fx, I.heartbeat(), ev.oops + 1.0 + i * 0.4, 0.22);
+add(fx, I.thwack(), ev.mirror, 0.85); add(fx, I.subBoom(0.6, 70, 28), ev.mirror, 0.5);
+add(fx, I.boing(), ev.smug + 1.1, 0.3);
+""")
