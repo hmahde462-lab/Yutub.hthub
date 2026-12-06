@@ -48,7 +48,7 @@ const W = new THREE.Color(0xFFFFFF);
 window.renderAt = (t) => {
   SUN.update(t);
   // lights off (7.0) → candlelight only → lights on (11.2)
-  const dk = clamp((t - T.dark) / 0.08) * (1 - clamp((t - T.lights) / 0.08));
+  const dk = clamp((t - T.dark) / 0.001) * (1 - clamp((t - T.lights) / 0.001));
   for (const [l, b] of LIGHTS) l.intensity = b * (1 - dk * 0.94);
   scene.environmentIntensity = 0.55 * (1 - dk * 0.9); SUN.visible = dk < 0.5;
   scene.background.copy(BG).lerp(BGD, dk); K.sky.material.color.copy(SKY).lerp(SKYD, dk);
