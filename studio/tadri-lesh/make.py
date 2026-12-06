@@ -27,6 +27,10 @@ def read_wav(f):
 def split_sentences(wav, sents):
     """cut the one-take narration at the pauses that best match each sentence's share of the text"""
     x = read_wav(wav); n = len(x) / SR
+    sj = os.path.join(os.path.dirname(wav), 'segs.json')
+    if os.path.exists(sj):  # exact bounds from ElevenLabs word timestamps
+        b = json.load(open(sj)); b = [0] + b + [n]
+        return [(b[k], b[k + 1]) for k in range(len(sents))], n
     win = int(0.03 * SR); e = np.array([np.sqrt(np.mean(x[i:i + win] ** 2) + 1e-12) for i in range(0, len(x) - win, win)])
     db = 20 * np.log10(e + 1e-9); thr = np.median(db) - 18
     gaps = []; i = 0
