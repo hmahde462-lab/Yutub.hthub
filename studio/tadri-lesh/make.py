@@ -206,7 +206,7 @@ def render(i):
     # ---- sound: narrator + music bed (ducked) + sfx on every cut ----
     n = int(total * SR) + SR
     voice = np.zeros(n, np.float32); add(voice, read_wav(wav), LEAD)
-    mus = music(n / SR, i).astype(np.float32)
+    mus = music(n / SR, i).astype(np.float32); mus = np.pad(mus, (0, max(0, n - len(mus))))[:n]
     env = np.convolve((np.abs(voice) > 0.02).astype(np.float32), np.ones(int(0.25 * SR)) / int(0.25 * SR), 'same')
     mus *= (1 - 0.55 * np.clip(env * 3, 0, 1)); mus *= np.clip(np.arange(n) / (0.8 * SR), 0, 1)
     fx = np.zeros(n, np.float32)
