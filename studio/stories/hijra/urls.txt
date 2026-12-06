@@ -1,0 +1,4 @@
+0 https://www.figma.com/api/mcp/asset/73f14aee-81d5-44f4-9968-9303f47622d8.png
+1 https://www.figma.com/api/mcp/asset/3455091b-22a3-4e83-9aff-d76509d9903b.png
+3 https://www.figma.com/api/mcp/asset/26304255-f0d2-4304-bc9e-5d680e4cf6d4.png
+4 https://www.figma.com/api/mcp/asset/a9d165eb-593b-4310-a3a4-d51a9a165446.png
