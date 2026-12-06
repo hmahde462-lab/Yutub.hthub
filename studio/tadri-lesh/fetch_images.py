@@ -12,7 +12,9 @@ def get(url, tries=40):
         try:
             return urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=60).read()
         except Exception as e:
-            print('  retry', getattr(e, 'code', e), flush=True)
+            c = getattr(e, 'code', None)
+            if c in (400, 404, 410, 422): raise
+            print('  retry', c or e, flush=True)
             time.sleep(min(150, 30 * (k + 1)))
     raise RuntimeError(url)
 
@@ -66,7 +68,11 @@ if __name__ == '__main__':
             cands = [c for c in search(q) if c['title'] not in used]
             if not cands: print('NO IMAGE', t['id'], q, flush=True); continue
             c = cands[0]; used.add(c['title'])
-            open(os.path.join(d, f'{k}.jpg'), 'wb').write(get(c['thumb']))
+            try: data = get(c['thumb'])
+            except Exception:  # thumb refused (e.g. width >= original): take the original file
+                n_ = c['title'][5:].replace(' ', '_'); import hashlib; h_ = hashlib.md5(n_.encode()).hexdigest()
+                data = get(f"https://upload.wikimedia.org/wikipedia/commons/{h_[0]}/{h_[:2]}/{urllib.parse.quote(n_)}")
+            open(os.path.join(d, f'{k}.jpg'), 'wb').write(data)
             cred[str(t['id'])].append({**c, 'q': q, 'file': f'{k}.jpg', 'alts': [x['thumb'] for x in cands[1:4]]})
             time.sleep(1)
         print('ok', t['id'], len(cred[str(t['id'])]), flush=True)
