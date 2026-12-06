@@ -2,3 +2,11 @@
 1 https://www.figma.com/api/mcp/asset/3455091b-22a3-4e83-9aff-d76509d9903b.png
 3 https://www.figma.com/api/mcp/asset/26304255-f0d2-4304-bc9e-5d680e4cf6d4.png
 4 https://www.figma.com/api/mcp/asset/a9d165eb-593b-4310-a3a4-d51a9a165446.png
+7 https://www.figma.com/api/mcp/asset/05622559-6011-4a92-bcf2-92329428ca0e.png
+8 https://www.figma.com/api/mcp/asset/1342383b-1032-4b25-950f-8eaac6aaac95.png
+9 https://www.figma.com/api/mcp/asset/5b174516-8ac7-4ae0-a7d2-9538a9ad9260.png
+11 https://www.figma.com/api/mcp/asset/a6ce13cf-6088-4e1b-a246-9be06acf1223.png
+13 https://www.figma.com/api/mcp/asset/70173690-91a7-4e8c-beab-93221ce0c443.png
+14 https://www.figma.com/api/mcp/asset/fcf5668f-957b-4474-ba3c-23a52aa1a6fc.png
+15 https://www.figma.com/api/mcp/asset/02ba4e5e-c387-4051-afaa-3689b4fb66b0.png
+16 https://www.figma.com/api/mcp/asset/4b05e5b1-a5eb-473d-9738-99c3ee5a1363.png
