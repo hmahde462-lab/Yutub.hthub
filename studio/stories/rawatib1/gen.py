@@ -1,0 +1,72 @@
+from gen_common import *
+S = [
+(1, "عاجل... وزارة المالية تعلن تأخّر صرف رواتب الموظفين والمتقاعدين، بسبب هبوط أسعار النفط ونقص السيولة.", "The TV news anchor at his desk announcing urgent news, a red falling line chart and an oil barrel icon on the screen behind him.", ['news'], {**ch("news", "Read it like a formal urgent Arabic TV news anchor"), "bg": TV}),
+(1, "تأخير؟ شگد يعني؟ أسبوع؟ أسبوعين؟", "Hamoudi sitting on floor cushions next to a kerosene heater, frozen with a tea glass in his hand, staring at the TV, worried.", ['hamoudi'], {**ch("hamoudi", "Ask it worried and confused"), "bg": HOME, "sfx": "hit"}),
+(1, "بيت حمودي عايش على راتبين: راتب أمّه المعلّمة... وتقاعد جدّه.", "The mother correcting school notebooks on the floor while the grandfather warms his hands at a kerosene heater.", ['umm', 'grandpa'], {"bg": HOME}),
+(1, "بس هالمرة... التأخير طوّل ثلاث شهور. خل نشوف شنو صار.", "", [], {"hud": "title", "title": ["الرواتب انگطعت", "٣ شهور", "شنو راح يصير؟"], "sfx": "boom"}),
+# day 1
+(2, "اليوم الأول... أم حمودي وگفت بطابور الصرّاف بالبرد، والشاشة گالت: لا يوجد رصيد.", "The mother standing at a bank ATM in the cold, staring at the screen in shock, a long queue of people in jackets behind her.", ['umm', 'crowd'], {**day("١"), "bg": STREET}),
+(2, "ولا دينار... وآخر الشهر المولدة، والنفط، وأكل البيت!", {}, ['umm'], {**R, **ch("umm", "Say it worried, counting expenses")}),
+(2, "لا تخافين يا بنتي... بالحصار عشنا بأقل من هيچ.", "The grandfather sitting by the kerosene heater, calmly telling the worried mother not to fear.", ['grandpa', 'umm'], {**ch("grandpa", "Say it calm and reassuring, slow"), "bg": HOME}),
+(2, "والكل گال: كم يوم... وتنحل.", "The family eating a simple dinner on a floor cloth, bread and a small pot, trying to smile.", ['hamoudi', 'umm', 'grandpa', 'zainab'], {"bg": HOME}),
+(2, "ماما، المعلّمة تگول السفرة بخمسة آلاف... كل صفّي رايحين!", "Zainab holding a small school paper and tugging her mother's abaya, hopeful eyes.", ['zainab', 'umm'], {**ch("zainab", "Say it hopeful and excited, like a little girl"), "bg": HOME}),
+(2, "السنة الجاية حبيبتي... إن شاء الله.", {}, ['umm'], {**R, **ch("umm", "Say it softly, sad, avoiding her eyes")}),
+(2, "وزينب... ما فهمت ليش ماما ما باوعت بعيونها.", "Zainab sitting alone by the window, sad, holding the school paper.", ['zainab'], {"bg": HOME}),
+# day 7
+(3, "اليوم السابع... السوق صار هادي بشكل غريب.", "Shopkeepers sitting idle on plastic chairs in front of their shops in an almost empty market street.", ['crowd'], {**day("٧"), "bg": STREET, "snd": [["wind", 0, -30]]}),
+(3, "بالعراق ملايين العوائل عايشة على راتب حكومي... وإذا الراتب وگف، السوق كله يوگف وياه.", "An aerial view of a quiet Baghdad market with closed shutters under grey winter clouds.", [], {"fx": [kw("ملايين العوائل")]}),
+(3, "والي عنده فلوس... صار يخاف يصرفها. والبضاعة گاعدة بالمحلات، محد يشتريها، والتجّار ما يگدرون يجيبون غيرها.", "A shopkeeper dusting untouched goods on shelves in a quiet clothing shop, nobody inside.", ['crowd'], {"bg": STREET}),
+(3, "حمودي، من الصبح ما بايع ولا كارت شحن! الناس ما عدها فلوس.", "Ali sitting behind the counter of his small empty mobile phone shop, bored, Hamoudi leaning on the counter.", ['ali', 'hamoudi'], {**ch("ali", "Say it frustrated and bored"), "bg": STREET}),
+(3, "إذا انت هيچ... لعد احنا شنسوّي؟", {}, ['hamoudi'], {**R, **ch("hamoudi", "Say it quietly worried")}),
+# day 12
+(4, "اليوم الثاني عشر... حمودي راح للبقّال أبو جاسم، وبيده ورقة الأغراض.", "Hamoudi standing shyly at the counter of a small grocery holding a small paper list, the old grocer looking at him.", ['hamoudi', 'shop'], {**day("١٢"), "bg": SHOP}),
+(4, "عمّي أبو جاسم... سجّلها بالدفتر، والله أول ما ينزل الراتب أجيك.", {}, ['hamoudi'], {**R, **ch("hamoudi", "Say it shy and embarrassed")}),
+(4, "سجّلتها يا ابني... بس شوف الدفتر، نص المحلّة صاروا بيه.", "The old grocer holding up a thick worn notebook full of handwritten lines, sighing.", ['shop'], {**ch("shop", "Say it kind but tired, sighing"), "bg": SHOP}),
+(4, "وبنفس اللحظة... دخل أبو علي، جارهم.", "Abu Ali entering the small grocery, embarrassed, holding a plastic bag.", ['abuali', 'shop', 'hamoudi'], {"bg": SHOP}),
+(4, "أبو جاسم، آني هم سجّل... الجهال ما يفتهمون شنو يعني ماكو راتب.", {}, ['abuali'], {**R, **ch("abuali", "Say it embarrassed and tired")}),
+(4, "والدفتر... كل يوم يثخن أكثر.", "A thick worn handwritten debt notebook open on an old wooden shop counter next to a pen and prayer beads, close-up.", [], {}),
+# day 20
+(5, "اليوم العشرين... البرد اشتدّ، وجليكان النفط خلص.", "An empty blue plastic kerosene jerrycan lying next to a cold unlit round kerosene heater in a dim room.", [], {**day("٢٠"), "sfx": "hit"}),
+(5, "ماما... بردانة. ليش ما نشغّل الصوبة؟", "Zainab wrapped in a thick blanket on the floor, shivering, looking up sadly.", ['zainab'], {**ch("zainab", "Say it softly, shivering and sad"), "bg": HOME}),
+(5, "النفط خلص حبيبتي... تعالي بحضني.", "The mother hugging Zainab under thick blankets, both shivering.", ['umm', 'zainab'], {**ch("umm", "Say it gently, holding back tears"), "bg": HOME}),
+(5, "وبيوت المحلّة كل وحدة تدبّر نفسها: ناس تحرگ خشب بالطشت، وناس تنام بثلاث بطانيات.", "Neighbors in an alley burning scrap wood in a metal basin to warm their hands at dusk.", ['crowd'], {"snd": [["wind", 0, -30]]}),
+(5, "وصاحب المولدة... ما ينتظر أحد.", "The generator owner standing at the house door holding a receipt booklet, the mother at the door.", ['gen', 'umm'], {}),
+(5, "أم حمودي، صار شهرين ما دافعين... باچر أگطع الخط.", {}, ['gen'], {**R, **ch("gen", "Say it cold and firm")}),
+(5, "عمّي انت تعرف، الرواتب واگفة على الكل!", "Hamoudi stepping in front of his mother at the door, arguing with the generator owner.", ['hamoudi', 'gen'], {**ch("hamoudi", "Say it angry and frustrated")}),
+(5, "وآني منين أجيب گاز للمولدة؟ من الهوا؟", {}, ['gen'], {**R, **ch("gen", "Say it annoyed, raising his voice")}),
+(5, "وثاني يوم... الخط انگطع، والبيت صار ظلمة وبرد.", "The family sitting in the dark living room around a single candle, wrapped in blankets.", ['hamoudi', 'umm', 'grandpa', 'zainab'], {"bg": NIGHT, "sfx": "hit"}),
+# day 25
+(6, "اليوم الخامس والعشرين... علي سدّ محلّه. الإيجار صار أكثر من البيع.", "Ali pulling down the metal shutter of his small phone shop, sad, Hamoudi standing beside him.", ['ali', 'hamoudi'], {**day("٢٥"), "bg": STREET, "sfx": "hit"}),
+(6, "سدّيته حمودي... صاحب الملك ما يعرف شي اسمه رواتب واگفة.", {}, ['ali'], {**R, **ch("ali", "Say it bitter and sad")}),
+(6, "ولا يهمّك... كلنا بنفس الگارب.", "Hamoudi putting his hand on Ali's shoulder in front of the closed shop.", ['hamoudi', 'ali'], {**ch("hamoudi", "Say it supportive, trying to smile"), "bg": STREET}),
+# day 30
+(6, "اليوم الثلاثين... أم حمودي فتحت الصندوگ القديم، وطلّعت محبس عرسها.", "The mother sitting on the floor holding a small gold ring from an old wooden box, sad eyes.", ['umm'], {**day("٣٠"), "bg": HOME}),
+(6, "يمّه لا! هذا محبس أبوي الله يرحمه!", "Hamoudi kneeling beside his mother, holding her hand to stop her, emotional.", ['hamoudi', 'umm'], {**ch("hamoudi", "Say it emotional, pleading"), "bg": HOME}),
+(6, "أبوك جان يگول: الذهب للضيج... وهذا هو الضيج يا ابني.", {}, ['umm'], {"img2": "اليوم الثلاثين", **ch("umm", "Say it softly crying, wise")}),
+(6, "وراحت للصايغ... وباعته بنص سعره.", "The mother at a jewelry shop counter handing a small gold ring to the jeweler, gold souk behind.", ['umm', 'jeweler'], {"bg": " Background: photorealistic old Baghdad gold souk with glass display cases, winter." + E, "sfx": "hit"}),
+(6, "ورجعت بنفط... وتمّن... وحليب لزينب.", "The mother walking in the alley carrying a full blue kerosene jerrycan and grocery bags.", ['umm'], {}),
+# day 35
+(7, "اليوم الخامس والثلاثين... حمودي قرّر يشتغل أي شي.", "Hamoudi waking up in the dark before dawn, putting on his jacket, his breath visible from the cold.", ['hamoudi'], {**day("٣٥"), "bg": NIGHT}),
+(7, "وراح للمسطر من الفجر، وياه عشرات الشباب، ينتظرون أحد يختارهم.", "Dozens of young workers in jackets standing at a roadside day-labor gathering point at foggy dawn, waiting.", ['hamoudi', 'crowd'], {"bg": DAWN, "snd": [["wind", 0, -28]]}),
+(7, "أول صبح... محد اختاره. والثاني... محد اختاره. ورجع بإيد فارغة.", "Hamoudi walking home alone in the foggy dawn with his hands in his pockets, disappointed.", ['hamoudi'], {"bg": DAWN}),
+(7, "وبالصبح الثالث...", {}, [], {"img2": "وراح للمسطر"}),
+(7, "أحتاج ثلاثة بس! شيل طابوگ... اليومية خمسطعش ألف!", "The construction foreman standing in the back of a pickup truck pointing at the workers, shouting.", ['foreman', 'crowd'], {**ch("foreman", "Shout it loud and bossy"), "bg": DAWN}),
+(7, "والكل ركض... وحمودي ركض وياهم.", "Young workers rushing toward the pickup truck, Hamoudi among them jumping in the back.", ['hamoudi', 'crowd'], {"bg": DAWN}),
+(7, "شال طابوگ لحد المغرب... وإيده تشگّگت من البرد.", "Hamoudi carrying a stack of bricks on a construction site, cold, exhausted, red cracked hands.", ['hamoudi'], {"bg": " Background: photorealistic unfinished concrete building construction site in Baghdad, cold cloudy winter afternoon." + E}),
+(7, "اليوم ما عندي فلوس... تعال باچر آخذها.", "The foreman shrugging with a sly smile at the end of the day next to his pickup, Hamoudi tired in front of him.", ['foreman', 'hamoudi'], {**ch("foreman", "Say it sly and careless"), "bg": " Background: photorealistic unfinished concrete building construction site in Baghdad at cold winter dusk." + E}),
+(7, "شلون يعني باچر؟! آني اشتغلت من الفجر!", {}, ['hamoudi'], {**R, **ch("hamoudi", "Say it angry and exhausted")}),
+(7, "ولا باچر... ولا عگبه. المقاول اختفى.", "An empty unfinished construction site at dusk, no pickup truck, only dust and bricks.", [], {"snd": [["wind", 0, -28]]}),
+# day 40
+(8, "اليوم الأربعين... حمودي جرّب يشتغل توصيل طلبات بماطور علي.", "Hamoudi sitting on an old motorbike with a delivery box in front of an empty restaurant, waiting, cold.", ['hamoudi'], {**day("٤٠"), "bg": STREET}),
+(8, "بس منو يطلب أكل... والناس ما عدها حگ الخبز؟", {}, ['hamoudi'], {**R}),
+# day 45
+(8, "اليوم الخامس والأربعين... رجع حمودي، ولگه جدّه گاعد بالظلمة، ماسك صدره.", "The grandfather sitting in a dark room clutching his chest in pain, Hamoudi rushing in through the door.", ['grandpa', 'hamoudi'], {**day("٤٥"), "bg": NIGHT, "sfx": "heart"}),
+(8, "حمودي... دوايتي خلصت من أسبوع... ما ردت أثگّل عليكم.", {}, ['grandpa'], {**R, **ch("grandpa", "Say it weak and tired, apologetic")}),
+(8, "جدّو! ليش ما گلت؟!", "Hamoudi kneeling and holding his grandfather's shoulders, panicked.", ['hamoudi', 'grandpa'], {**ch("hamoudi", "Say it panicked, almost crying"), "bg": NIGHT}),
+(8, "والصيدلية... ما تبيع بالدين.", "The pharmacist behind a pharmacy counter shaking his head apologetically at Hamoudi.", ['pharm', 'hamoudi'], {"bg": " Background: photorealistic small Baghdad pharmacy at night, shelves of medicine boxes, white light." + E}),
+(8, "وحمودي... ما بجيبه ولا ألف.", "Hamoudi standing alone in a cold dark alley at night, pulling out his empty pockets.", ['hamoudi'], {"bg": " Background: photorealistic Baghdad alley at night in winter, wet ground, one weak street light." + E, "snd": [["wind", 0, -28]]}),
+(8, "آني الرجّال بهالبيت... ولازم ألگى حل. بس شلون؟", {}, ['hamoudi'], {**R, **ch("hamoudi", "Whisper it to himself, desperate but determined")}),
+(8, "اكتبولي بالتعليقات: لو راتبكم انگطع، شنو أول شي تسوّونه؟", "Hamoudi facing the camera on a rooftop in winter, worried thinking pose.", ['hamoudi'], {"bg": ROOF}),
+(8, "وبالجزء الثاني... شلون يطلعون من هالورطة؟", "", [], {"hud": "black", "end": ["الجزء الثاني...", "شلون يطلعون منها؟"], "sfx": "boom"}),
+]
+build(S, 'rawatib1')
